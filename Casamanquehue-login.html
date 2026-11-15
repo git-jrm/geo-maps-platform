@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Acceso plataforma Casamanquehue</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --glass-bg: rgba(10, 10, 32, 0.8);
+      --glass-border: rgba(255, 255, 255, 0.2);
+      --accent-pink: #ff4ecd;
+      --accent-cyan: #41f6ff;
+      --accent-purple: #7f5dff;
+      --accent-gold: #ffcf40;
+      --text-main: #f5f7ff;
+      --text-soft: #c2c6ff;
+      --bg-dark: #050510;
+      --radius-xl: 28px;
+      --radius-lg: 20px;
+      --shadow-heavy: 0 34px 90px rgba(0, 0, 0, 0.9);
+      --shadow-soft: 0 18px 48px rgba(0, 0, 0, 0.7);
+      --blur-strong: 30px;
+      --blur-soft: 18px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      font-family: "Space Grotesk", system-ui, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at 10% 0, #2a1b6f 0, #050510 40%, #010005 100%);
+      color: var(--text-main);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .bg-gradient-overlay {
+      position: fixed;
+      inset: -10%;
+      background:
+        radial-gradient(circle at 10% 0, #7f5dff 0, transparent 55%),
+        radial-gradient(circle at 90% 0, #ff4ecd 0, transparent 55%),
+        radial-gradient(circle at 50% 100%, #41f6ff 0, transparent 55%);
+      mix-blend-mode: screen;
+      opacity: 0.85;
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    .noise-overlay {
+      pointer-events: none;
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      opacity: 0.08;
+      background-image: url("https://grainy-gradients.vercel.app/noise.svg");
+      mix-blend-mode: soft-light;
+    }
+
+    main {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: flex-start;
+      height: 100vh;
+      padding-top: 5vh;
+    }
+
+    .max-width {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 24px;
+      width: 100%;
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      gap: 40px;
+      align-items: start;
+    }
+
+    .login-left {
+      position: relative;
+    }
+
+    .logo-inline {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 26px;
+    }
+
+    .logo-mark {
+      width: 30px;
+      height: 30px;
+      border-radius: 12px;
+      background: conic-gradient(
+        from 120deg,
+        #ff4ecd,
+        #41f6ff,
+        #ffcf40,
+        #7f5dff,
+        #ff4ecd
+      );
+      box-shadow:
+        0 0 0 1px rgba(255, 255, 255, 0.35),
+        0 10px 22px rgba(0, 0, 0, 0.7);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .logo-mark::after {
+      content: "";
+      position: absolute;
+      inset: 4px;
+      border-radius: 10px;
+      background:
+        radial-gradient(circle at 20% 0, rgba(255, 255, 255, 0.9), transparent 55%),
+        radial-gradient(circle at 80% 90%, rgba(255, 255, 255, 0.2), transparent 60%);
+      mix-blend-mode: screen;
+    }
+
+    .logo-text {
+      font-size: 0.9rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-soft);
+      font-weight: 600;
+    }
+
+    .login-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background:
+        radial-gradient(circle at 0 0, rgba(255, 255, 255, 0.2), transparent 60%),
+        linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(11, 16, 40, 0.94));
+      backdrop-filter: blur(18px);
+      font-size: 0.78rem;
+      color: var(--text-soft);
+      margin-bottom: 18px;
+    }
+
+    .login-chip span {
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(0, 0, 0, 0.6);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .login-title {
+      font-size: clamp(2.3rem, 3.8vw, 3.2rem);
+      line-height: 1.02;
+      letter-spacing: -0.04em;
+      margin-bottom: 14px;
+    }
+
+    .login-title span {
+      background: linear-gradient(135deg, #ff4ecd, #ffcf40, #41f6ff);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .login-subtitle {
+      font-size: 0.98rem;
+      color: var(--text-soft);
+      max-width: 460px;
+      margin-bottom: 18px;
+    }
+
+    .role-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .role-tag {
+      font-size: 0.78rem;
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: radial-gradient(
+          circle at 0 0,
+          rgba(255, 255, 255, 0.14),
+          transparent 50%
+        ),
+        linear-gradient(135deg, rgba(10, 10, 34, 0.98), rgba(26, 21, 66, 0.98));
+    }
+
+    .login-meta {
+      font-size: 0.8rem;
+      color: var(--text-soft);
+      opacity: 0.88;
+    }
+
+    .login-meta strong {
+      color: var(--accent-gold);
+    }
+
+    .login-right {
+      position: relative;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+    }
+
+    .login-card {
+      position: relative;
+      padding: 26px 26px 22px;
+      border-radius: var(--radius-xl);
+      background:
+        radial-gradient(circle at 0 0, rgba(255, 255, 255, 0.26), transparent 65%),
+        linear-gradient(145deg, rgba(12, 14, 46, 0.98), rgba(7, 8, 26, 0.98));
+      border: 1px solid var(--glass-border);
+      box-shadow: var(--shadow-heavy);
+      backdrop-filter: blur(var(--blur-strong));
+      width: 100%;
+      max-width: 420px;
+      overflow: hidden;
+    }
+
+    .login-card::before {
+      content: "";
+      position: absolute;
+      inset: -40%;
+      background:
+        radial-gradient(circle at 0 0, rgba(255, 255, 255, 0.18), transparent 58%),
+        radial-gradient(circle at 100% 100%, rgba(127, 93, 255, 0.6), transparent 60%);
+      opacity: 0.45;
+      mix-blend-mode: screen;
+      pointer-events: none;
+    }
+
+    .login-card-inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    .login-card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 18px;
+      gap: 12px;
+    }
+
+    .login-card-title {
+      font-size: 1.1rem;
+    }
+
+    .login-card-chip {
+      font-size: 0.78rem;
+      padding: 4px 11px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      background: radial-gradient(
+          circle at 0 0,
+          rgba(255, 255, 255, 0.16),
+          transparent 50%
+        ),
+        linear-gradient(135deg, rgba(10, 10, 34, 0.96), rgba(26, 21, 66, 0.96));
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--text-soft);
+    }
+
+    .login-card-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 50% 0, #41f6ff, #ff4ecd);
+      box-shadow: 0 0 10px rgba(65, 246, 255, 0.9);
+    }
+
+    form {
+      display: grid;
+      gap: 14px;
+    }
+
+    .field-group {
+      display: grid;
+      gap: 6px;
+      font-size: 0.86rem;
+    }
+
+    label {
+      display: flex;
+      justify-content: space-between;
+      color: var(--text-soft);
+      font-size: 0.82rem;
+    }
+
+    label span:last-child {
+      font-size: 0.78rem;
+    }
+
+    input[type="email"],
+    input[type="password"] {
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background:
+        radial-gradient(circle at 0 0, rgba(255, 255, 255, 0.18), transparent 55%),
+        linear-gradient(145deg, rgba(9, 9, 28, 0.98), rgba(16, 18, 44, 0.98));
+      padding: 10px 14px;
+      color: var(--text-main);
+      font-size: 0.9rem;
+      outline: none;
+      box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.4);
+    }
+
+    input::placeholder {
+      color: rgba(194, 198, 255, 0.6);
+    }
+
+    input:focus {
+      border-color: var(--accent-cyan);
+      box-shadow:
+        0 0 0 1px rgba(65, 246, 255, 0.55),
+        0 0 0 6px rgba(65, 246, 255, 0.25);
+    }
+
+    .role-switch {
+      display: flex;
+      gap: 8px;
+      margin: 8px 0 4px;
+    }
+
+    .role-pill {
+      flex: 1;
+      border-radius: 999px;
+      padding: 7px 10px;
+      font-size: 0.78rem;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.05),
+        rgba(12, 14, 44, 0.98)
+      );
+      color: var(--text-soft);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+
+    .role-pill span.bullet {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 50% 0, #ffcf40, #ff4ecd);
+    }
+
+    .role-pill.active {
+      background: linear-gradient(135deg, #ff4ecd, #ffcf40);
+      color: #050510;
+      transform: translateY(-1px);
+    }
+
+    .forgot-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 4px;
+      font-size: 0.78rem;
+      color: var(--text-soft);
+    }
+
+    .forgot-row a {
+      color: var(--accent-cyan);
+      text-decoration: none;
+    }
+
+    .forgot-row a:hover {
+      text-decoration: underline;
+    }
+
+    .login-submit {
+      margin-top: 10px;
+      padding: 11px 16px;
+      border-radius: 999px;
+      border: none;
+      width: 100%;
+      cursor: pointer;
+      background: linear-gradient(135deg, #ff4ecd, #ffcf40);
+      color: #050510;
+      font-size: 0.94rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      box-shadow: var(--shadow-heavy);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      position: relative;
+    }
+
+    .login-submit:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 26px 70px rgba(0, 0, 0, 0.95);
+    }
+
+    .login-submit span:last-child {
+      font-size: 1.1rem;
+    }
+
+    .login-submit.loading {
+      pointer-events: none;
+      opacity: 0.8;
+    }
+
+    .login-submit.loading::after {
+      content: '';
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      margin: auto;
+      border: 2px solid rgba(5, 5, 16, 0.3);
+      border-radius: 50%;
+      border-top-color: #050510;
+      animation: spin 1s ease-in-out infinite;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    .error-message {
+      background: linear-gradient(135deg, rgba(255, 78, 205, 0.2), rgba(255, 207, 64, 0.1));
+      border: 1px solid rgba(255, 78, 205, 0.4);
+      border-radius: 12px;
+      padding: 12px 16px;
+      color: #ffcf40;
+      font-size: 0.85rem;
+      margin-top: 12px;
+      opacity: 0;
+      transform: translateY(10px);
+      transition: all 0.3s ease;
+      font-weight: 500;
+    }
+
+    .error-message.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .login-footnote {
+      font-size: 0.74rem;
+      color: var(--text-soft);
+      opacity: 0.9;
+      margin-top: 10px;
+    }
+
+    .login-footnote strong {
+      color: var(--accent-cyan);
+    }
+
+    .login-ambient {
+      position: absolute;
+      inset: auto auto 6% -6%;
+      width: 240px;
+      height: 150px;
+      border-radius: 999px;
+      background:
+        radial-gradient(circle at 0 0, rgba(255, 255, 255, 0.16), transparent 60%),
+        radial-gradient(circle at 100% 100%, rgba(127, 93, 255, 0.6), transparent 60%);
+      opacity: 0.55;
+      filter: blur(16px);
+      pointer-events: none;
+      mix-blend-mode: screen;
+    }
+
+    .login-ambient-2 {
+      position: absolute;
+      inset: -6% -6% auto auto;
+      width: 140px;
+      height: 140px;
+      border-radius: 999px;
+      background:
+        radial-gradient(circle at 0 0, rgba(255, 255, 255, 0.2), transparent 60%),
+        radial-gradient(circle at 100% 100%, rgba(65, 246, 255, 0.7), transparent 60%);
+      opacity: 0.6;
+      filter: blur(18px);
+      pointer-events: none;
+      mix-blend-mode: screen;
+    }
+
+    .illustration {
+      position: relative;
+      width: 100%;
+      max-width: 520px;
+      margin-top: 10px;
+    }
+
+    .ill-main {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      box-shadow: var(--shadow-soft);
+      background:
+        radial-gradient(circle at 0 0, rgba(255, 255, 255, 0.16), transparent 60%),
+        linear-gradient(145deg, rgba(6, 6, 22, 0.98), rgba(26, 21, 66, 0.98));
+    }
+
+    .ill-main img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      opacity: 0.94;
+      transform: scale(1.04);
+      transition: transform 0.4s ease;
+    }
+
+    .ill-main:hover img {
+      transform: scale(1.08);
+    }
+
+    .ill-label {
+      position: absolute;
+      left: 12px;
+      bottom: 10px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      font-size: 0.74rem;
+      background: rgba(0, 0, 0, 0.65);
+      color: var(--text-soft);
+    }
+
+    .ill-pill {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      font-size: 0.74rem;
+      background: radial-gradient(
+          circle at 0 0,
+          rgba(255, 255, 255, 0.18),
+          transparent 60%
+        ),
+        linear-gradient(135deg, rgba(10, 10, 34, 0.96), rgba(26, 21, 66, 0.96));
+      color: var(--accent-gold);
+    }
+
+    @media (max-width: 960px) {
+      body {
+        overflow: hidden;
+      }
+      .max-width {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 20px 18px 32px;
+      }
+      .login-right {
+        order: -1;
+      }
+      .login-card {
+        margin: 0 auto;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .login-title {
+        font-size: 2.2rem;
+      }
+      .illustration .ill-main img {
+        height: 220px;
+      }
+    }
+
+    /* Overlay de bloqueo durante verificación */
+    .overlay-loading {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 5, 16, 0.5);
+      z-index: 9999;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+
+    .overlay-loading.active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .login-submit:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+  </style>
+</head>
+<body onload="setRole()">
+  <div class="overlay-loading" id="overlay-loading"></div>
+
+  <div class="bg-gradient-overlay"></div>
+  <div class="noise-overlay"></div>
+
+  <main>
+    <div class="max-width">
+
+      <section class="login-right" aria-label="Tarjeta de inicio de sesión">
+        <div class="login-card">
+          <div class="login-card-inner">
+            <div class="login-card-header">
+              <div>
+                <div class="login-card-title">Te damos la bienvenida al portal</div>
+              </div>
+            </div>
+
+            <div class="role-switch" aria-label="Selecciona tu tipo de acceso">
+              <button
+                type="button"
+                class="role-pill"
+                onclick="window.location.href='http://casamanquehue.cl/login?rol=colaboradores'"
+              >
+                <span class="bullet"></span>
+                Colaboradores
+              </button>
+              <button
+                type="button"
+                class="role-pill"
+                onclick="window.location.href='http://casamanquehue.cl/login?rol=huespedes'"
+              >
+                <span class="bullet"></span>
+                Huéspedes
+              </button>
+              <button
+                type="button"
+                class="role-pill"
+                onclick="window.location.href='http://casamanquehue.cl/login?rol=partners'"
+              >
+                <span class="bullet"></span>
+                Partners
+              </button>
+            </div>
+
+            <form onsubmit="handleLogin(event); return false;">
+              <input type="hidden" name="role" id="role-field" value="" />
+              
+              <div class="field-group">
+                <label for="email">
+                  <span>Correo electrónico</span>
+                </label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  autocomplete="email"
+                  placeholder="tu@correo.cl"
+                  onkeyup="checkFields()"
+                  onkeypress="checkFields()"
+                  onkeydown="checkFields()"
+                  oninvalid="this.setCustomValidity('Ingrese correo electrónico')"
+                  oninput="this.setCustomValidity('')"
+                  title=""
+                  required
+                />
+              </div>
+
+              <div class="field-group">
+                <label for="password">
+                  <span>Contraseña</span>
+                  <span></span>
+                </label>
+                <input
+                  type="password"
+                  id="password"
+                  name="password"
+                  autocomplete="current-password"
+                  placeholder=""
+                  onkeyup="checkFields()"
+                  onkeypress="checkFields()"
+                  onkeydown="checkFields()"
+                  oninvalid="this.setCustomValidity('Ingrese contraseña')"
+                  oninput="this.setCustomValidity('')"
+                  title=""
+                  required
+                />
+              </div>
+
+              <div class="forgot-row">
+                <div>
+                  <label for="remember" style="margin:0;font-size:0.78rem;">
+                    <input
+                      type="checkbox"
+                      id="remember"
+                      name="remember"
+                      style="margin-right:6px;"
+                    />Mantener sesión iniciada
+                  </label>
+                </div>
+              </div>
+
+              <button class="login-submit" id="login-btn" onclick="checkFields()" disabled>
+                <span>🔒</span>
+                <span>Ingresar</span>
+              </button>
+
+              <div class="error-message" id="error-message"></div>
+            </form>
+          </div>
+        </div>
+        <div class="login-ambient"></div>
+        <div class="login-ambient-2"></div>
+      </section>
+    </div>
+  </main>
+
+  <script>
+
+    function checkFields() {
+      const email = document.getElementById("email").value.trim();
+      const password = document.getElementById("password").value.trim();
+      document.getElementById("login-btn").disabled = !(email && password);
+    }
+
+    function setRole() {
+      
+      
+      const url = new URL(window.location.href);
+      
+      const params = url.searchParams;
+      
+      const valorParametro = params.get('rol');
+      if (valorParametro) {
+          
+          role = valorParametro
+      } else {
+          
+          role = "";
+      }
+
+      const pills = document.querySelectorAll(".role-pill");
+      pills.forEach((pill) => pill.classList.remove("active"));
+
+      if (role === "colaboradores") pills[0].classList.add("active");
+      if (role === "huespedes") pills[1].classList.add("active");
+      if (role === "partners") pills[2].classList.add("active");
+      
+      
+
+      
+
+      //const roleField = document.getElementById("role-field");
+      //roleField.value = role;
+
+      
+
+    }
+
+    function handleLogin(event) {
+      event.preventDefault();
+      
+      const submitBtn = document.querySelector('.login-submit');
+      const errorMsg = document.getElementById('error-message');
+      const overlay = document.getElementById('overlay-loading');  // LÍNEA NUEVA
+      
+      // Resetear mensaje de error
+      errorMsg.classList.remove('show');
+      
+      // Mostrar overlay y estado de carga
+      overlay.classList.add('active');  // LÍNEA NUEVA
+      submitBtn.classList.add('loading');
+      submitBtn.innerHTML = '<span>🔍</span><span>Verificando...</span>';
+      
+      // Simular verificación en base de datos (2.5 segundos)
+      setTimeout(() => {
+        // Ocultar overlay y restaurar botón
+        overlay.classList.remove('active');  // LÍNEA NUEVA
+        submitBtn.classList.remove('loading');
+        submitBtn.innerHTML = '<span>🔒</span><span>Ingresar</span>';
+        
+        // Mostrar mensaje de error
+        errorMsg.textContent = 'Rol, usuario y/o clave no coinciden';
+        errorMsg.classList.add('show');
+        
+        // Limpiar mensaje después de 5 segundos
+        setTimeout(() => {
+          errorMsg.classList.remove('show');
+        }, 5000);
+      }, 2500);
+    }
+
+  </script>
+</body>
+</html>
