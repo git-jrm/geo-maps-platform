@@ -1,2 +1,42 @@
-# casamanquehue
-casamanquehue's website
+# Casamanquehue
+
+Website for **Casamanquehue**, a residential rental in Santiago, Chile, operated as a hostal (without meal service) under formal rental contracts since 2017.
+
+## Overview
+
+A simple, lightweight website that presents the business to prospective tenants. It is a real, in-production project built and maintained by the business owner.
+
+## Architecture
+
+Deployed on AWS using a serverless approach.
+
+### Request flow
+
+```mermaid
+flowchart LR
+    U["Visitor"] -->|"domain name"| R53["Route 53<br/>DNS"]
+    R53 -->|"resolves to"| APIGW["API Gateway<br/>HTTPS endpoint"]
+    APIGW -->|"invokes"| L["AWS Lambda<br/>application logic"]
+    L -->|"response"| APIGW
+    APIGW -->|"response"| U
+```
+
+### Access and permissions (IAM)
+
+```mermaid
+flowchart TB
+    DEV["Developer"] -->|"MFA, least privilege"| IAMU["IAM user / role"]
+    IAMU -->|"deploys and manages"| APIGW["API Gateway"]
+    IAMU -->|"deploys and manages"| L["AWS Lambda"]
+    IAMU -->|"manages DNS records"| R53["Route 53"]
+    APIGW -->|"invoke permission"| L
+    L -->|"assumes"| ROLE["IAM execution role<br/>minimum required permissions"]
+```
+
+## Security
+
+No credentials, access keys or account identifiers are stored in this repository. Secrets are managed outside of version control.
+
+## Status
+
+Actively maintained.
