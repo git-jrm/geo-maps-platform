@@ -4,11 +4,13 @@ AWS serverless website for **Casamanquehue**, a professionally managed residenti
 
 ## Overview
 
-A simple, lightweight website that presents the business to prospective tenants. Built on AWS Route 53, API Gateway and AWS Lambda. It is a real, in-production project built and maintained by the business owner.
+This repo is a simple, lightweight website that presents the business.
+
+Built with Route 53, API Gateway and Lambda on AWS.
+
+Daily operations run through [incentives-management](https://github.com/git-jrm/incentives-management), an in-house application for managing recurring activities.
 
 ## Architecture
-
-Deployed on AWS using a serverless approach.
 
 ### Request flow
 
@@ -25,7 +27,7 @@ flowchart LR
 
 ```mermaid
 flowchart TB
-    DEV["Developer"] -->|"MFA, least privilege"| IAMU["IAM user / role"]
+    DEV["Developer"] -->|"least privilege"| IAMU["IAM user / role"]
     IAMU -->|"deploys and manages"| APIGW["API Gateway"]
     IAMU -->|"deploys and manages"| L["AWS Lambda"]
     IAMU -->|"manages DNS records"| R53["Route 53"]
@@ -39,4 +41,4 @@ No credentials, access keys or account identifiers are stored in this repository
 
 ## Status
 
-Actively maintained.
+In production. Stable, low maintenance.
