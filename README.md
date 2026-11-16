@@ -1,10 +1,10 @@
-# Casamanquehue
+# Casamanquehue Website
 
-Website for **Casamanquehue**, a residential rental in Santiago, Chile, operated as a hostal (without meal service) under formal rental contracts since 2017.
+AWS serverless website for **Casamanquehue**, a professionally managed residential rental business supported by an in-house operations app.
 
 ## Overview
 
-A simple, lightweight website that presents the business to prospective tenants. It is a real, in-production project built and maintained by the business owner.
+A simple, lightweight website that presents the business to prospective tenants. Built on AWS Route 53, API Gateway and AWS Lambda. It is a real, in-production project built and maintained by the business owner.
 
 ## Architecture
 
