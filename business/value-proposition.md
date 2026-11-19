@@ -1,10 +1,8 @@
 PROPUESTA DE VALOR
 
-Bienvenid@
-
 Nosotros 🏠
 En Casamanquehue ayudamos a personas enfocadas en sus objetivos que desean vivir en el mejor lugar y la mejor zona.
-Tenemos +9 años de experiencia en la industria, +60 contratos celebrados, +$300M invertidos en el negocio.
+Tenemos +10 años de experiencia en la industria, +50 contratos celebrados, +$100M invertidos en el negocio.
 [NUESTRA HISTORIA]
 
 Servicio all-inclusive ⭐
@@ -51,8 +49,6 @@ Contacto
 INFORMACIÓN
 Política de Privacidad
 Términos y condiciones
-Lunes a Viernes
-9:00 AM a 6:00 PM
-Manquehue, Las Condes, Santiago de Chile
 
+Manquehue, Las Condes, Santiago de Chile
 © Casamanquehue • Todos los derechos reservados 2026
