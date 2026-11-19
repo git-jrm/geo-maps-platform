@@ -51,4 +51,4 @@ Política de Privacidad
 Términos y condiciones
 
 Manquehue, Las Condes, Santiago de Chile
-© Casamanquehue • Todos los derechos reservados 2026
+© Casamanquehue • Todos los derechos reservados 2017-2027
