@@ -52,6 +52,18 @@ Nombre; Categorías; Dirección (Comuna); coords; descripcion
 - 37° Comisaría Vitacura; Carabineros,Baños; Puerto Rico 7905, Vitacura; [-33.3905, -70.5515]; Comisaría cuenta con baños
 ```
 
+## Tipo de lugar
+```text
+- Parque
+- Plaza
+- Servicentro
+- Cafetería
+- Comercio
+- Comisaría
+- Baño
+```
+
+
 Categorias:
 * Plazas
 * Parques
