@@ -20,7 +20,7 @@
 
 ## Lugares
 
-```text
+
 | Nombre | Categorías | Dirección (Comuna) | coords | descripcion |
 | :--- | :--- | :--- | :--- | :--- |
 | Parque Araucano | Parque | Av. Presidente Riesco 5877, Las Condes | [-33.4050, -70.5750] | Gran área verde con rosedal, canchas y juegos. |
@@ -51,7 +51,7 @@
 | Boulevard Local | Tiendas | Sector Manquehue / Apoquindo, Las Condes | [-33.4120, -70.5710] | Comercio de barrio, cafés y servicios. |
 | Pronto Express Copec Rosario Norte | Agua,Café | Rosario Nte 24, Las Condes | [-33.4102, -70.5696] | Agua, Café y otros |
 | 37° Comisaría Vitacura | Carabineros,Baños | Puerto Rico 7905, Vitacura | [-33.3905, -70.5515] | Comisaría cuenta con baños |
-```
+
 
 ## Tipo de lugar
 ```text
