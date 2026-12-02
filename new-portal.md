@@ -54,25 +54,21 @@
 
 
 ## Tipo de lugar
-```text
-- Parque
-- Plaza
-- Servicentro
-- Cafetería
-- Comercio
-- Comisaría
-- Baño
-```
+| Tipo de lugar |
+| :--- |
+| Parque |
+| Plaza |
+| Servicentro |
+| Cafetería |
+| Comercio |
+| Comisaría |
+| Baño |
 
-
-Categorias:
-* Plazas
-* Parques
-* Agua (stores/suppliers)
-* Café ()
-
-Tipo de lugar:
-* Servicentro (Gas stations)
-* Café
-
-Gas station
+## Servicios
+| Servicios |
+| :--- |
+| Agua |
+| Café |
+| Baños |
+| Áreas verdes |
+| Seguridad |
