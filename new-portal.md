@@ -2,6 +2,7 @@
 
 ## Wireframe
 
+```text
 +-----------------------------------------------------------------------+
 |  [x] Plazas   [ ] Parques   [x] Agua   [x] Café   [x] Baños           |
 +-----------------------------------------------------------------------+
@@ -15,6 +16,7 @@
 |      Sección 1        |      Sección 2        |      Sección 3        |
 |  (Destacados / Info)  |   (Lista / Detalles)  |  (Reseñas / Contacto) |
 +-----------------------+-----------------------+-----------------------+
+```
 
 ## Lugares
 
@@ -49,8 +51,6 @@ Nombre; Categorías; Dirección (Comuna); coords; descripcion
 - Pronto Express Copec Rosario Norte; Agua,Café; Rosario Nte 24, Las Condes; [-33.4102, -70.5696]; Agua, Café y otros
 - 37° Comisaría Vitacura; Carabineros,Baños; Puerto Rico 7905, Vitacura; [-33.3905, -70.5515]; Comisaría cuenta con baños
 ```
-
-
 
 Categorias:
 * Plazas
