@@ -98,7 +98,7 @@
 
 
 obs:
-- destacados arriba del mapa y abajo de filtros. ¿o no?
+    - implementar destacado tipo bold.
 
 
 notas:
