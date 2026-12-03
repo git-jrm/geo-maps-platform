@@ -96,8 +96,14 @@
 
 
 
-lugares:
--operacion rastrillo: recorrer y opinion real
+
 obs:
--crear un mapa del beinestar, asociar el mapa de clasificados seleccionados con el mapa del beinestar
--directorio de clasificados selectos aplicados en un mapa del bienestar.
+- destacados arriba del mapa y abajo de filtros. ¿o no?
+
+
+notas:
+- operacion rastrillo: recorrer y opinion real
+- crear un mapa del beinestar, asociar el mapa de clasificados seleccionados con el mapa del beinestar
+- directorio de clasificados selectos aplicados en un mapa del bienestar.
+
+
