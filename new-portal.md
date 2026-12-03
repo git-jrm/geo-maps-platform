@@ -4,7 +4,7 @@
 
 ```text
 +-----------------------------------------------------------------------+
-|  [x] Plazas   [ ] Parques   [x] Agua   [x] Café   [x] Baños           |
+|  [x] Agua   [X] Áreas verdes   [x] Baños   [x] Café   ...             |  <-- *categorías filtro*
 +-----------------------------------------------------------------------+
 |                                                                       |
 |                                                                       |
@@ -13,26 +13,36 @@
 |                                                                       |
 |                                                                       |
 +-----------------------+-----------------------+-----------------------+
-|      Sección 1        |      Sección 2        |      Sección 3        |
-|  (Destacados / Info)  |   (Lista / Detalles)  |  (Reseñas / Contacto) |
+|      Destacado 1      |    Destacado 2        |      Destacado 3      |
 +-----------------------+-----------------------+-----------------------+
 ```
 
+## Categorías filtro
+
+| Categoría filtro |
+| :--- |
+| Agua |
+| Áreas verdes |
+| Baños |
+| Café |
+| Comercio |
+| Comisaría |
+| Seguridad (Las Condes) |
+| Seguridad (Vitacura) |
+| Servicentro |
+
+## Destacados
+> **Regla de UI:** Tarjetas inferiores interactivas. Al hacer clic, el mapa hace *flyTo* a las `coords` del lugar y despliega su ficha.
+
+| Posición | Lugar (Ref. BD) | Etiqueta / Badge | Texto Corto (Card) |
+| :--- | :--- | :--- | :--- |
+| **Destacado 1** | Pronto Express Copec Rosario Norte | ☕ Café, Agua | Recomendación promo café + marraqueta. |
+| **Destacado 2** | Centro Comercial Apumanque | ☕ Servicios | Galería con baños, agua, café y comercio variado. |
+| **Destacado 3** | Parque Araucano | 🌳 Área Verde | Gran parque con baños gratuitos y acceso universal. |
+
 ## Lugares
 
-| Categoría | color-pin |
-| :--- | :--- |
-| Agua | Celeste (`#00B4D8`) |
-| Áreas verdes | Verde (`#2D6A4F`) |
-| Baños | Naranjo (`#F77F00`) |
-| Café | Café (`#6F4E37`) |
-| Comercio | Morado (`#7209B7`) |
-| Comisaría | Verde Carabineros (`#1B4332`) |
-| Seguridad (Las Condes) | Rojo (`#D00000`) |
-| Seguridad (Vitacura) | Amarillo (`#FFB703`) |
-| Servicentro | Gris (`#6C757D`) |
-
-| Nombre | Categorías | Dirección (Comuna) | coords | descripcion | color-pin |
+| Lugar | Categorías | Dirección (Comuna) | coords | descripcion | color-pin |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Pronto Express Copec Rosario Norte | Servicentro, Agua, Café, Baños | Rosario Nte 24, Las Condes | [-33.4102, -70.5696] | Agua, Café y otros | Gris |
 | Stop by Aramco | Servicentro, Tienda, Café | Av. Apoquindo 6421, Las Condes | [-33.4084, -70.5645] | Tienda de conveniencia, café y snacks | Gris |
@@ -80,3 +90,5 @@
 | Plaza Nicaragua | Áreas verdes | Las Tranqueras 1138 (límite Vitacura), Las Condes | [-33.4130, -70.5630] | Espacio abierto ideal para descanso. | Verde |
 | Plaza Brasilia | Áreas verdes | Av. Pdte. Kennedy Lateral / Brasilia, Las Condes | [-33.3976, -70.5678] | Área verde vecinal al sur de Av. Presidente Kennedy. | Verde |
 | Plaza Brasilia | Áreas verdes | Brasilia / Av. Pdte. Kennedy Lateral, Vitacura | [-33.3953, -70.5678] | Plaza residencial con áreas verdes al norte de Av. Presidente Kennedy. | Verde |
+
+
