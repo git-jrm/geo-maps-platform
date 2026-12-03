@@ -21,6 +21,7 @@
 
 | Categoría filtro |
 | :--- |
+| Destacados |
 | Agua |
 | Áreas verdes |
 | Baños |
@@ -31,8 +32,11 @@
 | Seguridad (Vitacura) |
 | Servicentro |
 
-## Destacados
+## Reglas de negocio
 > **Regla de UI:** Tarjetas inferiores interactivas. Al hacer clic, el mapa hace *flyTo* a las `coords` del lugar y despliega su ficha.
+> **Regla de Destacados:** El checkbox de destacados muestra exclusivamente los 3 destacados.
+> **Regla de Inicio:** Al cargar la pagina por primera vez los checkboxs que deben estar marcados al inicio son: Destacados, Agua, Áreas verdes, Baños y Café. Los otros no marcados inicialmente, pero todos funcionales.
+
 
 | Posición | Lugar (Ref. BD) | Etiqueta / Badge | Texto Corto (Card) |
 | :--- | :--- | :--- | :--- |
