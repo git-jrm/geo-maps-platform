@@ -93,3 +93,11 @@
 | Plaza Nicaragua | Áreas verdes | Las Tranqueras 1138 (límite Vitacura), Las Condes | [-33.4130, -70.5630] | Espacio abierto ideal para descanso. | Verde |
 | Plaza Brasilia | Áreas verdes | Av. Pdte. Kennedy Lateral / Brasilia, Las Condes | [-33.3976, -70.5678] | Área verde vecinal al sur de Av. Presidente Kennedy. | Verde |
 | Plaza Brasilia | Áreas verdes | Brasilia / Av. Pdte. Kennedy Lateral, Vitacura | [-33.3953, -70.5678] | Plaza residencial con áreas verdes al norte de Av. Presidente Kennedy. | Verde |
+
+
+
+lugares:
+-operacion rastrillo: recorrer y opinion real
+obs:
+-crear un mapa del beinestar, asociar el mapa de clasificados seleccionados con el mapa del beinestar
+-directorio de clasificados selectos aplicados en un mapa del bienestar.
