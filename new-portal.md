@@ -72,6 +72,7 @@
 | Prefectura Seguridad Privada (OS10) | Comisaría, Seguridad | Los Militares 4221, Las Condes | [-33.4088, -70.5842] | Unidad administrativa y fiscalización de seguridad privada. | Verde Carabineros |
 | Subcomisaría Serv. Diplomáticos | Comisaría, Seguridad | Polobanda 1941, Las Condes | [-33.4235, -70.5765] | Unidad policial dedicada a resguardo de sedes diplomáticas. | Verde Carabineros |
 | Seguridad Ciudadana Las Condes | Seguridad Municipal, Seguridad | Patagonia 29, Las Condes | [-33.4021, -70.5768] | Central operativa de seguridad y vigilancia municipal (1402). | Rojo |
+| Seguridad Ciudadana Las Condes | Seguridad Municipal, Seguridad | Av. Apoquindo / Manquehue Sur, Las Condes | [-33.4094, -70.5693] | Punto de seguridad y vigilancia municipal (1402). | Rojo |
 | Centro de Seguridad Vecinal Portada Fleming | Seguridad Municipal, Seguridad | Av. Alexander Fleming 9330, Las Condes | [-33.4216, -70.5441] | Punto de monitoreo y patrullaje preventivo sector oriente. | Rojo |
 | Seguridad Ciudadana Vitacura | Seguridad Municipal, Seguridad | Av. Bicentenario 3800, Vitacura | [-33.3986, -70.6012] | Dirección de seguridad pública y prevención comunal (1403). | Amarillo |
 | Baños Parque Araucano | Baños | Av. Presidente Riesco 5782, Las Condes | [-33.4052, -70.5762] | Servicios higiénicos gratuitos con acceso universal en parque. | Naranjo |
