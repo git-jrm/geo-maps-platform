@@ -100,6 +100,18 @@ fase 1: web
  - el check "baños" debe
  - indicar categoria "baño cliente" si la cafeteria tiene.
 
+ - cat:
+    <div class="filter-chip"><input type="checkbox" id="cb-agua" data-cat="Agua" /><label for="cb-agua">Agua</label></div>
+    <div class="filter-chip"><input type="checkbox" id="cb-av" data-cat="Áreas verdes" /><label for="cb-av">Áreas verdes</label></div>
+    <div class="filter-chip"><input type="checkbox" id="cb-banos" data-cat="Baños" /><label for="cb-banos">Baños</label></div>
+    <div class="filter-chip"><input type="checkbox" id="cb-cafe" data-cat="Café" /><label for="cb-cafe">Café</label></div>
+    <div class="filter-chip"><input type="checkbox" id="cb-com" data-cat="Comercio" /><label for="cb-com">Comercio</label></div>
+    <div class="filter-chip"><input type="checkbox" id="cb-pol" data-cat="Comisaría" /><label for="cb-pol">Comisaría</label></div>
+    <div class="filter-chip"><input type="checkbox" id="cb-farm" data-cat="Farmacias" /><label for="cb-farm">Farmacias</label></div>
+    <div class="filter-chip"><input type="checkbox" id="cb-seg" data-cat="Seguridad" /><label for="cb-seg">Seguridad</label></div>
+    <div class="filter-chip"><input type="checkbox" id="cb-srv" data-cat="Servicentro" /><label for="cb-srv">Servicentro</label></div>
+    <div class="filter-chip"><input type="checkbox" id="cb-veg" data-cat="Vegetales" /><label for="cb-veg">Vegetales</label></div>
+
 fase 2: 
 - pulir lista de lugares en el mapa.
 - pulir lista de lugares in situ.
