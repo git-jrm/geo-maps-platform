@@ -95,17 +95,18 @@
 | Plaza Brasilia | Áreas verdes | Brasilia / Av. Pdte. Kennedy Lateral, Vitacura | [-33.3953, -70.5678] | Plaza residencial con áreas verdes al norte de Av. Presidente Kennedy. | Verde |
 
 
+fase 1: web
+ - indicar categoria "baño pagado" o "baño gratis" en lugares baño.
+ - el check "baños" debe
+ - indicar categoria "baño cliente" si la cafeteria tiene.
 
+fase 2: 
+- pulir lista de lugares en el mapa.
+- pulir lista de lugares in situ.
 
-obs:
-    - implementar destacado tipo bold.
-
+fase 3: lanzamiento
 
 notas:
 - operacion rastrillo: recorrer y opinion real
 - crear un mapa del beinestar, asociar el mapa de clasificados seleccionados con el mapa del beinestar
 - directorio de clasificados selectos aplicados en un mapa del bienestar.
-
-
-cmanquehue:
-contactomanquehue
