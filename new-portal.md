@@ -3,12 +3,12 @@
 Requerimiento: crear una plataforma tipo guía urbana que conecte el área Manquehue para compartir contactos y lugares destacados.
 
 ## Requerimientos
-- **REQ01 - Destacados al inicio:** Al cargar la página deben verse los destacados de la franja ya cargados en el mapa.
-- **REQ02 - Filtro por categorías:** El filtro carga dinámicamente un checkbox por cada categoría (`type`) leída en producción; al clicarlos muestran los pines como resultados.
-- **REQ03 - Destacados interactivos:** El destacado se comporta como el pin; al pasar el cursor sobre la tarjeta se abre el popup del pin y al clicarla hace *flyTo* a él y queda abierto.
-- **REQ04 - Flag de borradores:** Si URL incluye `?drafts=true`, la aplicación carga adicionalmente `drafts.json`, y renderizar todos los borradores visibles de inmediato en el mapa sin afectar el carrusel de destacados de producción.
-- **REQ05 - Estilo pin borrador:** Los pines `drafts.json` color blanco semitransparente (`rgba(255, 255, 255, 0.72)`), borde y punto cdentral magenta (`#ff00ff`), mayor prioridad de superposición (`zIndexOffset: 300`) y distintivo `DRAFT` en su popup.
-- **REQ06 - Glass card:** Implementar un nuevo tipo de tarjeta "featured-glass" (https://liquidglasshq.com/detail/liquid-glass-card,https://liquidglasshq.com/detail/liquid-glass-navigation).
+- **REQ01 - Destacados al inicio:** Al cargar la página deben verse los destacados de la franja ya cargados en el mapa. (OK)
+- **REQ02 - Filtro por categorías:** El filtro carga dinámicamente un checkbox por cada categoría (`type`) leída en producción; al clicarlos muestran los pines como resultados. (OK)
+- **REQ03 - Destacados interactivos:** El destacado se comporta como el pin; al pasar el cursor sobre la tarjeta se abre el popup del pin y al clicarla hace *flyTo* a él y queda abierto. (OK)
+- **REQ04 - Flag de borradores:** Si URL incluye `?drafts=true`, la aplicación carga adicionalmente `drafts.json`, y renderizar todos los borradores visibles de inmediato en el mapa sin afectar el carrusel de destacados de producción. (OK)
+- **REQ05 - Estilo pin borrador:** Los pines `drafts.json` color blanco semitransparente (`rgba(255, 255, 255, 0.72)`), borde y punto cdentral magenta (`#ff00ff`), mayor prioridad de superposición (`zIndexOffset: 300`) y distintivo `DRAFT` en su popup. (OK)
+- **REQ06 - Glass card:** Implementar un nuevo tipo de tarjeta "featured-glass" (https://liquidglasshq.com/detail/liquid-glass-card,https://liquidglasshq.com/detail/liquid-glass-navigation). (PENDING)
 
 ## Wireframe
     +---------------------------------------------------------+
