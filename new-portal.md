@@ -131,6 +131,7 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | published | [-33.42674887760673, -70.57885119299392] | Áreas verdes | Plaza Papa Juan Pablo II | Áreas verdes | Isabel La Católica / Sta. Adriana, Las Condes | Plaza tranquila con canil cerrado y bebederos. | |
 | published | [-33.397293013024395, -70.5670291237059] | Áreas verdes | Plaza Brasilia | Áreas verdes | Mario González esq. Brasilia, Las Condes | Área verde vecinal al sur de Av. Presidente Kennedy. | |
 | published | [-33.3952587637401, -70.56795007323663] | Áreas verdes | Plaza Brasilia | Áreas verdes | Fernando de Arguello esq. Brasilia, Vitacura | Plaza residencial con áreas verdes al norte de Av. Presidente Kennedy. | |
+| draft | [-33.414571525380794, -70.59852046338065] | Áreas verdes | Plaza Perú | Áreas verdes | Av. Isidora Goyenechea con Augusto Leguía Norte, Las Condes | Plaza urbana con fuente de agua, bancas y sombra. | |
 
 ### Baños - OK
 | status | xy | type | n | tags | d | desc | featured |
@@ -140,6 +141,7 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | published | [-33.414296337184275, -70.58469167429558] | Baños | Baños Subcentro Escuela Militar | Pagados, Agua | Subcentro, Las Condes | Baños públicos pagados dentro en galería comercial subcentro. | |
 | published | [-33.40364288190481, -70.57352739141214] | Baños | Baños Parque Araucano | Públicos, Agua | Av. Presidente Riesco con Rosario Nte, Las Condes | Servicios higiénicos gratuitos con acceso universal en parque. | |
 | published | [-33.40079891002582, -70.56726182604592] | Baños | Baños Parque Juan Pablo II | Públicos, Agua | Av. Presidente Riesco con Estocolmo, Las Condes | Sanitarios públicos gratuitos acceso Pdte. Riesco Estocolmo. | |
+| draft | [-33.4081, -70.5418] | Baños | Baños Pueblito Los Domínicos | Públicos, Agua | Av. Apoquindo 9085, Las Condes | Servicios higiénicos gratuitos al interior del centro artesanal. | |
 
 ## Café - OK
 | status | xy | type | n | tags | d | desc | featured |
@@ -162,26 +164,31 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | published | [-33.40143446326058, -70.51472207626571] | Cines | Cinépolis Paseo Los Domínicos | Cine, Comercio, Baños clientes, Estacionamientos | Camino El Alba 11969, Las Condes | Salas de cine tradicionales en centro comercial Paseo Los Domínicos. | |
 | published | [-33.4153437802433, -70.54128190364081] | Cines | Cinépolis Mallplaza Los Domínicos | Cine, 4DX, VIP, Comercio, Baños clientes | Av. Padre Hurtado Sur 875, Las Condes | Complejo de cine con salas tradicionales, 4DX y VIP en Mallplaza Los Domínicos. | |
 
-
-
 ## Cultura
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| published | [-33.40841354590613, -70.56476473347193] | Cultura | ... | ... | Las Condes | ... | |
-pueblito | Avenida Los Domínicos
-
+| draft | [-33.4076, -70.5418] | Cultura | Pueblito Los Dominicos | Cultura, Artesanía, Patrimonio, Comercio, Baños | acceso Av. Los Domínicos, Las Condes | Pueblo artesanal patrimonial con talleres de oficios, tiendas, gastronomía típica, jardines y baños. | |
+| draft | [-33.4080, -70.5425] | Cultura | Corporación Cultural de Las Condes (Los Dominicos) | Cultura, Teatro, Exposiciones, Artesanía, Baños | Av. Los Domínicos, Las Condes | Sede cultural en Los Dominicos con teatro, sala de exposiciones y actividades artísticas. | |
+| draft | [-33.4065, -70.5620] | Cultura | Corporación Cultural de Las Condes | Cultura, Exposiciones, Arte, Teatro, Baños | Av. Apoquindo 6570, Las Condes | Centro cultural en casona patrimonial con salas de exposición, jardines, biblioteca y talleres. | |
+| draft | [-33.4190, -70.5392] | Cultura | Casona Santa Rosa de Apoquindo | Cultura, Museo, Arte, Patrimonio, Baños | Av. Padre Hurtado Sur 1195, Las Condes | Casona histórica con el Museo de la Chilenidad y exposiciones temporales. | |
 
 ## Comercio
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| draft | [-33.4095, -70.5670] | Comercio | Centro Comercial Apumanque | Comercio, Baños clientes, Agua, Café | Av. Manquehue Sur 31, Las Condes | Galería comercial con tiendas variadas. | |
+| draft | [-33.40987898388022, -70.56734686902954] | Comercio | Centro Comercial Apumanque | Comercio, Baños clientes, Agua, Café | Av. Manquehue Sur 31, Las Condes | Galería comercial con tiendas variadas. | |
+| draft | [-33.410069565224255, -70.5706950055437] | Comercio | Caracol Vips | Comercio, Galería, Servicios, Baños clientes | Av. Apoquindo 5681, Las Condes | Galería comercial tipo caracol junto a Metro Manquehue con tiendas, servicios y reparaciones. | |
+| draft | [-33.408432677602136, -70.56479518848509] | Comercio | Rampa de las Flores | Comercio, Florerías, Galería | Av. Apoquindo 6415, Las Condes | Galería comercial tradicional especializada en florerías, arreglos florales y regalos. | |
 
 ## Farmacias
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| draft | [-33.4096, -70.5702] | Farmacias | Farmacia Cruz Verde Manquehue | Farmacias, Comercio | Av. Apoquindo 5701, Las Condes | Farmacia y productos de cuidado personal frente a Metro Manquehue. | |
-| draft | [-33.4098, -70.5675] | Farmacias | Farmacia Salcobrand Apumanque | Farmacias, Comercio | Av. Manquehue Sur 31, Las Condes | Farmacia en acceso principal de Centro Comercial Apumanque. | |
-| draft | [-33.4088, -70.5718] | Farmacias | Farmacia Ahumada Rosario Norte | Farmacias, Comercio | Rosario Norte 40, Las Condes | Farmacia con atención continuada en sector Nueva Las Condes. | |
+| draft | [-33.40962626341294, -70.5689965355551] | Farmacias | Farmacia Salcobrand Apoquindo | Farmacias, Comercio | Av. Apoquindo con Los Sargazos, Las Condes | Farmacia con venta de medicamentos y productos de cuidado personal. | |
+| draft | [-33.40966409219459, -70.56915916504575] | Farmacias | Farmacia Dr. Simi | Farmacias, Comercio | Av. Apoquindo con Los Sargazos, Las Condes | Farmacia con medicamentos genéricos, bioequivalentes y productos de salud. | |
+| draft | [-33.409570046316375, -70.56873115313496] | Farmacias | Farmacia Cruz Verde Apoquindo | Farmacias, Comercio | Av. Apoquindo con Los Sargazos, Las Condes | Farmacia y productos de cuidado personal en eje Av. Apoquindo. | |
+| draft | [-33.40933726934821, -70.56799563850966] | Farmacias | Ecofarmacia | Farmacias, Comercio | Av. Apoquindo / Av. Manquehue, Las Condes | Farmacia con medicamentos, dermocosmética y productos de cuidado personal. | |
+| draft | [-33.409589907450446, -70.56723680198962] | Farmacias | Farmacias Ahumada Apumanque | Farmacias, Comercio | Av. Manquehue Sur 31, Las Condes | Farmacia dentro de Centro Comercial Apumanque con medicamentos y perfumería. | |
+| draft | [-33.410652187807365, -70.56623151942408] | Farmacias | Farmacia Marketcare | Farmacias, Comercio | Av. Manquehue Sur 370, Las Condes | Farmacia con venta de medicamentos, suplementos y productos de cuidado personal. | |
+| draft | [-33.41082199152556, -70.56681341288741] | Farmacias | Farmacia Cruz Verde Manquehue Sur | Farmacias, Comercio | Av. Manquehue Sur / María Teresa, Las Condes | Farmacia y productos de cuidado personal en sector Manquehue Sur. | |
 
 ## Seguridad
 | status | xy | type | n | tags | d | desc | featured |
@@ -199,10 +206,10 @@ pueblito | Avenida Los Domínicos
 ## Verdulerías
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| published | [-33.41213084478826, -70.56041621411357] | Verdulerías | Mercado | Vegetales, Comercio, Agua | Av Sebastián Piñera, Las Condes | Vegetales frescos, hortalizas y productos naturales. | featured |
 | draft | [-33.4114, -70.5680] | Verdulerías | Verdulería El Huerto de Manquehue | Vegetales, Comercio, Agua | Av. Manquehue Sur 340, Las Condes | Frutas y verduras frescas seleccionadas del día. | |
 | draft | [-33.4090, -70.5662] | Verdulerías | Frutería y Verdulería Apoquindo | Vegetales, Comercio, Agua | Av. Apoquindo 6045, Las Condes | Variedad de vegetales, frutas de estación y frutos secos. | |
 | draft | [-33.4068, -70.5695] | Verdulerías | Mercado Orgánico La Huerta | Vegetales, Comercio, Agua | Estocolmo 385, Las Condes | Vegetales frescos, hortalizas y productos naturales. | |
-| published | [-33.41213084478826, -70.56041621411357] | Verdulerías | Mercado | Vegetales, Comercio, Agua | Av Sebastián Piñera, Las Condes | Vegetales frescos, hortalizas y productos naturales. | featured |
 
 ---
 ---
