@@ -2,6 +2,26 @@
 
 Requerimiento: crear una plataforma tipo guía urbana que conecte el área Manquehue para compartir contactos y lugares destacados.
 
+## Requerimientos
+- **REQ01 - Destacados al inicio:** Al cargar la página deben verse los destacados de la franja ya cargados en el mapa.
+- **REQ02 - Filtro por categorías:** El filtro carga dinámicamente un checkbox por cada categoría (`type`) leída en producción; al clicarlos muestran los pines como resultados.
+- **REQ03 - Destacados interactivos:** El destacado se comporta como el pin; al pasar el cursor sobre la tarjeta se abre el popup del pin y al clicarla hace *flyTo* a él y queda abierto.
+- **REQ04 - Flag de borradores:** Si URL incluye `?drafts=true`, la aplicación carga adicionalmente `drafts.json`, y renderizar todos los borradores visibles de inmediato en el mapa sin afectar el carrusel de destacados de producción.
+- **REQ05 - Estilo pin borrador:** Los pines `drafts.json` color blanco semitransparente (`rgba(255, 255, 255, 0.72)`), borde y punto cdentral magenta (`#ff00ff`), mayor prioridad de superposición (`zIndexOffset: 300`) y distintivo `DRAFT` en su popup.
+- **REQ06 - Glass card:** Implementar un nuevo tipo de tarjeta "featured-glass" (https://liquidglasshq.com/detail/liquid-glass-card,https://liquidglasshq.com/detail/liquid-glass-navigation).
+
+## Wireframe
+    +---------------------------------------------------------+
+    |  [X] Áreas verdes   [x] Baños   [x] Café  ...        |  <-- filtro: *type*
+    +---------------------------------------------------------+
+    |    Destacado 1    |  Destacado 2    |    Destacado 3    |
+    +-------------------+-----------------+-------------------+
+    |                                                         |
+    |                         MAPA GRANDE                     |
+    |                 (Resultados / Pines)                    |
+    |                                                         |
+    +---------------------------------------------------------+
+
 ## Lanzamiento de Categorías
 
 | Fase | Categorías | Notas / Detalles |
@@ -10,11 +30,6 @@ Requerimiento: crear una plataforma tipo guía urbana que conecte el área Manqu
 | **Fase 2**: Lanzamiento destacados | Clasificados | Versión simple de clasificados destacados |
 | **Fase N** *(Explorar para analizar)* | Agua<br>Bienestar<br>Café<br>Seguridad<br>Servicentros<br>Turismo<br>Clasificados<br>Directorio<br>Contactos | Servicentros (tag)<br>Clasificados (Ofrezco/Necesito: Producto/Servicio: Arriendos/Habitaciones) |
 | **Descartados** | Llaves<br>Contacto | — |
-
-
-
-
-
 
 ### Sistema de Núcleo Invariante
 Cambio de color de negro a verde en destacados de categorias seleccionadas como agrupación perceptiva de destacados.
@@ -40,32 +55,6 @@ sol: usar verde más claro.
 | Destacado fijo | Verde · punto y borde blanco | Verde (`★ Destacado`) | Fijo (izquierda) | `featured-fix` |
 | Destacado Gold | Verde · punto y borde dorado | Dorado (`★ Destacado`) | Carrusel | `featured-gold` (ex-featured-premium) |
 | Destacado Gold fijo | Verde · punto y borde dorado | Dorado (`★ Destacado`) | Fijo (izquierda) | `featured-gold-fix` (ex-featured-premium-fix) |
-
-
-## Desglose de requerimientos
-- **REQ01 - Destacados al inicio:** Al cargar la página deben verse los destacados de la franja ya cargados en el mapa.
-- **REQ02 - Filtro por categorías:** El filtro carga dinámicamente un checkbox por cada categoría (`type`) leída en producción; al clicarlos muestran los pines como resultados.
-- **REQ03 - Destacados interactivos:** El destacado se comporta como el pin; al pasar el cursor sobre la tarjeta se abre el popup del pin y al clicarla hace *flyTo* a él y queda abierto.
-- **REQ04 - Flag de borradores:** Si URL incluye `?drafts=true`, la aplicación carga adicionalmente `drafts.json`, y renderizar todos los borradores visibles de inmediato en el mapa sin afectar el carrusel de destacados de producción.
-- **REQ05 - Estilo pin borrador:** Los pines `drafts.json` color blanco semitransparente (`rgba(255, 255, 255, 0.72)`), borde y punto cdentral magenta (`#ff00ff`), mayor prioridad de superposición (`zIndexOffset: 300`) y distintivo `DRAFT` en su popup.
-- **REQ06 - Glass card:** Implementar un nuevo tipo de tarjeta "featured-glass" (https://liquidglasshq.com/detail/liquid-glass-card,https://liquidglasshq.com/detail/liquid-glass-navigation).
-
-- lo haria
-
-## Wireframe
-
-    +-----------------------------------------------------------------------+
-    |  [x] Agua   [X] Áreas verdes   [x] Baños   [x] Café   ...             |  <-- filtro: *type*
-    +-----------------------------------------------------------------------+
-    |      Destacado 1      |    Destacado 2        |      Destacado 3      |
-    +-----------------------+-----------------------+-----------------------+
-    |                                                                       |
-    |                                                                       |
-    |                              MAPA GRANDE                              |
-    |                         (Resultados / Pines)                          |
-    |                                                                       |
-    |                                                                       |
-    +-----------------------+-----------------------+-----------------------+
 
 
 ## Fuente de la verdad y generación de archivos JSON
@@ -174,12 +163,6 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | draft | [-33.4096, -70.5702] | Farmacias | Farmacia Cruz Verde Manquehue | Farmacias, Comercio | Av. Apoquindo 5701, Las Condes | Farmacia y productos de cuidado personal frente a Metro Manquehue. | |
 | draft | [-33.4098, -70.5675] | Farmacias | Farmacia Salcobrand Apumanque | Farmacias, Comercio | Av. Manquehue Sur 31, Las Condes | Farmacia en acceso principal de Centro Comercial Apumanque. | |
 | draft | [-33.4088, -70.5718] | Farmacias | Farmacia Ahumada Rosario Norte | Farmacias, Comercio | Rosario Norte 40, Las Condes | Farmacia con atención continuada en sector Nueva Las Condes. | |
-
-## Lugares - Llaves
-| status | xy | type | n | tags | d | desc | featured |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| published | [-33.40819098842231, -70.55331698504023] | Llaves | Copias de llaves | Llaves, $, Efectivo•Tarjeta | Las Condes | Copias de llaves. | |
-| published | [-33.41009146185921, -70.57001253820732] | Llaves | Copias de llaves | Llaves, $$, Efectivo | Las Condes | Copias de llaves. | |
 
 ## Lugares - Seguridad
 | status | xy | type | n | tags | d | desc | featured |
