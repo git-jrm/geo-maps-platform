@@ -56,7 +56,6 @@ sol: usar verde más claro.
 | Destacado Gold | Verde · punto y borde dorado | Dorado (`★ Destacado`) | Carrusel | `featured-gold` (ex-featured-premium) |
 | Destacado Gold fijo | Verde · punto y borde dorado | Dorado (`★ Destacado`) | Fijo (izquierda) | `featured-gold-fix` (ex-featured-premium-fix) |
 
-
 ## Fuente de la verdad y generación de archivos JSON
 
 Este documento (`.md`) es la **única fuente de la verdad (SSOT)** de todos los lugares. A partir de las tablas definidas más abajo, se deben generar siempre **dos archivos JSON estáticos** excluyendo el campo `status` del objeto final:
