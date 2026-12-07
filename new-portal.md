@@ -99,7 +99,7 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 
 ## LUGARES FASE 1
 
-### Áreas verdes
+### Áreas verdes - OK
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | published | [-33.412914089805064, -70.57019867606523] | Áreas verdes | Plaza del Inca | Áreas verdes, Esparcimiento | La Capitanía con Del Inca | Plaza ovalada con canil, juegos infantiles y sombra. | featured |
@@ -132,15 +132,16 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | published | [-33.397293013024395, -70.5670291237059] | Áreas verdes | Plaza Brasilia | Áreas verdes | Mario González esq. Brasilia, Las Condes | Área verde vecinal al sur de Av. Presidente Kennedy. | |
 | published | [-33.3952587637401, -70.56795007323663] | Áreas verdes | Plaza Brasilia | Áreas verdes | Fernando de Arguello esq. Brasilia, Vitacura | Plaza residencial con áreas verdes al norte de Av. Presidente Kennedy. | |
 
-### Baños
+### Baños - OK
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| published | [-33.40364288190481, -70.57352739141214] | Baños | Baños Parque Araucano | Públicos, Agua | Av. Presidente Riesco 5782, Las Condes | Servicios higiénicos gratuitos con acceso universal en parque. | |
-| draft | [-33.4142, -70.5838] | Baños | Baños Subcentro Escuela Militar | Pagados, Agua | Av. Apoquindo 4411 (interior), Las Condes | Baños públicos pagados en galería comercial. | |
-| published | [-33.409836906050536, -70.56735271762705] | Baños | Baños Apumanque | Públicos, Agua | Av. Manquehue Sur 31, Las Condes | Servicios higiénicos gratuitos y accesibles dentro de centro comercial. | |
-| draft | [-33.4008, -70.5672] | Baños | Baños Parque Juan Pablo II | Públicos, Agua | Cerro Colorado 6130, Las Condes | Sanitarios públicos gratuitos acceso Pdte. Riesco Estocolmo. | |
+| published | [-33.4097390639714, -70.56708107537264] | Baños | Baños Apumanque por Manquehue | Públicos, Agua | Av. Manquehue Sur 31, Las Condes | Servicios higiénicos gratuitos: Nivel -1 acceso por Manquehue. | |
+| published | [-33.40987269319149, -70.56774482258236] | Baños | Baños Apumanque zona escaleras centrales | Públicos, Agua | Apumanque, Las Condes | Servicios higiénicos gratuitos: Zona central escaleras dentro de centro comercial. | |
+| published | [-33.414296337184275, -70.58469167429558] | Baños | Baños Subcentro Escuela Militar | Pagados, Agua | Subcentro, Las Condes | Baños públicos pagados dentro en galería comercial subcentro. | |
+| published | [-33.40364288190481, -70.57352739141214] | Baños | Baños Parque Araucano | Públicos, Agua | Av. Presidente Riesco con Rosario Nte, Las Condes | Servicios higiénicos gratuitos con acceso universal en parque. | |
+| published | [-33.40079891002582, -70.56726182604592] | Baños | Baños Parque Juan Pablo II | Públicos, Agua | Av. Presidente Riesco con Estocolmo, Las Condes | Sanitarios públicos gratuitos acceso Pdte. Riesco Estocolmo. | |
 
-## Café
+## Café - OK
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | published | [-33.41044362647054, -70.57034828562276] | Café | Pastelería Roggendorf | Servicentro, Agua, Café, Baños clientes | Rosario Nte 24, Las Condes | Agua, Café y otros | featured |
@@ -149,9 +150,19 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | published | [-33.41052025216546, -70.56626106370491] | Café | Café Gattuso | Cafetería, Café, Baños clientes | Av. Manquehue Sur 370, Las Condes | Café de especialidad, jugos, repostería y baños | featured |
 | published | [-33.411199496690195, -70.56564833991564] | Café | El Rincón de María Teresa | Cafetería, Café | María Teresa 6229, Las Condes | Café de especialidad, dulces, jardín y papelería Indigo de Papel | featured |
 
-## Cines
+### Cines
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| published | [-33.40206958772903, -70.57871533533807] | Cines | Cinépolis Parque Arauco | Cine, IMAX, 4DX, VIP, Comercio, Baños clientes | Av. Presidente Kennedy 5413, Las Condes | Complejo de cine con salas tradicionales, VIP, 4DX e IMAX en Parque Arauco. | |
+| published | [-33.39120273977077, -70.54493738256838] | Cines | Cinemark Alto Las Condes | Cine, XD, Premier, Comercio, Baños clientes | Av. Presidente Kennedy 9001, Las Condes | Complejo de cine con salas tradicionales, XD y Premier en Alto Las Condes. | |
+| published | [-33.39869318244419, -70.5985183702277] | Cines | Cinépolis Casa Costanera | Cine, VIP, Comercio, Baños clientes | Av. Nueva Costanera 3900, Vitacura | Salas de cine tradicionales y formato VIP en centro comercial Casa Costanera. | |
+| published | [-33.44746484326967, -70.5709052598032] | Cines | Cinépolis La Reina | Cine, Comercio, Baños clientes, Estacionamientos | Av. Ossa 655, La Reina | Complejo de salas de cine tradicionales con estacionamiento en Av. Ossa. | |
+| published | [-33.418009923021714, -70.60665867477222] | Cines | Cineplanet Costanera Center | Cine, 4DX, VIP, Comercio, Baños clientes | Av. Andrés Bello 2425, Providencia | Complejo de cine con salas tradicionales, 4DX y VIP en Costanera Center. | |
+| published | [-33.45214082064357, -70.56982247538409] | Cines | Cinépolis Mallplaza Egaña | Cine, IMAX, 4DX, VIP, Comercio, Baños clientes | Av. Larraín 5862, La Reina | Complejo de cine con salas IMAX, 4DX, VIP y tradicionales en Mallplaza Egaña. | |
+| published | [-33.40143446326058, -70.51472207626571] | Cines | Cinépolis Paseo Los Domínicos | Cine, Comercio, Baños clientes, Estacionamientos | Camino El Alba 11969, Las Condes | Salas de cine tradicionales en centro comercial Paseo Los Domínicos. | |
+| published | [-33.4153437802433, -70.54128190364081] | Cines | Cinépolis Mallplaza Los Domínicos | Cine, 4DX, VIP, Comercio, Baños clientes | Av. Padre Hurtado Sur 875, Las Condes | Complejo de cine con salas tradicionales, 4DX y VIP en Mallplaza Los Domínicos. | |
+
+
 
 ## Cultura
 | status | xy | type | n | tags | d | desc | featured |
