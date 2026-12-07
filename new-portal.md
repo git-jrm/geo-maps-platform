@@ -12,7 +12,7 @@ Requerimiento: crear una plataforma tipo guía urbana que conecte el área Manqu
 
 ## Wireframe
     +---------------------------------------------------------+
-    |  [X] Áreas verdes   [x] Baños   [x] Café  ...        |  <-- filtro: *type*
+    |  [X] Áreas verdes   [x] Baños   [x] Café  ...           |  <-- filtro: *type*
     +---------------------------------------------------------+
     |    Destacado 1    |  Destacado 2    |    Destacado 3    |
     +-------------------+-----------------+-------------------+
@@ -23,13 +23,33 @@ Requerimiento: crear una plataforma tipo guía urbana que conecte el área Manqu
     +---------------------------------------------------------+
 
 ## Lanzamiento de Categorías
-
 | Fase | Categorías | Notas / Detalles |
 | :--- | :--- | :--- |
-| **Fase 1**: Lanzamiento inicial | Áreas verdes<br>Baños<br>Farmacias<br>Cines<br>Cultura<br>Comercio<br>Verdulerías | Versión mínima (MVP) |
+| **Fase 1**: Lanzamiento inicial | Áreas verdes<br>Baños<br>Café<br>Cines<br>Comercio<br>Cultura<br>Farmacias<br>Seguridad<br>Verdulerías | Versión mínima (MVP) |
 | **Fase 2**: Lanzamiento destacados | Clasificados | Versión simple de clasificados destacados |
-| **Fase N** *(Explorar para analizar)* | Agua<br>Bienestar<br>Café<br>Seguridad<br>Servicentros<br>Turismo<br>Clasificados<br>Directorio<br>Contactos | Servicentros (tag)<br>Clasificados (Ofrezco/Necesito: Producto/Servicio: Arriendos/Habitaciones) |
+| **Fase N** *(Explorar para analizar)* | Agua<br>Bienestar<br><br><br>Servicentros<br>Turismo<br>Clasificados<br>Directorio<br>Contactos | Clasificados (Ofrezco/Necesito: Producto/Servicio: Arriendos/Habitaciones)<br>Servicentros (tag) |
 | **Descartados** | Llaves<br>Contacto | — |
+
+| Fase | Cadenas |
+| :--- | :--- |
+| **Fase 1** | c<br>conecta<br>café<br>cine<br>comercio<br>cultura<br>comuna<br>ciudad<br>centro |
+| **Fase 2 y N** | contactos<br>compendio<br>clasificados<br>cicerone |
+
+
+### Enfoques de Secuencia (Prefijos)
+
+**I. Guía Viva - Verbos de acción**: Invitaciones directas a interactuar con el barrio y el mapa.
+- **Cadenas**: `c`, `conecta`, `conoce`, `camina`, `comparte`, `compra`, `consulta`, `cuida`
+
+**II. Bienestar y Pausa - Sensorial**: Prioriza calma, entorno y cercanía para transmitir equilibrio cotidiano.
+- **Cadenas**: `c`, `calma`, `camina`, `café`, `cultura`, `cuidado`, `cerca`, `comunidad`
+
+**III. Zoom In - De la urbe al encuentro personal**: Ubica primero el contexto macro y cierra el lente hasta llegar a la experiencia íntima.
+- **Fase 1**: `c`, `ciudad`, `comuna`, `centro`, `comercio`, `cultura`, `cine`, `café`, `conecta`
+
+**IV. Propósito → Disfrute → Territorio**: Abre declarando qué hace la plataforma, pasa al estilo de vida y cierra con escala geográfica.
+- **Fase 1**: `c`, `conecta`, `café`, `cultura`, `cine`, `comercio`, `centro`, `comuna`, `ciudad`
+
 
 ### Sistema de Núcleo Invariante
 Cambio de color de negro a verde en destacados de categorias seleccionadas como agrupación perceptiva de destacados.
@@ -77,18 +97,11 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | `desc` | `desc` | Sí | Descripción breve del lugar. |
 | `featured` | `featured` | No | Nivel de destacado: `featured`, `featured-premium`, `featured-premium-fix` o vacío (se omite la clave en JSON si está vacío). |
 
-# LUGARES
+## LUGARES FASE 1
 
-## FASE 1 - Áreas verdes
+### Áreas verdes
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| draft | [-33.4022, -70.5724] | Áreas verdes | Parque Araucano | Áreas verdes, Baños | Av. Presidente Riesco 5877, Las Condes | Gran área verde con rosedal, canchas y juegos. | |
-| draft | [-33.4003, -70.5679] | Áreas verdes | Parque Juan Pablo II | Áreas verdes, Baños | Cerro Colorado 6130, Las Condes | Parque cuenta con baños | |
-| draft | [-33.4080, -70.5418] | Áreas verdes | Parque Los Dominicos | Áreas verdes | Av. Apoquindo 9085, Las Condes | Parque patrimonial junto al Pueblito Los Dominicos. | |
-| draft | [-33.4285, -70.5515] | Áreas verdes | Parque Padre Hurtado | Áreas verdes | Av. Francisco Bilbao 8105, Las Condes | Extenso parque intercomunal con quinchos y zonas familiares. | |
-| draft | [-33.3961, -70.5369] | Áreas verdes | Parque Cerro Calán | Áreas verdes | Camino del Observatorio 1515, Las Condes | Sendero peatonal en Cerro Calán. | |
-| draft | [-33.4153, -70.5382] | Áreas verdes | Parque Santa Rosa de Apoquindo | Áreas verdes, Baños | Av. Cristóbal Colón 8914, Las Condes | Parque barrial con áreas verdes, juegos y baños. | |
-| draft | [-33.3958, -70.5638] | Áreas verdes | Parque Cuauhtémoc | Áreas verdes | Av. Pdte. Kennedy Lateral 6461, Vitacura | Parque lineal con juegos infantiles y estaciones de ejercicio. | |
 | published | [-33.412914089805064, -70.57019867606523] | Áreas verdes | Plaza del Inca | Áreas verdes | La Capitanía 442, Las Condes | Plaza ovalada con canil, juegos infantiles y sombra. | featured |
 | published | [-33.41394907127003, -70.55840319782948] | Áreas verdes | Plaza IV Centenario | Áreas verdes | IV Centenario, Las Condes | Plaza ovalada con canil, juegos infantiles y sombra. | |
 | published | [-33.4144460892731, -70.55721496666324] | Áreas verdes | Plaza Cordova Capital | Áreas verdes | VI Centenario, Las Condes | Plaza ovalada con canil, juegos infantiles y sombra. | |
@@ -99,17 +112,24 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | published | [-33.41121435300277, -70.57500696720585] | Áreas verdes | Plaza Antonio Pigafetta | Áreas verdes | Av. Apoquindo, Las Condes | Plaza, juegos infantiles y sombra. | |
 | published | [-33.41001065836165, -70.5699415581997] | Áreas verdes | Plaza Plazuela Apoquindo | Áreas verdes | Saturno, Las Condes | Plaza, juegos infantiles y sombra. | |
 | published | [-33.40861789120131, -70.56582893237024] | Áreas verdes | Plaza Plazoleta IV Centenario | Áreas verdes | Apoquindo-Piñera, Las Condes | Plaza, juegos infantiles y sombra. | |
+| published | [-33.41388112678805, -70.59216796204] | Áreas verdes | Plaza Loreto | Áreas verdes | Av. El Golf 40, Las Condes | Plaza vecinal tranquila con áreas verdes. | |
+| published | [-33.38902252738233, -70.55339763429406] | Áreas verdes | Plaza Nicaragua | Áreas verdes | Las Tranquera, Vitacura | Espacio abierto ideal para descanso. | |
+| published | [-33.389257749774224, -70.55240399858322] | Áreas verdes | Plaza Panamá | Áreas verdes | Las Tranquera, Vitacura | Espacio abierto ideal para descanso. | |
+| draft | [-33.4022, -70.5724] | Áreas verdes | Parque Araucano | Áreas verdes, Baños | Av. Presidente Riesco 5877, Las Condes | Gran área verde con rosedal, canchas y juegos. | |
+| draft | [-33.4003, -70.5679] | Áreas verdes | Parque Juan Pablo II | Áreas verdes, Baños | Cerro Colorado 6130, Las Condes | Parque cuenta con baños | |
+| draft | [-33.4080, -70.5418] | Áreas verdes | Parque Los Dominicos | Áreas verdes | Av. Apoquindo 9085, Las Condes | Parque patrimonial junto al Pueblito Los Dominicos. | |
+| draft | [-33.4285, -70.5515] | Áreas verdes | Parque Padre Hurtado | Áreas verdes | Av. Francisco Bilbao 8105, Las Condes | Extenso parque intercomunal con quinchos y zonas familiares. | |
+| draft | [-33.3961, -70.5369] | Áreas verdes | Parque Cerro Calán | Áreas verdes | Camino del Observatorio 1515, Las Condes | Sendero peatonal en Cerro Calán. | |
+| draft | [-33.4153, -70.5382] | Áreas verdes | Parque Santa Rosa de Apoquindo | Áreas verdes, Baños | Av. Cristóbal Colón 8914, Las Condes | Parque barrial con áreas verdes, juegos y baños. | |
+| draft | [-33.3958, -70.5638] | Áreas verdes | Parque Cuauhtémoc | Áreas verdes | Av. Pdte. Kennedy Lateral 6461, Vitacura | Parque lineal con juegos infantiles y estaciones de ejercicio. | |
 | draft | [-33.4150, -70.5890] | Áreas verdes | Plaza La Concordia | Áreas verdes | Sector El Golf / La Concordia, Las Condes | Plaza residencial con juegos infantiles y zona canina. | |
 | draft | [-33.4265, -70.5630] | Áreas verdes | Plaza María Luisa Bombal | Áreas verdes | IV Centenario esq. Alexander Fleming, Las Condes | Plaza de barrio con máquinas de calistenia. | |
 | draft | [-33.4060, -70.5180] | Áreas verdes | Plaza La Comarca | Áreas verdes | Av. Pdte. Sebastián Piñera Echenique, Las Condes | Espacio vecinal con multicancha, ciclovía y juegos. | |
 | draft | [-33.4310, -70.5685] | Áreas verdes | Plaza Papa Juan Pablo II | Áreas verdes | Santa Adriana / Bilbao, Las Condes | Plaza tranquila con canil cerrado y bebederos. | |
-| published | [-33.41388112678805, -70.59216796204] | Áreas verdes | Plaza Loreto | Áreas verdes | Av. El Golf 40, Las Condes | Plaza vecinal tranquila con áreas verdes. | |
-| published | [-33.38902252738233, -70.55339763429406] | Áreas verdes | Plaza Nicaragua | Áreas verdes | Las Tranquera, Vitacura | Espacio abierto ideal para descanso. | |
-| published | [-33.389257749774224, -70.55240399858322] | Áreas verdes | Plaza Panamá | Áreas verdes | Las Tranquera, Vitacura | Espacio abierto ideal para descanso. | |
 | draft | [-33.3976, -70.5678] | Áreas verdes | Plaza Brasilia | Áreas verdes | Av. Pdte. Kennedy Lateral / Brasilia, Las Condes | Área verde vecinal al sur de Av. Presidente Kennedy. | |
 | draft | [-33.3953, -70.5678] | Áreas verdes | Plaza Brasilia | Áreas verdes | Brasilia / Av. Pdte. Kennedy Lateral, Vitacura | Plaza residencial con áreas verdes al norte de Av. Presidente Kennedy. | |
 
-## FASE 1 - Baños
+### Baños
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | published | [-33.40364288190481, -70.57352739141214] | Baños | Baños Parque Araucano | Públicos, Agua | Av. Presidente Riesco 5782, Las Condes | Servicios higiénicos gratuitos con acceso universal en parque. | |
@@ -117,7 +137,7 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | published | [-33.409836906050536, -70.56735271762705] | Baños | Baños Apumanque | Públicos, Agua | Av. Manquehue Sur 31, Las Condes | Servicios higiénicos gratuitos y accesibles dentro de centro comercial. | |
 | draft | [-33.4008, -70.5672] | Baños | Baños Parque Juan Pablo II | Públicos, Agua | Cerro Colorado 6130, Las Condes | Sanitarios públicos gratuitos acceso Pdte. Riesco Estocolmo. | |
 
-## Lugares - Café
+## Café
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | published | [-33.41044362647054, -70.57034828562276] | Café | Pastelería Roggendorf | Servicentro, Agua, Café, Baños clientes | Rosario Nte 24, Las Condes | Agua, Café y otros | featured |
@@ -126,28 +146,28 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | published | [-33.41052025216546, -70.56626106370491] | Café | Café Gattuso | Cafetería, Café, Baños clientes | Av. Manquehue Sur 370, Las Condes | Café de especialidad, jugos, repostería y baños | featured |
 | published | [-33.411199496690195, -70.56564833991564] | Café | El Rincón de María Teresa | Cafetería, Café | María Teresa 6229, Las Condes | Café de especialidad, dulces, jardín y papelería Indigo de Papel | featured-premium |
 
-## FASE 1 - Cines
+## Cines
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 
-## FASE 1 - Cultura
+## Cultura
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| published | [-33.40841354590613, -70.56476473347193] | Cultura | Fariña cerrajería | Llaves, $$$, Tarjeta | Las Condes | Copias de llaves. | |
+| published | [-33.40841354590613, -70.56476473347193] | Cultura | ... | ... | Las Condes | ... | |
 
-## FASE 1 - Comercio
+## Comercio
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | draft | [-33.4095, -70.5670] | Comercio | Centro Comercial Apumanque | Comercio, Baños clientes, Agua, Café | Av. Manquehue Sur 31, Las Condes | Galería comercial con tiendas variadas. | |
 
-## FASE 1 - Farmacias
+## Farmacias
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | draft | [-33.4096, -70.5702] | Farmacias | Farmacia Cruz Verde Manquehue | Farmacias, Comercio | Av. Apoquindo 5701, Las Condes | Farmacia y productos de cuidado personal frente a Metro Manquehue. | |
 | draft | [-33.4098, -70.5675] | Farmacias | Farmacia Salcobrand Apumanque | Farmacias, Comercio | Av. Manquehue Sur 31, Las Condes | Farmacia en acceso principal de Centro Comercial Apumanque. | |
 | draft | [-33.4088, -70.5718] | Farmacias | Farmacia Ahumada Rosario Norte | Farmacias, Comercio | Rosario Norte 40, Las Condes | Farmacia con atención continuada en sector Nueva Las Condes. | |
 
-## FASE 1 - Seguridad
+## Seguridad
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | draft | [-33.3942, -70.5562] | Seguridad | 17ª Comisaría Las Condes | Comisaría, Seguridad | Las Tranqueras 840, Las Condes | Comisaría principal del sector poniente y centro. | |
@@ -160,7 +180,7 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | draft | [-33.4216, -70.5441] | Seguridad | Centro de Seguridad Vecinal Portada Fleming | Seguridad Municipal, Seguridad | Av. Alexander Fleming 9330, Las Condes | Punto de monitoreo y patrullaje preventivo sector oriente. | |
 | draft | [-33.3986, -70.6012] | Seguridad | Seguridad Ciudadana Vitacura | Seguridad Municipal, Seguridad | Av. Bicentenario 3800, Vitacura | Dirección de seguridad pública y prevención comunal (1403). | |
 
-## FASE 1 - Verdulerías
+## Verdulerías
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | draft | [-33.4114, -70.5680] | Verdulerías | Verdulería El Huerto de Manquehue | Vegetales, Comercio, Agua | Av. Manquehue Sur 340, Las Condes | Frutas y verduras frescas seleccionadas del día. | |
@@ -172,25 +192,27 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 ---
 ---
 
-## FASE 2 - Bienestar
+## LUGARES FASE 2 y N
+
+### Bienestar
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | published | [-33.409132169839005, -70.56725850301794] | Bienestar | Bienestar Integral | Bienestar, Terapia | Las Condes | Bienestar físico, mental o intelectual, social, espiritual o de propósito, ocupacional o financiero, ambiental. | |
 | published | [-33.409132169839005, -70.56725850301794] | Bienestar | Bienestar Integral | Bienestar, Entrenamiento | Las Condes | Bienestar físico, mental o intelectual, social, espiritual o de propósito, ocupacional o financiero, ambiental. | |
 
-## Lugares - Casamanquehue
+## Casamanquehue
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | published | [-33.40875618158019, -70.56719120199982] | Casamanquehue | Casamanquehue | Casamanquehue | MEtro Manquehue, Las Condes | Simplificate. All-inclusive | |
 
-## Lugares - Clasificados
+## Clasificados
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | published | [-33.409440414836794, -70.56681902536006] | Clasificados | Habitación Metro Manquehue Las Condes | 390, Habitación, Todo incluido | Las Condes | Ambiente tranquilo. | |
 | published | [-33.41101793777609, -70.56619971150539] | Clasificados | Habitación Metro Manquehue Las Condes | 360, Habitación, Apumanque | Las Condes | Ubicación: calle María Teresa, Las Condes. Incluye cuentas y servicio de aseo. | |
 | published | [-33.40930813317766, -70.56746140766681] | Clasificados | Habitación Metro Manquehue Las Condes | 330, Habitación, Privada | Las Condes | Incluye cuentas, uso de áreas comunes y aseo. | |
 
-## Lugares - Servicentros
+## Servicentros
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | published | [-33.409020548387964, -70.57101258561615] | Servicentros | Pronto Express Copec Rosario Norte | Servicentro, Agua, Café, Baños clientes | Rosario Nte 24, Las Condes | Agua, Café y otros | featured-premium-fix |
@@ -209,7 +231,7 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | draft | [-33.3792, -70.5482] | Servicentros | Aramco Vitacura | Servicentro, Bencina, Baños clientes, Lavado, Aire | Av. Vitacura 8841, Vitacura | Combustible, baños, lavado y aire | |
 | published | [-33.40723191887815, -70.56302880528183] | Servicentros | UPA! | Servicentro, Tienda, Café | Av. Apoquindo / Sebastián Elcano, Las Condes | Tienda de conveniencia upa!, café y snacks. | featured |
 
-## Lugares - Turismo
+## Turismo
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | published | [-33.409066513201225, -70.56550993898088] | Turismo | Tour por los mejores lugares | Tour | Las Condes | Cicerone con experiencia - Tour guiados. | |
