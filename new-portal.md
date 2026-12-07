@@ -102,32 +102,35 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 ### Áreas verdes
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| published | [-33.412914089805064, -70.57019867606523] | Áreas verdes | Plaza del Inca | Áreas verdes | La Capitanía 442, Las Condes | Plaza ovalada con canil, juegos infantiles y sombra. | featured |
-| published | [-33.41394907127003, -70.55840319782948] | Áreas verdes | Plaza IV Centenario | Áreas verdes | IV Centenario, Las Condes | Plaza ovalada con canil, juegos infantiles y sombra. | |
-| published | [-33.4144460892731, -70.55721496666324] | Áreas verdes | Plaza Cordova Capital | Áreas verdes | VI Centenario, Las Condes | Plaza ovalada con canil, juegos infantiles y sombra. | |
-| published | [-33.40663754848358, -70.5700403031414] | Áreas verdes | Plaza Plazoleta | Áreas verdes | Saturno, Las Condes | Plaza, juegos infantiles y sombra. | |
-| published | [-33.4067003566781, -70.57265812815965] | Áreas verdes | Plaza Pakistán | Áreas verdes | Saturno, Las Condes | Plaza, juegos infantiles y sombra. | |
-| published | [-33.4087231969554, -70.57251857744525] | Áreas verdes | Plaza Bajadoz | Áreas verdes | Bajadoz, Las Condes | Plaza, juegos infantiles y sombra. | |
-| published | [-33.41001065836165, -70.5699415581997] | Áreas verdes | Plaza Plazuela Apoquindo | Áreas verdes | Saturno, Las Condes | Plaza, juegos infantiles y sombra. | |
-| published | [-33.41121435300277, -70.57500696720585] | Áreas verdes | Plaza Antonio Pigafetta | Áreas verdes | Av. Apoquindo, Las Condes | Plaza, juegos infantiles y sombra. | |
-| published | [-33.41001065836165, -70.5699415581997] | Áreas verdes | Plaza Plazuela Apoquindo | Áreas verdes | Saturno, Las Condes | Plaza, juegos infantiles y sombra. | |
-| published | [-33.40861789120131, -70.56582893237024] | Áreas verdes | Plaza Plazoleta IV Centenario | Áreas verdes | Apoquindo-Piñera, Las Condes | Plaza, juegos infantiles y sombra. | |
-| published | [-33.41388112678805, -70.59216796204] | Áreas verdes | Plaza Loreto | Áreas verdes | Av. El Golf 40, Las Condes | Plaza vecinal tranquila con áreas verdes. | |
-| published | [-33.38902252738233, -70.55339763429406] | Áreas verdes | Plaza Nicaragua | Áreas verdes | Las Tranquera, Vitacura | Espacio abierto ideal para descanso. | |
-| published | [-33.389257749774224, -70.55240399858322] | Áreas verdes | Plaza Panamá | Áreas verdes | Las Tranquera, Vitacura | Espacio abierto ideal para descanso. | |
-| draft | [-33.4022, -70.5724] | Áreas verdes | Parque Araucano | Áreas verdes, Baños | Av. Presidente Riesco 5877, Las Condes | Gran área verde con rosedal, canchas y juegos. | |
-| draft | [-33.4003, -70.5679] | Áreas verdes | Parque Juan Pablo II | Áreas verdes, Baños | Cerro Colorado 6130, Las Condes | Parque cuenta con baños | |
-| draft | [-33.4080, -70.5418] | Áreas verdes | Parque Los Dominicos | Áreas verdes | Av. Apoquindo 9085, Las Condes | Parque patrimonial junto al Pueblito Los Dominicos. | |
-| draft | [-33.4285, -70.5515] | Áreas verdes | Parque Padre Hurtado | Áreas verdes | Av. Francisco Bilbao 8105, Las Condes | Extenso parque intercomunal con quinchos y zonas familiares. | |
-| draft | [-33.3961, -70.5369] | Áreas verdes | Parque Cerro Calán | Áreas verdes | Camino del Observatorio 1515, Las Condes | Sendero peatonal en Cerro Calán. | |
-| draft | [-33.4153, -70.5382] | Áreas verdes | Parque Santa Rosa de Apoquindo | Áreas verdes, Baños | Av. Cristóbal Colón 8914, Las Condes | Parque barrial con áreas verdes, juegos y baños. | |
-| draft | [-33.3958, -70.5638] | Áreas verdes | Parque Cuauhtémoc | Áreas verdes | Av. Pdte. Kennedy Lateral 6461, Vitacura | Parque lineal con juegos infantiles y estaciones de ejercicio. | |
-| draft | [-33.4150, -70.5890] | Áreas verdes | Plaza La Concordia | Áreas verdes | Sector El Golf / La Concordia, Las Condes | Plaza residencial con juegos infantiles y zona canina. | |
-| draft | [-33.4265, -70.5630] | Áreas verdes | Plaza María Luisa Bombal | Áreas verdes | IV Centenario esq. Alexander Fleming, Las Condes | Plaza de barrio con máquinas de calistenia. | |
-| draft | [-33.4060, -70.5180] | Áreas verdes | Plaza La Comarca | Áreas verdes | Av. Pdte. Sebastián Piñera Echenique, Las Condes | Espacio vecinal con multicancha, ciclovía y juegos. | |
-| draft | [-33.4310, -70.5685] | Áreas verdes | Plaza Papa Juan Pablo II | Áreas verdes | Santa Adriana / Bilbao, Las Condes | Plaza tranquila con canil cerrado y bebederos. | |
-| draft | [-33.3976, -70.5678] | Áreas verdes | Plaza Brasilia | Áreas verdes | Av. Pdte. Kennedy Lateral / Brasilia, Las Condes | Área verde vecinal al sur de Av. Presidente Kennedy. | |
-| draft | [-33.3953, -70.5678] | Áreas verdes | Plaza Brasilia | Áreas verdes | Brasilia / Av. Pdte. Kennedy Lateral, Vitacura | Plaza residencial con áreas verdes al norte de Av. Presidente Kennedy. | |
+| published | [-33.412914089805064, -70.57019867606523] | Áreas verdes | Plaza del Inca | Áreas verdes, Esparcimiento | La Capitanía con Del Inca | Plaza ovalada con canil, juegos infantiles y sombra. | featured |
+| published | [-33.41394907127003, -70.55840319782948] | Áreas verdes | Plaza IV Centenario | Áreas verdes, Esparcimiento | Pdte. Sebastian Piñera con H. de Magallanes | Plaza triangular  con juegos infantiles y sombra. | |
+| published | [-33.4144460892731, -70.55721496666324] | Áreas verdes | Plaza Cordova Capital | Áreas verdes, Esparcimiento | VI Centenario, Las Condes | Plaza triangular con sombra. | |
+| published | [-33.40663754848358, -70.5700403031414] | Áreas verdes | Plaza Plazoleta | Áreas verdes, Esparcimiento | Saturno, Las Condes | Área verde peatonal con bancas y sombra. | |
+| published | [-33.4067003566781, -70.57265812815965] | Áreas verdes | Plaza Pakistán | Áreas verdes, Esparcimiento | Saturno, Las Condes | Plaza con monumento, césped y sombra. | |
+| published | [-33.4087231969554, -70.57251857744525] | Áreas verdes | Plaza Bajadoz | Áreas verdes, Esparcimiento | Bajadoz, Las Condes | Área verde urbana con bancas y sombra. | |
+| published | [-33.41001065836165, -70.5699415581997] | Áreas verdes | Plaza Plazuela Apoquindo | Áreas verdes, Esparcimiento | Saturno, Las Condes | Plazoleta de paso con bancas y árboles. | |
+| published | [-33.41121435300277, -70.57500696720585] | Áreas verdes | Plaza Antonio Pigafetta | Áreas verdes, Esparcimiento | Av. Apoquindo, Las Condes | Plaza vecinal con césped, bancas y sombra. | |
+| published | [-33.40861789120131, -70.56582893237024] | Áreas verdes | Plaza Plazoleta IV Centenario | Áreas verdes, Esparcimiento | Apoquindo-Piñera, Las Condes | Plazoleta esquinera con árboles y bancas. | |
+| published | [-33.41388112678805, -70.59216796204] | Áreas verdes | Plaza Loreto | Áreas verdes, Esparcimiento | Av. El Golf 40, Las Condes | Plaza vecinal tranquila con áreas verdes. | |
+| published | [-33.38902252738233, -70.55339763429406] | Áreas verdes | Plaza Nicaragua | Áreas verdes, Esparcimiento | Las Tranquera, Vitacura | Espacio abierto ideal para descanso. | |
+| published | [-33.389257749774224, -70.55240399858322] | Áreas verdes | Plaza Panamá | Áreas verdes, Esparcimiento | Las Tranquera, Vitacura | Espacio abierto ideal para descanso. | |
+| published | [-33.40367229319894, -70.57351788859111] | Áreas verdes | Parque Araucano | Áreas verdes, Baños, Estacionamientos | Av. Presidente Riesco, Las Condes | Gran área verde con rosedal, canchas y juegos. | |
+| published | [-33.40093324102497, -70.56727727209548] | Áreas verdes | Parque Juan Pablo II | Áreas verdes, Baños, Estacionamientos | Pdte. Riesco 6350, Las Condes | Parque con grandes áreas verdes que cuenta con baños | |
+| published | [-33.40847068313015, -70.54367595267487] | Áreas verdes | Parque Los Dominicos | Áreas verdes | Patagonia, Las Condes | Parque patrimonial junto al Pueblito Los Dominicos. | |
+| published | [-33.40847068313015, -70.54367595267487] | Áreas verdes | Parque Antonia Soledad | Áreas verdes | Cam. El Alba, Las Condes | Parque patrimonial junto al Parque Los Dominicos. | |
+| published | [-33.42893754948577, -70.55370166437653] | Áreas verdes | Plaza Manuel Claro Vial | Áreas verdes | Av. Tomás Moro con Manuel Claro Vial, Las Condes | Plaza vecinal con áreas verdes y juegos para niños. | |
+| published | [-33.43015469776732, -70.54753961462261] | Áreas verdes | Parque Padre Hurtado | Áreas verdes, Estacionamientos | Av. Francisco Bilbao 8065, Las Condes | Extenso parque intercomunal con quinchos y zonas familiares. | |
+| published | [-33.39734985036307, -70.53484764438448] | Áreas verdes | Acceso al Cerro Calan | Áreas verdes | Camino del Observatorio 1515, Las Condes | 07:30 a 20:00 - Sendero peatonal en Cerro Calán. | |
+| published | [-33.41674508939776, -70.53973721977438] | Áreas verdes | Parque Santa Rosa de Apoquindo | Áreas verdes, Baños | Av. Cristóbal Colón con Padre Hurtado, Las Condes | Parque barrial con áreas verdes, juegos y baños. | |
+| published | [-33.396099739985026, -70.56757932336271] | Áreas verdes | Parque Cuauhtémoc | Áreas verdes | Fernando de Arguello con Brasilia, Vitacura | Parque con zona ejercicio, pista de patinaje, gran rampa y pileta. | |
+| published | [-33.4147186895757, -70.58741195651798] | Áreas verdes | Plaza Mustafa Kemal Atatürk | Áreas verdes | Av Apoquindo, Golda Meir y Las Torcasas, Las Condes | Plaza con monumentos y gran fuente de agua. | |
+| published | [-33.42793692754386, -70.56995440416928] | Áreas verdes | Plaza La Concordia | Áreas verdes | Sebastián Elcano / Latadía, Las Condes | Plaza residencial con juegos infantiles y zona canina. | |
+| published | [-33.42428273216163, -70.54709649101667] | Áreas verdes | Plaza María Luisa Bombal | Áreas verdes | Pdte. Piñera esq. A. Fleming, Las Condes | Plaza de barrio con máquinas de calistenia. | |
+| published | [-33.42354928173788, -70.54676664842637] | Áreas verdes | Plaza La Comarca | Áreas verdes | Pdte. Piñera esq. Fuente Ovejuna, Las Condes | Espacio vecinal con multicancha, ciclovía y juegos. | |
+| published | [-33.42354928173788, -70.54676664842637] | Áreas verdes | Plaza Pisson | Áreas verdes | A. Fleming esq. Chiu Chiu, Las Condes | Espacio vecinal con bancas, árboles y cesped. | |
+| published | [-33.42674887760673, -70.57885119299392] | Áreas verdes | Plaza Papa Juan Pablo II | Áreas verdes | Isabel La Católica / Sta. Adriana, Las Condes | Plaza tranquila con canil cerrado y bebederos. | |
+| published | [-33.397293013024395, -70.5670291237059] | Áreas verdes | Plaza Brasilia | Áreas verdes | Mario González esq. Brasilia, Las Condes | Área verde vecinal al sur de Av. Presidente Kennedy. | |
+| published | [-33.3952587637401, -70.56795007323663] | Áreas verdes | Plaza Brasilia | Áreas verdes | Fernando de Arguello esq. Brasilia, Vitacura | Plaza residencial con áreas verdes al norte de Av. Presidente Kennedy. | |
 
 ### Baños
 | status | xy | type | n | tags | d | desc | featured |
@@ -144,7 +147,7 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | published | [-33.41080417858497, -70.56677912388918] | Café | Castaño | Servicentro, Agua, Café, Baños clientes | Rosario Nte 24, Las Condes | Agua, Café y otros | |
 | published | [-33.40779973300173, -70.56852008877993] | Café | Castaño | Servicentro, Agua, Café, Baños clientes | Rosario Nte 24, Las Condes | Agua, Café y otros | |
 | published | [-33.41052025216546, -70.56626106370491] | Café | Café Gattuso | Cafetería, Café, Baños clientes | Av. Manquehue Sur 370, Las Condes | Café de especialidad, jugos, repostería y baños | featured |
-| published | [-33.411199496690195, -70.56564833991564] | Café | El Rincón de María Teresa | Cafetería, Café | María Teresa 6229, Las Condes | Café de especialidad, dulces, jardín y papelería Indigo de Papel | featured-premium |
+| published | [-33.411199496690195, -70.56564833991564] | Café | El Rincón de María Teresa | Cafetería, Café | María Teresa 6229, Las Condes | Café de especialidad, dulces, jardín y papelería Indigo de Papel | featured |
 
 ## Cines
 | status | xy | type | n | tags | d | desc | featured |
@@ -154,6 +157,8 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | published | [-33.40841354590613, -70.56476473347193] | Cultura | ... | ... | Las Condes | ... | |
+pueblito | Avenida Los Domínicos
+
 
 ## Comercio
 | status | xy | type | n | tags | d | desc | featured |
@@ -203,19 +208,19 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 ## Casamanquehue
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| published | [-33.40875618158019, -70.56719120199982] | Casamanquehue | Casamanquehue | Casamanquehue | MEtro Manquehue, Las Condes | Simplificate. All-inclusive | |
+| published | [-33.40875618158019, -70.56719120199982] | Clasificados | Casamanquehue | Casamanquehue | Metro Manquehue, Las Condes | Simplificate. All-inclusive | featured |
 
 ## Clasificados
-| status | xy | type | n | tags | d | desc | featured |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| published | [-33.409440414836794, -70.56681902536006] | Clasificados | Habitación Metro Manquehue Las Condes | 390, Habitación, Todo incluido | Las Condes | Ambiente tranquilo. | |
-| published | [-33.41101793777609, -70.56619971150539] | Clasificados | Habitación Metro Manquehue Las Condes | 360, Habitación, Apumanque | Las Condes | Ubicación: calle María Teresa, Las Condes. Incluye cuentas y servicio de aseo. | |
-| published | [-33.40930813317766, -70.56746140766681] | Clasificados | Habitación Metro Manquehue Las Condes | 330, Habitación, Privada | Las Condes | Incluye cuentas, uso de áreas comunes y aseo. | |
+| status | xy | type | n | tags | d | desc | featured | gmaps | imgs |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| published | [-33.409440414836794, -70.56681902536006] | Clasificados | Habitación Metro Manquehue Las Condes | 390, Casamanquehue, Todo incluido | Las Condes | Ambiente tranquilo. | featured | false | imgs/1/1.jpg,imgs/1/2.jpg,imgs/1/3.jpg,imgs/1/4.jpg,imgs/1/5.jpg |
+| published | [-33.41101793777609, -70.56619971150539] | Clasificados | Habitación Metro Manquehue Las Condes | 360, Casamanquehue, Apumanque | Las Condes | Ubicación: calle María Teresa, Las Condes. Incluye cuentas y servicio de aseo. | | false | imgs/2/1.jpg,imgs/2/2.jpg,imgs/2/3.jpg,imgs/2/4.jpg,imgs/2/5.jpg |
+| published | [-33.40930813317766, -70.56746140766681] | Clasificados | Habitación Metro Manquehue Las Condes | 330, Casamanquehue, Privada | Las Condes | Incluye cuentas, uso de áreas comunes y aseo. | | false | imgs/3/1.jpg,imgs/3/2.jpg,imgs/3/3.jpg,imgs/3/4.jpg,imgs/3/5.jpg |
 
 ## Servicentros
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| published | [-33.409020548387964, -70.57101258561615] | Servicentros | Pronto Express Copec Rosario Norte | Servicentro, Agua, Café, Baños clientes | Rosario Nte 24, Las Condes | Agua, Café y otros | featured-premium-fix |
+| published | [-33.409020548387964, -70.57101258561615] | Servicentros | Pronto Express Copec Rosario Norte | Servicentro, Agua, Café, Baños clientes | Rosario Nte 24, Las Condes | Agua, Café y otros | featured |
 | draft | [-33.4084, -70.5648] | Servicentros | Stop by Aramco | Servicentro, Tienda, Café | Av. Apoquindo 6421, Las Condes | Tienda de conveniencia, café y snacks | |
 | draft | [-33.4027, -70.5697] | Servicentros | COPEC Manquehue Norte | Servicentro, Bencina, Café, Baños clientes, Lavado, Aire | Manquehue Norte 674, Las Condes | Pronto Copec, Lavamax, baños, aire y cajero automático | |
 | draft | [-33.4184, -70.5535] | Servicentros | COPEC Cristóbal Colón | Servicentro, Bencina, Tienda, Cambio de aceite, Aire | Av. Cristóbal Colón 7400, Las Condes | Punto Copec, autoservicio Zervo, LUB y aire | |
