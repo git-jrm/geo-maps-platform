@@ -175,20 +175,20 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 ## Comercio
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| draft | [-33.40987898388022, -70.56734686902954] | Comercio | Centro Comercial Apumanque | Comercio, Baños clientes, Agua, Café | Av. Manquehue Sur 31, Las Condes | Galería comercial con tiendas variadas. | |
-| draft | [-33.410069565224255, -70.5706950055437] | Comercio | Caracol Vips | Comercio, Galería, Servicios, Baños clientes | Av. Apoquindo 5681, Las Condes | Galería comercial tipo caracol junto a Metro Manquehue con tiendas, servicios y reparaciones. | |
-| draft | [-33.408432677602136, -70.56479518848509] | Comercio | Rampa de las Flores | Comercio, Florerías, Galería | Av. Apoquindo 6415, Las Condes | Galería comercial tradicional especializada en florerías, arreglos florales y regalos. | |
+| published | [-33.40987898388022, -70.56734686902954] | Comercio | Centro Comercial Apumanque | Comercio, Baños clientes, Agua, Café | Av. Manquehue Sur 31, Las Condes | Galería comercial con tiendas variadas. | |
+| published | [-33.410069565224255, -70.5706950055437] | Comercio | Caracol Vips | Comercio, Galería, Servicios, Baños clientes | Av. Apoquindo 5681, Las Condes | Galería comercial tipo caracol junto a Metro Manquehue con tiendas, servicios y reparaciones. | |
+| published | [-33.408432677602136, -70.56479518848509] | Comercio | Rampa de las Flores | Comercio, Florerías, Galería | Av. Apoquindo 6415, Las Condes | Galería comercial tradicional especializada en florerías, arreglos florales y regalos. | |
 
 ## Farmacias
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| draft | [-33.40962626341294, -70.5689965355551] | Farmacias | Farmacia Salcobrand Apoquindo | Farmacias, Comercio | Av. Apoquindo con Los Sargazos, Las Condes | Farmacia con venta de medicamentos y productos de cuidado personal. | |
-| draft | [-33.40966409219459, -70.56915916504575] | Farmacias | Farmacia Dr. Simi | Farmacias, Comercio | Av. Apoquindo con Los Sargazos, Las Condes | Farmacia con medicamentos genéricos, bioequivalentes y productos de salud. | |
-| draft | [-33.409570046316375, -70.56873115313496] | Farmacias | Farmacia Cruz Verde Apoquindo | Farmacias, Comercio | Av. Apoquindo con Los Sargazos, Las Condes | Farmacia y productos de cuidado personal en eje Av. Apoquindo. | |
-| draft | [-33.40933726934821, -70.56799563850966] | Farmacias | Ecofarmacia | Farmacias, Comercio | Av. Apoquindo / Av. Manquehue, Las Condes | Farmacia con medicamentos, dermocosmética y productos de cuidado personal. | |
-| draft | [-33.409589907450446, -70.56723680198962] | Farmacias | Farmacias Ahumada Apumanque | Farmacias, Comercio | Av. Manquehue Sur 31, Las Condes | Farmacia dentro de Centro Comercial Apumanque con medicamentos y perfumería. | |
-| draft | [-33.410652187807365, -70.56623151942408] | Farmacias | Farmacia Marketcare | Farmacias, Comercio | Av. Manquehue Sur 370, Las Condes | Farmacia con venta de medicamentos, suplementos y productos de cuidado personal. | |
-| draft | [-33.41082199152556, -70.56681341288741] | Farmacias | Farmacia Cruz Verde Manquehue Sur | Farmacias, Comercio | Av. Manquehue Sur / María Teresa, Las Condes | Farmacia y productos de cuidado personal en sector Manquehue Sur. | |
+| published | [-33.40962626341294, -70.5689965355551] | Farmacias | Farmacia Salcobrand Apoquindo | Farmacias, Comercio | Av. Apoquindo con Los Sargazos, Las Condes | Farmacia con venta de medicamentos y productos de cuidado personal. | |
+| published | [-33.40966409219459, -70.56915916504575] | Farmacias | Farmacia Dr. Simi | Farmacias, Comercio | Av. Apoquindo con Los Sargazos, Las Condes | Farmacia con medicamentos genéricos, bioequivalentes y productos de salud. | |
+| published | [-33.409570046316375, -70.56873115313496] | Farmacias | Farmacia Cruz Verde Apoquindo | Farmacias, Comercio | Av. Apoquindo con Los Sargazos, Las Condes | Farmacia y productos de cuidado personal en eje Av. Apoquindo. | |
+| published | [-33.40933726934821, -70.56799563850966] | Farmacias | Ecofarmacia | Farmacias, Comercio | Av. Apoquindo / Av. Manquehue, Las Condes | Farmacia con medicamentos, dermocosmética y productos de cuidado personal. | |
+| published | [-33.409589907450446, -70.56723680198962] | Farmacias | Farmacias Ahumada Apumanque | Farmacias, Comercio | Av. Manquehue Sur 31, Las Condes | Farmacia dentro de Centro Comercial Apumanque con medicamentos y perfumería. | |
+| published | [-33.410652187807365, -70.56623151942408] | Farmacias | Farmacia Marketcare | Farmacias, Comercio | Av. Manquehue Sur 370, Las Condes | Farmacia con venta de medicamentos, suplementos y productos de cuidado personal. | |
+| published | [-33.41082199152556, -70.56681341288741] | Farmacias | Farmacia Cruz Verde Manquehue Sur | Farmacias, Comercio | Av. Manquehue Sur / María Teresa, Las Condes | Farmacia y productos de cuidado personal en sector Manquehue Sur. | |
 
 ## Seguridad
 | status | xy | type | n | tags | d | desc | featured |
