@@ -131,7 +131,7 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | published | [-33.42674887760673, -70.57885119299392] | Áreas verdes | Plaza Papa Juan Pablo II | Áreas verdes | Isabel La Católica / Sta. Adriana, Las Condes | Plaza tranquila con canil cerrado y bebederos. | |
 | published | [-33.397293013024395, -70.5670291237059] | Áreas verdes | Plaza Brasilia | Áreas verdes | Mario González esq. Brasilia, Las Condes | Área verde vecinal al sur de Av. Presidente Kennedy. | |
 | published | [-33.3952587637401, -70.56795007323663] | Áreas verdes | Plaza Brasilia | Áreas verdes | Fernando de Arguello esq. Brasilia, Vitacura | Plaza residencial con áreas verdes al norte de Av. Presidente Kennedy. | |
-| draft | [-33.414571525380794, -70.59852046338065] | Áreas verdes | Plaza Perú | Áreas verdes | Av. Isidora Goyenechea con Augusto Leguía Norte, Las Condes | Plaza urbana con fuente de agua, bancas y sombra. | |
+| published | [-33.414571525380794, -70.59852046338065] | Áreas verdes | Plaza Perú | Áreas verdes | Av. Isidora Goyenechea con Augusto Leguía Norte, Las Condes | Plaza urbana con fuente de agua, bancas y sombra. | |
 
 ### Baños - OK
 | status | xy | type | n | tags | d | desc | featured |
@@ -141,7 +141,7 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | published | [-33.414296337184275, -70.58469167429558] | Baños | Baños Subcentro Escuela Militar | Pagados, Agua | Subcentro, Las Condes | Baños públicos pagados dentro en galería comercial subcentro. | |
 | published | [-33.40364288190481, -70.57352739141214] | Baños | Baños Parque Araucano | Públicos, Agua | Av. Presidente Riesco con Rosario Nte, Las Condes | Servicios higiénicos gratuitos con acceso universal en parque. | |
 | published | [-33.40079891002582, -70.56726182604592] | Baños | Baños Parque Juan Pablo II | Públicos, Agua | Av. Presidente Riesco con Estocolmo, Las Condes | Sanitarios públicos gratuitos acceso Pdte. Riesco Estocolmo. | |
-| draft | [-33.4081, -70.5418] | Baños | Baños Pueblito Los Domínicos | Públicos, Agua | Av. Apoquindo 9085, Las Condes | Servicios higiénicos gratuitos al interior del centro artesanal. | |
+| published | [-33.408098991861685, -70.5411170414715] | Baños | Baños Pueblito Los Domínicos | Públicos, Agua | Pueblito Los Dominicos, Las Condes | Servicios higiénicos gratuitos al interior del centro artesanal. | |
 
 ## Café - OK
 | status | xy | type | n | tags | d | desc | featured |
@@ -167,10 +167,13 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 ## Cultura
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| draft | [-33.4076, -70.5418] | Cultura | Pueblito Los Dominicos | Cultura, Artesanía, Patrimonio, Comercio, Baños | acceso Av. Los Domínicos, Las Condes | Pueblo artesanal patrimonial con talleres de oficios, tiendas, gastronomía típica, jardines y baños. | |
+| published | [-33.4083646023998, -70.54177452267406] | Cultura | Pueblito Los Dominicos | Cultura, Artesanía, Patrimonio, Comercio, Baños | acceso Av. Los Domínicos, Las Condes | Pueblo artesanal patrimonial con talleres de oficios, tiendas, gastronomía típica, jardines y baños. | |
+| published | [-33.406501097424574, -70.56199967661769] | Cultura | Corporación Cultural de Las Condes | Cultura, Exposiciones, Arte, Teatro, Baños | Av. Apoquindo 6570, Las Condes | Centro cultural en casona patrimonial con salas de exposición, jardines, biblioteca y talleres. | |
+| published | [-33.41899200654395, -70.53920481874788] | Cultura | Casona Santa Rosa de Apoquindo | Cultura, Museo, Arte, Patrimonio, Baños | Av. Padre Hurtado Sur 1195, Las Condes | Casona histórica con el Museo de la Chilenidad y exposiciones temporales. | |
+
+
 | draft | [-33.4080, -70.5425] | Cultura | Corporación Cultural de Las Condes (Los Dominicos) | Cultura, Teatro, Exposiciones, Artesanía, Baños | Av. Los Domínicos, Las Condes | Sede cultural en Los Dominicos con teatro, sala de exposiciones y actividades artísticas. | |
-| draft | [-33.4065, -70.5620] | Cultura | Corporación Cultural de Las Condes | Cultura, Exposiciones, Arte, Teatro, Baños | Av. Apoquindo 6570, Las Condes | Centro cultural en casona patrimonial con salas de exposición, jardines, biblioteca y talleres. | |
-| draft | [-33.4190, -70.5392] | Cultura | Casona Santa Rosa de Apoquindo | Cultura, Museo, Arte, Patrimonio, Baños | Av. Padre Hurtado Sur 1195, Las Condes | Casona histórica con el Museo de la Chilenidad y exposiciones temporales. | |
+
 
 ## Comercio
 | status | xy | type | n | tags | d | desc | featured |
