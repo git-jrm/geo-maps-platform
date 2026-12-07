@@ -77,7 +77,9 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | `desc` | `desc` | Sí | Descripción breve del lugar. |
 | `featured` | `featured` | No | Nivel de destacado: `featured`, `featured-premium`, `featured-premium-fix` o vacío (se omite la clave en JSON si está vacío). |
 
-## Lugares - Áreas verdes
+# LUGARES
+
+## FASE 1 - Áreas verdes
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | draft | [-33.4022, -70.5724] | Áreas verdes | Parque Araucano | Áreas verdes, Baños | Av. Presidente Riesco 5877, Las Condes | Gran área verde con rosedal, canchas y juegos. | |
@@ -107,18 +109,13 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | draft | [-33.3976, -70.5678] | Áreas verdes | Plaza Brasilia | Áreas verdes | Av. Pdte. Kennedy Lateral / Brasilia, Las Condes | Área verde vecinal al sur de Av. Presidente Kennedy. | |
 | draft | [-33.3953, -70.5678] | Áreas verdes | Plaza Brasilia | Áreas verdes | Brasilia / Av. Pdte. Kennedy Lateral, Vitacura | Plaza residencial con áreas verdes al norte de Av. Presidente Kennedy. | |
 
-## Lugares - Baños
+## FASE 1 - Baños
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | published | [-33.40364288190481, -70.57352739141214] | Baños | Baños Parque Araucano | Públicos, Agua | Av. Presidente Riesco 5782, Las Condes | Servicios higiénicos gratuitos con acceso universal en parque. | |
 | draft | [-33.4142, -70.5838] | Baños | Baños Subcentro Escuela Militar | Pagados, Agua | Av. Apoquindo 4411 (interior), Las Condes | Baños públicos pagados en galería comercial. | |
 | published | [-33.409836906050536, -70.56735271762705] | Baños | Baños Apumanque | Públicos, Agua | Av. Manquehue Sur 31, Las Condes | Servicios higiénicos gratuitos y accesibles dentro de centro comercial. | |
 | draft | [-33.4008, -70.5672] | Baños | Baños Parque Juan Pablo II | Públicos, Agua | Cerro Colorado 6130, Las Condes | Sanitarios públicos gratuitos acceso Pdte. Riesco Estocolmo. | |
-
-## Lugares - Bienestar
-| status | xy | type | n | tags | d | desc | featured |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| published | [-33.409132169839005, -70.56725850301794] | Bienestar | Bienestar Integral | Bienestar | Las Condes | Bienestar físico, mental o intelectual, social, espiritual o de propósito, ocupacional o financiero, ambiental. | |
 
 ## Lugares - Café
 | status | xy | type | n | tags | d | desc | featured |
@@ -128,6 +125,58 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | published | [-33.40779973300173, -70.56852008877993] | Café | Castaño | Servicentro, Agua, Café, Baños clientes | Rosario Nte 24, Las Condes | Agua, Café y otros | |
 | published | [-33.41052025216546, -70.56626106370491] | Café | Café Gattuso | Cafetería, Café, Baños clientes | Av. Manquehue Sur 370, Las Condes | Café de especialidad, jugos, repostería y baños | featured |
 | published | [-33.411199496690195, -70.56564833991564] | Café | El Rincón de María Teresa | Cafetería, Café | María Teresa 6229, Las Condes | Café de especialidad, dulces, jardín y papelería Indigo de Papel | featured-premium |
+
+## FASE 1 - Cines
+| status | xy | type | n | tags | d | desc | featured |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+
+## FASE 1 - Cultura
+| status | xy | type | n | tags | d | desc | featured |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| published | [-33.40841354590613, -70.56476473347193] | Cultura | Fariña cerrajería | Llaves, $$$, Tarjeta | Las Condes | Copias de llaves. | |
+
+## FASE 1 - Comercio
+| status | xy | type | n | tags | d | desc | featured |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| draft | [-33.4095, -70.5670] | Comercio | Centro Comercial Apumanque | Comercio, Baños clientes, Agua, Café | Av. Manquehue Sur 31, Las Condes | Galería comercial con tiendas variadas. | |
+
+## FASE 1 - Farmacias
+| status | xy | type | n | tags | d | desc | featured |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| draft | [-33.4096, -70.5702] | Farmacias | Farmacia Cruz Verde Manquehue | Farmacias, Comercio | Av. Apoquindo 5701, Las Condes | Farmacia y productos de cuidado personal frente a Metro Manquehue. | |
+| draft | [-33.4098, -70.5675] | Farmacias | Farmacia Salcobrand Apumanque | Farmacias, Comercio | Av. Manquehue Sur 31, Las Condes | Farmacia en acceso principal de Centro Comercial Apumanque. | |
+| draft | [-33.4088, -70.5718] | Farmacias | Farmacia Ahumada Rosario Norte | Farmacias, Comercio | Rosario Norte 40, Las Condes | Farmacia con atención continuada en sector Nueva Las Condes. | |
+
+## FASE 1 - Seguridad
+| status | xy | type | n | tags | d | desc | featured |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| draft | [-33.3942, -70.5562] | Seguridad | 17ª Comisaría Las Condes | Comisaría, Seguridad | Las Tranqueras 840, Las Condes | Comisaría principal del sector poniente y centro. | |
+| draft | [-33.4055, -70.5410] | Seguridad | 47ª Comisaría Los Dominicos | Comisaría, Seguridad | Camino El Alba 9210, Las Condes | Comisaría operativa para el sector oriente comunal. | |
+| draft | [-33.3905, -70.5515] | Seguridad | 37° Comisaría Vitacura | Comisaría, Seguridad, Baños | Puerto Rico 7905, Vitacura | Comisaría cuenta con baños | |
+| draft | [-33.4088, -70.5842] | Seguridad | Prefectura Seguridad Privada (OS10) | Comisaría, Seguridad | Los Militares 4221, Las Condes | Unidad administrativa y fiscalización de seguridad privada. | |
+| draft | [-33.4235, -70.5765] | Seguridad | Subcomisaría Serv. Diplomáticos | Comisaría, Seguridad | Polobanda 1941, Las Condes | Unidad policial dedicada a resguardo de sedes diplomáticas. | |
+| draft | [-33.4086, -70.5454] | Seguridad | Seguridad Ciudadana Las Condes | Seguridad Municipal, Seguridad | Patagonia 29, Las Condes | Central operativa de seguridad y vigilancia municipal (1402). | |
+| draft | [-33.4094, -70.5693] | Seguridad | Seguridad Ciudadana Las Condes | Seguridad Municipal, Seguridad | Av. Apoquindo / Manquehue Sur, Las Condes | Punto de seguridad y vigilancia municipal (1402). | |
+| draft | [-33.4216, -70.5441] | Seguridad | Centro de Seguridad Vecinal Portada Fleming | Seguridad Municipal, Seguridad | Av. Alexander Fleming 9330, Las Condes | Punto de monitoreo y patrullaje preventivo sector oriente. | |
+| draft | [-33.3986, -70.6012] | Seguridad | Seguridad Ciudadana Vitacura | Seguridad Municipal, Seguridad | Av. Bicentenario 3800, Vitacura | Dirección de seguridad pública y prevención comunal (1403). | |
+
+## FASE 1 - Verdulerías
+| status | xy | type | n | tags | d | desc | featured |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| draft | [-33.4114, -70.5680] | Verdulerías | Verdulería El Huerto de Manquehue | Vegetales, Comercio, Agua | Av. Manquehue Sur 340, Las Condes | Frutas y verduras frescas seleccionadas del día. | |
+| draft | [-33.4090, -70.5662] | Verdulerías | Frutería y Verdulería Apoquindo | Vegetales, Comercio, Agua | Av. Apoquindo 6045, Las Condes | Variedad de vegetales, frutas de estación y frutos secos. | |
+| draft | [-33.4068, -70.5695] | Verdulerías | Mercado Orgánico La Huerta | Vegetales, Comercio, Agua | Estocolmo 385, Las Condes | Vegetales frescos, hortalizas y productos naturales. | |
+| published | [-33.41213084478826, -70.56041621411357] | Verdulerías | Mercado | Vegetales, Comercio, Agua | Av Sebastián Piñera, Las Condes | Vegetales frescos, hortalizas y productos naturales. | featured |
+
+---
+---
+---
+
+## FASE 2 - Bienestar
+| status | xy | type | n | tags | d | desc | featured |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| published | [-33.409132169839005, -70.56725850301794] | Bienestar | Bienestar Integral | Bienestar, Terapia | Las Condes | Bienestar físico, mental o intelectual, social, espiritual o de propósito, ocupacional o financiero, ambiental. | |
+| published | [-33.409132169839005, -70.56725850301794] | Bienestar | Bienestar Integral | Bienestar, Entrenamiento | Las Condes | Bienestar físico, mental o intelectual, social, espiritual o de propósito, ocupacional o financiero, ambiental. | |
 
 ## Lugares - Casamanquehue
 | status | xy | type | n | tags | d | desc | featured |
@@ -140,41 +189,6 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | published | [-33.409440414836794, -70.56681902536006] | Clasificados | Habitación Metro Manquehue Las Condes | 390, Habitación, Todo incluido | Las Condes | Ambiente tranquilo. | |
 | published | [-33.41101793777609, -70.56619971150539] | Clasificados | Habitación Metro Manquehue Las Condes | 360, Habitación, Apumanque | Las Condes | Ubicación: calle María Teresa, Las Condes. Incluye cuentas y servicio de aseo. | |
 | published | [-33.40930813317766, -70.56746140766681] | Clasificados | Habitación Metro Manquehue Las Condes | 330, Habitación, Privada | Las Condes | Incluye cuentas, uso de áreas comunes y aseo. | |
-
-## Lugares - Comercio
-| status | xy | type | n | tags | d | desc | featured |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| draft | [-33.4095, -70.5670] | Comercio | Centro Comercial Apumanque | Comercio, Baños clientes, Agua, Café | Av. Manquehue Sur 31, Las Condes | Galería comercial con tiendas variadas. | |
-
-## Lugares - Cultura
-| status | xy | type | n | tags | d | desc | featured |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| published | [-33.40841354590613, -70.56476473347193] | Cultura | Fariña cerrajería | Llaves, $$$, Tarjeta | Las Condes | Copias de llaves. | |
-
-## Lugares - Esparcimiento
-| status | xy | type | n | tags | d | desc | featured |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| draft | [-33.4094, -70.5539] | Esparcimiento | COPEC Apoquindo 7520 | Servicentro, Bencina, Tienda, Cambio de aceite, Lavado, Aire | Av. Apoquindo 7520, Las Condes | Punto Copec, LUB, lavado, aire y cajero automático | |
-
-## Lugares - Farmacias
-| status | xy | type | n | tags | d | desc | featured |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| draft | [-33.4096, -70.5702] | Farmacias | Farmacia Cruz Verde Manquehue | Farmacias, Comercio | Av. Apoquindo 5701, Las Condes | Farmacia y productos de cuidado personal frente a Metro Manquehue. | |
-| draft | [-33.4098, -70.5675] | Farmacias | Farmacia Salcobrand Apumanque | Farmacias, Comercio | Av. Manquehue Sur 31, Las Condes | Farmacia en acceso principal de Centro Comercial Apumanque. | |
-| draft | [-33.4088, -70.5718] | Farmacias | Farmacia Ahumada Rosario Norte | Farmacias, Comercio | Rosario Norte 40, Las Condes | Farmacia con atención continuada en sector Nueva Las Condes. | |
-
-## Lugares - Seguridad
-| status | xy | type | n | tags | d | desc | featured |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| draft | [-33.3942, -70.5562] | Seguridad | 17ª Comisaría Las Condes | Comisaría, Seguridad | Las Tranqueras 840, Las Condes | Comisaría principal del sector poniente y centro. | |
-| draft | [-33.4055, -70.5410] | Seguridad | 47ª Comisaría Los Dominicos | Comisaría, Seguridad | Camino El Alba 9210, Las Condes | Comisaría operativa para el sector oriente comunal. | |
-| draft | [-33.3905, -70.5515] | Seguridad | 37° Comisaría Vitacura | Comisaría, Seguridad, Baños | Puerto Rico 7905, Vitacura | Comisaría cuenta con baños | |
-| draft | [-33.4088, -70.5842] | Seguridad | Prefectura Seguridad Privada (OS10) | Comisaría, Seguridad | Los Militares 4221, Las Condes | Unidad administrativa y fiscalización de seguridad privada. | |
-| draft | [-33.4235, -70.5765] | Seguridad | Subcomisaría Serv. Diplomáticos | Comisaría, Seguridad | Polobanda 1941, Las Condes | Unidad policial dedicada a resguardo de sedes diplomáticas. | |
-| draft | [-33.4086, -70.5454] | Seguridad | Seguridad Ciudadana Las Condes | Seguridad Municipal, Seguridad | Patagonia 29, Las Condes | Central operativa de seguridad y vigilancia municipal (1402). | |
-| draft | [-33.4094, -70.5693] | Seguridad | Seguridad Ciudadana Las Condes | Seguridad Municipal, Seguridad | Av. Apoquindo / Manquehue Sur, Las Condes | Punto de seguridad y vigilancia municipal (1402). | |
-| draft | [-33.4216, -70.5441] | Seguridad | Centro de Seguridad Vecinal Portada Fleming | Seguridad Municipal, Seguridad | Av. Alexander Fleming 9330, Las Condes | Punto de monitoreo y patrullaje preventivo sector oriente. | |
-| draft | [-33.3986, -70.6012] | Seguridad | Seguridad Ciudadana Vitacura | Seguridad Municipal, Seguridad | Av. Bicentenario 3800, Vitacura | Dirección de seguridad pública y prevención comunal (1403). | |
 
 ## Lugares - Servicentros
 | status | xy | type | n | tags | d | desc | featured |
@@ -200,13 +214,9 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | published | [-33.409066513201225, -70.56550993898088] | Turismo | Tour por los mejores lugares | Tour | Las Condes | Cicerone con experiencia - Tour guiados. | |
 
-## Lugares - Verdulerías
-| status | xy | type | n | tags | d | desc | featured |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| draft | [-33.4114, -70.5680] | Verdulerías | Verdulería El Huerto de Manquehue | Vegetales, Comercio, Agua | Av. Manquehue Sur 340, Las Condes | Frutas y verduras frescas seleccionadas del día. | |
-| draft | [-33.4090, -70.5662] | Verdulerías | Frutería y Verdulería Apoquindo | Vegetales, Comercio, Agua | Av. Apoquindo 6045, Las Condes | Variedad de vegetales, frutas de estación y frutos secos. | |
-| draft | [-33.4068, -70.5695] | Verdulerías | Mercado Orgánico La Huerta | Vegetales, Comercio, Agua | Estocolmo 385, Las Condes | Vegetales frescos, hortalizas y productos naturales. | |
-| published | [-33.41213084478826, -70.56041621411357] | Verdulerías | Mercado | Vegetales, Comercio, Agua | Av Sebastián Piñera, Las Condes | Vegetales frescos, hortalizas y productos naturales. | featured |
+---
+---
+---
 
 ## Notas
 - Operación rastrillo: recorrer en terreno y validar con opinión real antes de pasar un registro de `draft` a `published`.
