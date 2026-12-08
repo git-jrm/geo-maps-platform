@@ -143,7 +143,7 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 ### Áreas verdes - OK
 | status | xy | type | n | tags | d | desc | featured | gmaps | imgs |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| published | [-33.412914089805064, -70.57019867606523] | Áreas verdes | Plaza del Inca | Áreas verdes, Esparcimiento | La Capitanía con Del Inca | Plaza ovalada con canil, juegos infantiles y sombra. | featured | | |
+| published | [-33.412914089805064, -70.57019867606523] | Áreas verdes | Plaza del Inca | Áreas verdes, Esparcimiento | La Capitanía con Del Inca | Plaza ovalada con canil, juegos infantiles y sombra. | featured-star | | |
 | published | [-33.41394907127003, -70.55840319782948] | Áreas verdes | Plaza IV Centenario | Áreas verdes, Esparcimiento | Pdte. Sebastian Piñera con H. de Magallanes | Plaza triangular  con juegos infantiles y sombra. | | | |
 | published | [-33.4144460892731, -70.55721496666324] | Áreas verdes | Plaza Cordova Capital | Áreas verdes, Esparcimiento | VI Centenario, Las Condes | Plaza triangular con sombra. | | | |
 | published | [-33.40663754848358, -70.5700403031414] | Áreas verdes | Plaza Plazoleta | Áreas verdes, Esparcimiento | Saturno, Las Condes | Área verde peatonal con bancas y sombra. | | | |
@@ -190,8 +190,8 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | published | [-33.41044362647054, -70.57034828562276] | Café | Pastelería Roggendorf | Servicentro, Agua, Café, Baños clientes | Rosario Nte 24, Las Condes | Agua, Café y otros | featured | | |
 | published | [-33.41080417858497, -70.56677912388918] | Café | Castaño | Servicentro, Agua, Café, Baños clientes | Rosario Nte 24, Las Condes | Agua, Café y otros | | | |
 | published | [-33.40779973300173, -70.56852008877993] | Café | Castaño | Servicentro, Agua, Café, Baños clientes | Rosario Nte 24, Las Condes | Agua, Café y otros | | | |
-| published | [-33.41052025216546, -70.56626106370491] | Café | Café Gattuso | Cafetería, Café, Baños clientes | Av. Manquehue Sur 370, Las Condes | Café de especialidad, jugos, repostería y baños | featured | | |
-| published | [-33.411199496690195, -70.56564833991564] | Café | El Rincón de María Teresa | Cafetería, Café | María Teresa 6229, Las Condes | Café de especialidad, dulces, jardín y papelería Indigo de Papel | featured | | |
+| published | [-33.41052025216546, -70.56626106370491] | Café | Café Gattuso | Cafetería, Café, Baños clientes | Av. Manquehue Sur 370, Las Condes | Café de especialidad, jugos, repostería y baños | featured-star | | |
+| published | [-33.411199496690195, -70.56564833991564] | Café | El Rincón de María Teresa | Cafetería, Café | María Teresa 6229, Las Condes | Café de especialidad, dulces, jardín y papelería Indigo de Papel | featured-star | | |
 | published | [-33.407578846236575, -70.55675975545861] | Café | Peregrino Coffee Roasters | Cafetería, Café | Av. Apoquindo 7014 esq. Leonardo Da Vinci, Las Condes | Café de especialidad con tostaduría propia, métodos filtrados y venta de granos. | | | |
 
 ### Cines - OK
@@ -314,7 +314,7 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 ## Vegetales
 | status | xy | type | n | tags | d | desc | featured | gmaps | imgs |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| published | [-33.41213084478826, -70.56041621411357] | Vegetales | Mercado | Vegetales, Comercio, Agua | Av Sebastián Piñera, Las Condes | Vegetales frescos, hortalizas y productos naturales. | featured | | |
+| published | [-33.41213084478826, -70.56041621411357] | Vegetales | Mercado | Vegetales, Comercio, Agua | Av Sebastián Piñera, Las Condes | Vegetales frescos, hortalizas y productos naturales. | featured-star | | |
 | published | [-33.41017862160715, -70.56971862908173] | Vegetales | Fruteria y Verdulería LA TIZANA | Vegetales, Comercio, Agua | Mar de los Sargazos / Rep. de Egipto, Las Condes, Región Metropolitana | Frutas y verduras frescas seleccionadas del día. | | | |
 | published | [-33.417677472595905, -70.5581216622861] | Vegetales | Manolo Frutas y Verduras | Vegetales, Comercio, Agua | Av. Cristóbal Colón 6827, Las Condes | Verdulería tradicional de barrio con frutas, verduras frescas y abarrotes básicos. | | | |
 | published | [-33.41150600013029, -70.57534220233514] | Vegetales | Donde Carlitos | Vegetales, Comercio, Agua | Av. Apoquindo Interior esq. Coimbra, Las Condes | Local vecinal con frutas, verduras de estación y productos de almacén. | | | |
