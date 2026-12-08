@@ -1,6 +1,7 @@
 # cmanquehue
 
 Requerimiento: crear una plataforma tipo guía urbana que conecte el área Manquehue para compartir contactos y lugares destacados.
+Guia urbana, guia de barrio.
 
 ## Requerimientos
 - **REQ01 - Destacados al inicio:** Al cargar la página deben verse los destacados de la franja ya cargados en el mapa. (OK)
@@ -25,10 +26,12 @@ Requerimiento: crear una plataforma tipo guía urbana que conecte el área Manqu
 ## Lanzamiento de Categorías
 | Fase | Categorías | Notas / Detalles |
 | :--- | :--- | :--- |
-| **Fase 1**: Lanzamiento inicial | Áreas verdes<br>Baños<br>Café<br>Cines<br>Comercio<br>Cultura<br>Farmacias<br>Seguridad<br>Verdulerías | Versión mínima (MVP) |
+| **Fase 1**: Lanzamiento inicial | Áreas verdes<br>Baños<br>Café<br>Cines<br>Comercio<br>Cultura<br>Farmacias<br>Seguridad<br>Vegetales | Versión mínima (MVP) |
 | **Fase 2**: Lanzamiento destacados | Clasificados | Versión simple de clasificados destacados |
 | **Fase N** *(Explorar para analizar)* | Agua<br>Bienestar<br><br><br>Servicentros<br>Turismo<br>Clasificados<br>Directorio<br>Contactos | Clasificados (Ofrezco/Necesito: Producto/Servicio: Arriendos/Habitaciones)<br>Servicentros (tag) |
 | **Descartados** | Llaves<br>Contacto | — |
+
++ofertas
 
 | Fase | Cadenas |
 | :--- | :--- |
@@ -152,7 +155,7 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | published | [-33.41052025216546, -70.56626106370491] | Café | Café Gattuso | Cafetería, Café, Baños clientes | Av. Manquehue Sur 370, Las Condes | Café de especialidad, jugos, repostería y baños | featured |
 | published | [-33.411199496690195, -70.56564833991564] | Café | El Rincón de María Teresa | Cafetería, Café | María Teresa 6229, Las Condes | Café de especialidad, dulces, jardín y papelería Indigo de Papel | featured |
 
-### Cines
+### Cines - OK
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | published | [-33.40206958772903, -70.57871533533807] | Cines | Cinépolis Parque Arauco | Cine, IMAX, 4DX, VIP, Comercio, Baños clientes | Av. Presidente Kennedy 5413, Las Condes | Complejo de cine con salas tradicionales, VIP, 4DX e IMAX en Parque Arauco. | |
@@ -164,25 +167,24 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | published | [-33.40143446326058, -70.51472207626571] | Cines | Cinépolis Paseo Los Domínicos | Cine, Comercio, Baños clientes, Estacionamientos | Camino El Alba 11969, Las Condes | Salas de cine tradicionales en centro comercial Paseo Los Domínicos. | |
 | published | [-33.4153437802433, -70.54128190364081] | Cines | Cinépolis Mallplaza Los Domínicos | Cine, 4DX, VIP, Comercio, Baños clientes | Av. Padre Hurtado Sur 875, Las Condes | Complejo de cine con salas tradicionales, 4DX y VIP en Mallplaza Los Domínicos. | |
 
-## Cultura
+## Cultura - OK
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | published | [-33.4083646023998, -70.54177452267406] | Cultura | Pueblito Los Dominicos | Cultura, Artesanía, Patrimonio, Comercio, Baños | acceso Av. Los Domínicos, Las Condes | Pueblo artesanal patrimonial con talleres de oficios, tiendas, gastronomía típica, jardines y baños. | |
 | published | [-33.406501097424574, -70.56199967661769] | Cultura | Corporación Cultural de Las Condes | Cultura, Exposiciones, Arte, Teatro, Baños | Av. Apoquindo 6570, Las Condes | Centro cultural en casona patrimonial con salas de exposición, jardines, biblioteca y talleres. | |
 | published | [-33.41899200654395, -70.53920481874788] | Cultura | Casona Santa Rosa de Apoquindo | Cultura, Museo, Arte, Patrimonio, Baños | Av. Padre Hurtado Sur 1195, Las Condes | Casona histórica con el Museo de la Chilenidad y exposiciones temporales. | |
+| published | [-33.38405453594536, -70.55280283693678] | Cultura | Corporación Cultural de Vitacura | Cultura, Exposiciones, Arte, Patrimonio, Baños | Av. Presidente Kennedy 9350, Vitacura | Centro cultural en casona patrimonial con salas de exposición, talleres, jardines y baños. | |
 
+-33.41432092256213, -70.59542246492167 - Museo Interactivo Las Condes (MUI)   - Isidora Goyenechea 3400, 7550089 Las Condes, Región Metropolitana
 
-| draft | [-33.4080, -70.5425] | Cultura | Corporación Cultural de Las Condes (Los Dominicos) | Cultura, Teatro, Exposiciones, Artesanía, Baños | Av. Los Domínicos, Las Condes | Sede cultural en Los Dominicos con teatro, sala de exposiciones y actividades artísticas. | |
-
-
-## Comercio
+## Comercio - OK
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | published | [-33.40987898388022, -70.56734686902954] | Comercio | Centro Comercial Apumanque | Comercio, Baños clientes, Agua, Café | Av. Manquehue Sur 31, Las Condes | Galería comercial con tiendas variadas. | |
 | published | [-33.410069565224255, -70.5706950055437] | Comercio | Caracol Vips | Comercio, Galería, Servicios, Baños clientes | Av. Apoquindo 5681, Las Condes | Galería comercial tipo caracol junto a Metro Manquehue con tiendas, servicios y reparaciones. | |
 | published | [-33.408432677602136, -70.56479518848509] | Comercio | Rampa de las Flores | Comercio, Florerías, Galería | Av. Apoquindo 6415, Las Condes | Galería comercial tradicional especializada en florerías, arreglos florales y regalos. | |
 
-## Farmacias
+## Farmacias - OK
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | published | [-33.40962626341294, -70.5689965355551] | Farmacias | Farmacia Salcobrand Apoquindo | Farmacias, Comercio | Av. Apoquindo con Los Sargazos, Las Condes | Farmacia con venta de medicamentos y productos de cuidado personal. | |
@@ -192,27 +194,104 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | published | [-33.409589907450446, -70.56723680198962] | Farmacias | Farmacias Ahumada Apumanque | Farmacias, Comercio | Av. Manquehue Sur 31, Las Condes | Farmacia dentro de Centro Comercial Apumanque con medicamentos y perfumería. | |
 | published | [-33.410652187807365, -70.56623151942408] | Farmacias | Farmacia Marketcare | Farmacias, Comercio | Av. Manquehue Sur 370, Las Condes | Farmacia con venta de medicamentos, suplementos y productos de cuidado personal. | |
 | published | [-33.41082199152556, -70.56681341288741] | Farmacias | Farmacia Cruz Verde Manquehue Sur | Farmacias, Comercio | Av. Manquehue Sur / María Teresa, Las Condes | Farmacia y productos de cuidado personal en sector Manquehue Sur. | |
+| published | [-33.4081669394127, -70.55336738026242] | Farmacias | Farmacia Cruz Verde Apoquindo 7272 | Farmacias, Comercio | Av. Apoquindo 7272, Las Condes | Farmacia con venta de medicamentos y productos de cuidado personal. | |
+Pharmacies Knop - Apoquindo | Av. Apoquindo 6029, Las Condes, Región Metropolitana
+Knop | Mar de Los Sargazos 5881, Local 07, 7580003 Las Condes, Región Metropolitana
+Farmacias Manquel - Las Condes | O'connell 64, 7560498 Las Condes, Región Metropolitana
+Farmacias Ahumada | Rosario Nte 90, 7561113 Las Condes, Región Metropolitana
+Farmacias Cruz Verde - Av Apoquindo 5680
+Farmacia Hahnemann | Av. Apoquindo 6210, 7561215 Las Condes, Región Metropolitana
+Farmacias La Rebaja | Av. Apoquindo 6422, 7560903 Santiago, Las Condes, Región Metropolitana
+Farmacias Ahumada | Los Militares N° 6872, Loc 9, 7560404 Las Condes, Región Metropolitana
+Farmacias del Dr. Simi | Av. Apoquindo 6832, 7560860 Las Condes, Región Metropolitana
+Farmacia Manquehue | Av. Las Condes 6819, 7560859 Las Condes, Región Metropolitana
+FARMACIA GRYCAL FARMA | Av. Apoquindo 7016, Loc B, 7571727 Las Condes, Región Metropolitana
+Farmacias del Dr. Simi | Av. Apoquindo 7240, Loc 9, 7571731 Santiago, Las Condes, Región Metropolitana
+pharmacy Salcobrand | Avenida Tomás Moro 20, 7570038 Las Condes, Región Metropolitana
+Farmacias del Dr. Simi | Av. Apoquindo 8613, LOCAL 4, Las Condes, Región Metropolitana
+Farmacias Cruz Verde | Patagonia 19, 7570033 Las Condes, Región Metropolitana
+Farmacia Salcobrand | Patagonia 99, Las Condes, Región Metropolitana
+Farmacia Farmex | Padre Hurtado Central 1531, Loc 4, 7561052 Santiago, Las Condes, Región Metropolitana
+-33.416092729838915, -70.54065241970288 | Farmacias Cruz Verde | Mallplaza Los Dominicos
+-33.41568259012399, -70.54108815817443 | Farmacias Ahumada | Mallplaza Los Dominicos
+-33.415593597288584, -70.54010079333995 | Farmacias Salcobrand | Mallplaza Los Dominicos
+-33.41710046041049, -70.55440151888547 | Farmacia Salcobrand | Av.Presidente Sebastián Piñera Echenique 933, 7570588 Las Condes, Región Metropolitana 
+-33.41727119857516, -70.5527136930778 | cruz verde | Los Dominicos 7550 esq. Rot. Atenas, Las Condes, Región Metropolitana
+-33.428574803393005, -70.57054087124568 | Farmacia La Concordia | Manuel Barrios 5065, Loc 3, 7550000 Las Condes, Región Metropolitana
+-33.42611821724241, -70.57052190408432 | Farmacia Cruz Verde | Isabel La Católica 5075, Las Condes, Región Metropolitana
+-33.418962541494054, -70.57190935265824 | Farmacias Salcobrand | Av. Cristóbal Colón N° 5081, Las Condes, Región Metropolitana
+-33.41855611829516, -70.57216399529553 | Farmacias Ahumada | Av. Cristóbal Colón 5090, 7580254 Santiago, Las Condes, Región Metropolitana
+-33.41697729695419, -70.56499448181843 | Cruz Verde Pharmacy | Av. Cristóbal Colón 5973, 7580172 Las Condes, Región Metropolitana
+-33.41700553319546, -70.56536265568819 | Farmacias Aragon | Av. Cristóbal Colón 5973, 7580172 Las Condes, Región Metropolitana
+ -33.41644386057239, -70.56521375557917 | Salcobrand Pharmacy | Av. Cristóbal Colón N° 6064, 7580172 Las Condes, Región Metropolitana
+ -33.416623763158164, -70.56000860790128 | Hernando de Magallanes 972, 7550000 Las Condes, Región Metropolitana
+-33.41766319126785, -70.55846279438663 | farmacias ahumada | Piacenza 1020
+-33.42482760948882, -70.56449774737118 | Farmacia Salcobrand | Av. Manquehue Sur 1581, 7580439 Las Condes, Región Metropolitana
+-33.42510972364919, -70.56451542380799 | Farmacias Ahumada | Av.Isabel La Católica, Av. Manquehue Sur 6072, Santiago, Las Condes, Región Metropolitana
+-33.42534534395724, -70.56344666584717 | Farmacia Lorena | Isabel La Católica 6113, 7571213 Las Condes, Región Metropolitana
+ -33.41867976506197, -70.59871068335408 | Farmacia FarmaGente | Napoleón 2943, 7550286 Santiago, Las Condes, Región Metropolitana
+-33.41671002487438, -70.60068740052945 | Salcobrand | Roger de Flor N° 2800, L-D y E, 7550181 Las Condes, Región Metropolitana
+ -33.4158159445895, -70.60443006859336 | Cruz Verde - Av Vitacura 2700, local 101, 7550597 Las Condes, Región Metropolitana
+-33.41569582216967, -70.60437630854956 | Salcobrand - Av Vitacura N° 2710, Local 102, 7550597 Las Condes, Región Metropolitana
+-33.41697776570609, -70.60452330696137 | Farmacias Elemental | Tajamar 291, 7550191 Las Condes, Región Metropolitana
+-33.41529510586471, -70.6015367866228 | Cruz Verde | Av. El Bosque Nte. 190, Las Condes, Región Metropolitana
+-33.41628342466184, -70.60079912204513 | Farmacias Ahumada | Av. El Bosque Nte. 124, 7550181 Las Condes, Región Metropolitana
+-33.41367524911037, -70.6021723130366 | Farmacias Ahumada   - Isidora Goyenechea 2888, 7550033 Las Condes, Región Metropolitana
+-33.41394879377361, -70.59335632754832 | Farmacias Cruz Verde - Isidora Goyenechea 3600, 7550053 Las Condes, Región Metropolitana
+-33.41672091058975, -70.59524216406872 - Cruz Verde - Av. Apoquindo 3337, 7550205 Las Condes, Región Metropolitana
+-33.416725756235245, -70.59507674992771 - Farmacias Knop -  Av. Apoquindo 3357, 7550205 Las Condes, Región Metropolitana
+-33.41669516299876, -70.59490768735726 - Salcobrand - Av. Apoquindo N° 3363, L-2, 7550206 Las Condes, Región Metropolitana
+-33.416635198289114, -70.59421442274994 - Farmacias Ahumada - Enrique Foster Norte, N° 39, 7550163 Las Condes, Región Metropolitana
+-33.41496592391805, -70.5886637350759 - Farmacias Centro Médico - Av. Apoquindo 4124, 7550112 Las Condes, Región Metropolitana
+-33.4148641483744, -70.58799132685571 - Farmacias Centro Médico - Av. Apoquindo 3990, 7550112 Las Condes, Región Metropolitana
+-33.415610531889016, -70.58937232493852 - Farmacias Salcobrand - Alcántara N° 44, 7550159 Las Condes, Región Metropolitana 
+-33.41628391854994, -70.59314969648734 - Cruz Verde - Av. Apoquindo 3539, 7550197 Las Condes, Región Metropolitana
+-33.415986053459946, -70.59367828504506 - Espacio Salcobrand - Av. Apoquindo 3472, 7550105 Las Condes, Región Metropolitana
+-33.41510972814638, -70.58515029624418 - cruz verde - Asturias 4351, Las Condes
+-33.415148859711465, -70.58490854110376 - farmacia Abba - Av. Apoquindo 4351, Loc 10, 7550149 Las Condes, Región Metropolitana
+-33.41058860408581, -70.5745076480359 - Farmacias Salcobrand - Av. Apoquindo N°5240, L-2, Las Condes, Región Metropolitana
+-33.41088815320341, -70.5764881148239 - Cruz Verde - Av. Apoquindo 5020, 7560957 Las Condes, Región Metropolitana
+-33.412469979206406, -70.57879522549982 -Farmacias Ahumada - Av. Apoquindo, N° 4831, 7580067 Santiago, Las Condes, Región Metropolitana
+ -33.41364670978357, -70.5819603392684 - Cruz Verde - Evaristo Lillo 29, Loc 1, 7580110 Las Condes, Región Metropolitana
+-33.413229452895756, -70.58267245256091 - Salcobrand - Av. Apoquindo N° 4610, Loc 1, Las Condes, Región Metropolitana
+-33.41300668251373, -70.58209041321386 - Farmacias Ahumada - Av. Apoquindo 4554, 7560969 Las Condes, Región Metropolitana
+-33.41367819389629, -70.58407528237103-Farmacias Knop Subcentro- Av. Apoquindo 4400, 7550000 Las Condes, Región Metropolitana
+-33.41382596010615, -70.58424157932734-Cruz Verde Subcentro-Metro Escuela Militar - Av. Apoquindo 4400, 7580613 Las Condes, Región Metropolitana
+
 
 ## Seguridad
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| draft | [-33.3942, -70.5562] | Seguridad | 17ª Comisaría Las Condes | Comisaría, Seguridad | Las Tranqueras 840, Las Condes | Comisaría principal del sector poniente y centro. | |
-| draft | [-33.4055, -70.5410] | Seguridad | 47ª Comisaría Los Dominicos | Comisaría, Seguridad | Camino El Alba 9210, Las Condes | Comisaría operativa para el sector oriente comunal. | |
-| draft | [-33.3905, -70.5515] | Seguridad | 37° Comisaría Vitacura | Comisaría, Seguridad, Baños | Puerto Rico 7905, Vitacura | Comisaría cuenta con baños | |
-| draft | [-33.4088, -70.5842] | Seguridad | Prefectura Seguridad Privada (OS10) | Comisaría, Seguridad | Los Militares 4221, Las Condes | Unidad administrativa y fiscalización de seguridad privada. | |
-| draft | [-33.4235, -70.5765] | Seguridad | Subcomisaría Serv. Diplomáticos | Comisaría, Seguridad | Polobanda 1941, Las Condes | Unidad policial dedicada a resguardo de sedes diplomáticas. | |
-| draft | [-33.4086, -70.5454] | Seguridad | Seguridad Ciudadana Las Condes | Seguridad Municipal, Seguridad | Patagonia 29, Las Condes | Central operativa de seguridad y vigilancia municipal (1402). | |
-| draft | [-33.4094, -70.5693] | Seguridad | Seguridad Ciudadana Las Condes | Seguridad Municipal, Seguridad | Av. Apoquindo / Manquehue Sur, Las Condes | Punto de seguridad y vigilancia municipal (1402). | |
-| draft | [-33.4216, -70.5441] | Seguridad | Centro de Seguridad Vecinal Portada Fleming | Seguridad Municipal, Seguridad | Av. Alexander Fleming 9330, Las Condes | Punto de monitoreo y patrullaje preventivo sector oriente. | |
-| draft | [-33.3986, -70.6012] | Seguridad | Seguridad Ciudadana Vitacura | Seguridad Municipal, Seguridad | Av. Bicentenario 3800, Vitacura | Dirección de seguridad pública y prevención comunal (1403). | |
-
-## Verdulerías
+| published | [-33.39426837814984, -70.55417899938567] | Seguridad | 17ª Comisaría Las Condes | 133, Comisaría, Seguridad | Las Tranqueras 840, Las Condes | Comisaría principal del sector poniente y centro. | |
+| published | [-33.40434882071227, -70.53810205123906] | Seguridad | 47ª Comisaría Los Dominicos | 133, Comisaría, Seguridad | Camino El Alba 9210, Las Condes | Comisaría operativa para el sector oriente comunal. | |
+| published | [-33.38933976934616, -70.55450089192355] | Seguridad | 37° Comisaría Vitacura | 133, Comisaría, Seguridad, Baños | Puerto Rico 7905, Vitacura | Comisaría cuenta con baños | |
+| published | [-33.408689235593805, -70.54519053972913] | Seguridad | Seguridad Ciudadana Las Condes | 1402, Seguridad Municipal, Seguridad | Patagonia 29, Las Condes | Central operativa de seguridad y vigilancia municipal (1402). | |
+| published | [-33.40955733017721, -70.56945932030182] | Seguridad | Seguridad Ciudadana Las Condes | 1402, Seguridad Municipal, Seguridad | Av. Apoquindo / Sargazos, Las Condes | Punto de seguridad y vigilancia municipal (1402). | |
+| published | [-33.39826595587561, -70.60111598452639] | Seguridad | La Dirección de Seguridad Pública (Seguridad Ciudadana) de Vitacura | 1403, Seguridad Municipal, Seguridad | Av. Bicentenario 3800, Vitacura | Dirección de seguridad pública y prevención comunal (1403). | |
+| published | [-33.37944768723464, -70.58109651917921] | Seguridad | Unidad Vecinal Santa María de Manquehue | 1403, Seguridad Municipal, Seguridad | Av. Santa María / Agua del Palo, Vitacura | Punto de seguridad vecinal y vigilancia municipal (1403). | |
+| published | [-33.39726146334251, -70.55279744882509] | Seguridad | PDI Vicente Huidobro | 134, PDI, Seguridad | Vicente Huidobro 225, Las Condes | Unidad operativa de la Policía de Investigaciones en sector Las Tranqueras. | |
+| published | [-33.3772105101835, -70.57185033341719] | Seguridad | Comisaría Santa María | 133, Comisaría, Seguridad | Av. Santa María 6694, Vitacura | Unidad policial de Carabineros para el sector Santa María de Manquehue. | |
+ 
+## Vegetales
 | status | xy | type | n | tags | d | desc | featured |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| published | [-33.41213084478826, -70.56041621411357] | Verdulerías | Mercado | Vegetales, Comercio, Agua | Av Sebastián Piñera, Las Condes | Vegetales frescos, hortalizas y productos naturales. | featured |
-| draft | [-33.4114, -70.5680] | Verdulerías | Verdulería El Huerto de Manquehue | Vegetales, Comercio, Agua | Av. Manquehue Sur 340, Las Condes | Frutas y verduras frescas seleccionadas del día. | |
-| draft | [-33.4090, -70.5662] | Verdulerías | Frutería y Verdulería Apoquindo | Vegetales, Comercio, Agua | Av. Apoquindo 6045, Las Condes | Variedad de vegetales, frutas de estación y frutos secos. | |
-| draft | [-33.4068, -70.5695] | Verdulerías | Mercado Orgánico La Huerta | Vegetales, Comercio, Agua | Estocolmo 385, Las Condes | Vegetales frescos, hortalizas y productos naturales. | |
+| published | [-33.41213084478826, -70.56041621411357] | Vegetales | Mercado | Vegetales, Comercio, Agua | Av Sebastián Piñera, Las Condes | Vegetales frescos, hortalizas y productos naturales. | featured |
+| published | [-33.41017862160715, -70.56971862908173] | Vegetales | Fruteria y Verdulería LA TIZANA | Vegetales, Comercio, Agua | Mar de los Sargazos / Rep. de Egipto, Las Condes, Región Metropolitana | Frutas y verduras frescas seleccionadas del día. | |
+| published | [-33.417677472595905, -70.5581216622861] | Vegetales | Manolo Frutas y Verduras | Vegetales, Comercio, Agua | Av. Cristóbal Colón 6827, Las Condes | Verdulería tradicional de barrio con frutas, verduras frescas y abarrotes básicos. | |
+| published | [-33.41150600013029, -70.57534220233514] | Vegetales | Donde Carlitos | Vegetales, Comercio, Agua | Av. Apoquindo Interior esq. Coimbra, Las Condes | Local vecinal con frutas, verduras de estación y productos de almacén. | |
+| published | [-33.4109557609402, -70.54578445562402] | Vegetales | Verdulería y Minimarket Los Dominicos | Vegetales, Comercio, Agua | Av. Los Dominicos 8156, Las Condes | Minimarket y verdulería con frutas, hortalizas frescas y abarrotes. | |
+| published | [-33.39915339654146, -70.54462918890748] | Vegetales | Verdulería Sofía | Vegetales, Comercio, Agua | Av. Padre Hurtado Central 619, Las Condes | Verdulería de barrio con variedad de frutas, verduras frescas y frutos secos. | |
+| published | [-33.4109233220403, -70.5413402358031] | Vegetales | Medina Express | Vegetales, Comercio, Agua | Av. Padre Hurtado Sur 404, Las Condes | Minimarket expreso con venta de frutas, verduras frescas y productos de despensa. | |
+| published | [-33.42165275074268, -70.55800097596403] | Vegetales | MiniMarket Don Elías | Vegetales, Comercio, Agua | Alonso de Camargo 7015, Las Condes | Almacén y verdulería vecinal con frutas, hortalizas y abarrotes esenciales. | |
+| published | [-33.425236417766826, -70.5626829902586] | Vegetales | Campomarket | Vegetales, Comercio, Agua | Isabel La Católica 6231, Las Condes | Tienda de productos frescos, frutas, verduras seleccionadas y artículos gourmet. | |
+| published | [-33.42079007150576, -70.53697420936832] | Vegetales | MT Frutt | Vegetales, Comercio, Agua | Patricia 8943, Las Condes | Frutería y verdulería con productos frescos de estación y atención de barrio. | |
+| published | [-33.423747303204216, -70.58148998443382] | Vegetales | Frutas y Verduras The Corner Market | Vegetales, Comercio, Agua | Alicante 991 esq. Av. Cristóbal Colón, Las Condes | Tienda esquinera con frutas, verduras frescas, frutos secos y productos naturales. | |
+| published | [-33.41660986219236, -70.57825519725273] | Vegetales | ALAFRUTA Verdulería y Frutería | Vegetales, Comercio, Agua | Del Inca 4685, Las Condes | Verdulería y frutería con variedad de productos frescos del día y despacho local. | |
+| published | [-33.41919940982178, -70.57218855341836] | Vegetales | Verdulería Kimun | Vegetales, Comercio, Agua | Av. Cristóbal Colón 5081, Las Condes | Verdulería con frutas, hortalizas frescas, huevos de campo y productos naturales. | |
+| published | [-33.407879193305554, -70.5662133692327] | Vegetales | Frutas y verduras ENZOMARKET | Vegetales, Agua, otros | Escandinavia 36, Las Condes | Vegetales frescos, hortalizas y productos naturales. | |
+| published | [-33.40569048335601, -70.56370711615911] | Vegetales | Frutas y Verduras Mi Ángel | Vegetales, Comercio, Agua | Noruega 6529, Las Condes | Frutería y verdulería vecinal con frutas de estación, hortalizas y abarrotes. | |
+| published | [-33.40039231536694, -70.56261652374936] | Vegetales | Frutas La Parcelita | Vegetales, Comercio, Agua | Nuestra Señora del Rosario 455, Las Condes | Minimarket con frutas, verduras frescas, hortalizas y productos de consumo diario. | |
+| published | [-33.40984509894287, -70.56902656794595] | Vegetales | Frutas y Verduras | Vegetales, Comercio, Agua | Mar de Los Sargazos 5889 (pasado las escaleras), Las Condes | Local de frutas y verduras frescas ubicado en galería comercial sector Manquehue. | |
 
 ---
 ---
