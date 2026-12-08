@@ -44,7 +44,7 @@ Guia urbana, guia de barrio.
 | **Fase 1**: Lanzamiento inicial | Áreas verdes<br>Baños<br>Café<br>Cines<br>Comercio<br>Cultura<br>Farmacias<br>Seguridad<br>Vegetales | Versión mínima (MVP) |
 | **Fase 2**: Lanzamiento destacados | Clasificados | Versión simple de clasificados destacados |
 | **Fase N** *(Explorar para analizar)* | Agua<br>Bienestar<br><br><br>Servicentros<br>Turismo<br>Clasificados<br>Directorio<br>Contactos | Clasificados (Ofrezco/Necesito: Producto/Servicio: Arriendos/Habitaciones)<br>Servicentros (tag) |
-| **Descartados** | Llaves<br>Contacto | — |
+| **Descartados** | Llaves<br>Contacto Ferreteria | — |
 
 +ofertas
 
