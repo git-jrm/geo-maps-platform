@@ -23,6 +23,21 @@ Guia urbana, guia de barrio.
     |                                                         |
     +---------------------------------------------------------+
 
+### Resumen Fase 1
+
+| Categoría (`type`) | `published` | `draft` | Total | `featured` |
+| :--- | :---: | :---: | :---: | :---: |
+| Áreas verdes | 30 | 0 | **30** | 1 |
+| Baños | 6 | 0 | **6** | 0 |
+| Café | 6 | 0 | **6** | 3 |
+| Cines | 8 | 0 | **8** | 0 |
+| Comercio | 3 | 0 | **3** | 0 |
+| Cultura | 5 | 0 | **5** | 0 |
+| Farmacias | 70 | 1 | **71** | 0 |
+| Seguridad | 9 | 0 | **9** | 0 |
+| Vegetales | 17 | 0 | **17** | 1 |
+| **Total** | **154** | **1** | **155** | **5** |
+
 ## Lanzamiento de Categorías
 | Fase | Categorías | Notas / Detalles |
 | :--- | :--- | :--- |
