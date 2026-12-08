@@ -154,6 +154,8 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | published | [-33.40779973300173, -70.56852008877993] | Café | Castaño | Servicentro, Agua, Café, Baños clientes | Rosario Nte 24, Las Condes | Agua, Café y otros | |
 | published | [-33.41052025216546, -70.56626106370491] | Café | Café Gattuso | Cafetería, Café, Baños clientes | Av. Manquehue Sur 370, Las Condes | Café de especialidad, jugos, repostería y baños | featured |
 | published | [-33.411199496690195, -70.56564833991564] | Café | El Rincón de María Teresa | Cafetería, Café | María Teresa 6229, Las Condes | Café de especialidad, dulces, jardín y papelería Indigo de Papel | featured |
+-33.407578846236575, -70.55675975545861 - Peregrino • coffee roasters | Av. Apoquindo 7014 Esq. Leonardo Davinci, 7571727 Las Condes, Región Metropolitana
+
 
 ### Cines - OK
 | status | xy | type | n | tags | d | desc | featured |
@@ -174,8 +176,7 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | published | [-33.406501097424574, -70.56199967661769] | Cultura | Corporación Cultural de Las Condes | Cultura, Exposiciones, Arte, Teatro, Baños | Av. Apoquindo 6570, Las Condes | Centro cultural en casona patrimonial con salas de exposición, jardines, biblioteca y talleres. | |
 | published | [-33.41899200654395, -70.53920481874788] | Cultura | Casona Santa Rosa de Apoquindo | Cultura, Museo, Arte, Patrimonio, Baños | Av. Padre Hurtado Sur 1195, Las Condes | Casona histórica con el Museo de la Chilenidad y exposiciones temporales. | |
 | published | [-33.38405453594536, -70.55280283693678] | Cultura | Corporación Cultural de Vitacura | Cultura, Exposiciones, Arte, Patrimonio, Baños | Av. Presidente Kennedy 9350, Vitacura | Centro cultural en casona patrimonial con salas de exposición, talleres, jardines y baños. | |
-
--33.41432092256213, -70.59542246492167 - Museo Interactivo Las Condes (MUI)   - Isidora Goyenechea 3400, 7550089 Las Condes, Región Metropolitana
+| published | [-33.41432092256213, -70.59542246492167] | Cultura | Museo Interactivo Las Condes (MUI) | Cultura, Museo, Arte, Tecnología, Baños | Av. Isidora Goyenechea 3400, Las Condes | Museo inmersivo audiovisual en casona patrimonial con salas de arte, ciencia y tecnología. | |
 
 ## Comercio - OK
 | status | xy | type | n | tags | d | desc | featured |
@@ -195,68 +196,69 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | published | [-33.410652187807365, -70.56623151942408] | Farmacias | Farmacia Marketcare | Farmacias, Comercio | Av. Manquehue Sur 370, Las Condes | Farmacia con venta de medicamentos, suplementos y productos de cuidado personal. | |
 | published | [-33.41082199152556, -70.56681341288741] | Farmacias | Farmacia Cruz Verde Manquehue Sur | Farmacias, Comercio | Av. Manquehue Sur / María Teresa, Las Condes | Farmacia y productos de cuidado personal en sector Manquehue Sur. | |
 | published | [-33.4081669394127, -70.55336738026242] | Farmacias | Farmacia Cruz Verde Apoquindo 7272 | Farmacias, Comercio | Av. Apoquindo 7272, Las Condes | Farmacia con venta de medicamentos y productos de cuidado personal. | |
-Pharmacies Knop - Apoquindo | Av. Apoquindo 6029, Las Condes, Región Metropolitana
-Knop | Mar de Los Sargazos 5881, Local 07, 7580003 Las Condes, Región Metropolitana
-Farmacias Manquel - Las Condes | O'connell 64, 7560498 Las Condes, Región Metropolitana
-Farmacias Ahumada | Rosario Nte 90, 7561113 Las Condes, Región Metropolitana
-Farmacias Cruz Verde - Av Apoquindo 5680
-Farmacia Hahnemann | Av. Apoquindo 6210, 7561215 Las Condes, Región Metropolitana
-Farmacias La Rebaja | Av. Apoquindo 6422, 7560903 Santiago, Las Condes, Región Metropolitana
-Farmacias Ahumada | Los Militares N° 6872, Loc 9, 7560404 Las Condes, Región Metropolitana
-Farmacias del Dr. Simi | Av. Apoquindo 6832, 7560860 Las Condes, Región Metropolitana
-Farmacia Manquehue | Av. Las Condes 6819, 7560859 Las Condes, Región Metropolitana
-FARMACIA GRYCAL FARMA | Av. Apoquindo 7016, Loc B, 7571727 Las Condes, Región Metropolitana
-Farmacias del Dr. Simi | Av. Apoquindo 7240, Loc 9, 7571731 Santiago, Las Condes, Región Metropolitana
-pharmacy Salcobrand | Avenida Tomás Moro 20, 7570038 Las Condes, Región Metropolitana
-Farmacias del Dr. Simi | Av. Apoquindo 8613, LOCAL 4, Las Condes, Región Metropolitana
-Farmacias Cruz Verde | Patagonia 19, 7570033 Las Condes, Región Metropolitana
-Farmacia Salcobrand | Patagonia 99, Las Condes, Región Metropolitana
-Farmacia Farmex | Padre Hurtado Central 1531, Loc 4, 7561052 Santiago, Las Condes, Región Metropolitana
--33.416092729838915, -70.54065241970288 | Farmacias Cruz Verde | Mallplaza Los Dominicos
--33.41568259012399, -70.54108815817443 | Farmacias Ahumada | Mallplaza Los Dominicos
--33.415593597288584, -70.54010079333995 | Farmacias Salcobrand | Mallplaza Los Dominicos
--33.41710046041049, -70.55440151888547 | Farmacia Salcobrand | Av.Presidente Sebastián Piñera Echenique 933, 7570588 Las Condes, Región Metropolitana 
--33.41727119857516, -70.5527136930778 | cruz verde | Los Dominicos 7550 esq. Rot. Atenas, Las Condes, Región Metropolitana
--33.428574803393005, -70.57054087124568 | Farmacia La Concordia | Manuel Barrios 5065, Loc 3, 7550000 Las Condes, Región Metropolitana
--33.42611821724241, -70.57052190408432 | Farmacia Cruz Verde | Isabel La Católica 5075, Las Condes, Región Metropolitana
--33.418962541494054, -70.57190935265824 | Farmacias Salcobrand | Av. Cristóbal Colón N° 5081, Las Condes, Región Metropolitana
--33.41855611829516, -70.57216399529553 | Farmacias Ahumada | Av. Cristóbal Colón 5090, 7580254 Santiago, Las Condes, Región Metropolitana
--33.41697729695419, -70.56499448181843 | Cruz Verde Pharmacy | Av. Cristóbal Colón 5973, 7580172 Las Condes, Región Metropolitana
--33.41700553319546, -70.56536265568819 | Farmacias Aragon | Av. Cristóbal Colón 5973, 7580172 Las Condes, Región Metropolitana
- -33.41644386057239, -70.56521375557917 | Salcobrand Pharmacy | Av. Cristóbal Colón N° 6064, 7580172 Las Condes, Región Metropolitana
- -33.416623763158164, -70.56000860790128 | Hernando de Magallanes 972, 7550000 Las Condes, Región Metropolitana
--33.41766319126785, -70.55846279438663 | farmacias ahumada | Piacenza 1020
--33.42482760948882, -70.56449774737118 | Farmacia Salcobrand | Av. Manquehue Sur 1581, 7580439 Las Condes, Región Metropolitana
--33.42510972364919, -70.56451542380799 | Farmacias Ahumada | Av.Isabel La Católica, Av. Manquehue Sur 6072, Santiago, Las Condes, Región Metropolitana
--33.42534534395724, -70.56344666584717 | Farmacia Lorena | Isabel La Católica 6113, 7571213 Las Condes, Región Metropolitana
- -33.41867976506197, -70.59871068335408 | Farmacia FarmaGente | Napoleón 2943, 7550286 Santiago, Las Condes, Región Metropolitana
--33.41671002487438, -70.60068740052945 | Salcobrand | Roger de Flor N° 2800, L-D y E, 7550181 Las Condes, Región Metropolitana
- -33.4158159445895, -70.60443006859336 | Cruz Verde - Av Vitacura 2700, local 101, 7550597 Las Condes, Región Metropolitana
--33.41569582216967, -70.60437630854956 | Salcobrand - Av Vitacura N° 2710, Local 102, 7550597 Las Condes, Región Metropolitana
--33.41697776570609, -70.60452330696137 | Farmacias Elemental | Tajamar 291, 7550191 Las Condes, Región Metropolitana
--33.41529510586471, -70.6015367866228 | Cruz Verde | Av. El Bosque Nte. 190, Las Condes, Región Metropolitana
--33.41628342466184, -70.60079912204513 | Farmacias Ahumada | Av. El Bosque Nte. 124, 7550181 Las Condes, Región Metropolitana
--33.41367524911037, -70.6021723130366 | Farmacias Ahumada   - Isidora Goyenechea 2888, 7550033 Las Condes, Región Metropolitana
--33.41394879377361, -70.59335632754832 | Farmacias Cruz Verde - Isidora Goyenechea 3600, 7550053 Las Condes, Región Metropolitana
--33.41672091058975, -70.59524216406872 - Cruz Verde - Av. Apoquindo 3337, 7550205 Las Condes, Región Metropolitana
--33.416725756235245, -70.59507674992771 - Farmacias Knop -  Av. Apoquindo 3357, 7550205 Las Condes, Región Metropolitana
--33.41669516299876, -70.59490768735726 - Salcobrand - Av. Apoquindo N° 3363, L-2, 7550206 Las Condes, Región Metropolitana
--33.416635198289114, -70.59421442274994 - Farmacias Ahumada - Enrique Foster Norte, N° 39, 7550163 Las Condes, Región Metropolitana
--33.41496592391805, -70.5886637350759 - Farmacias Centro Médico - Av. Apoquindo 4124, 7550112 Las Condes, Región Metropolitana
--33.4148641483744, -70.58799132685571 - Farmacias Centro Médico - Av. Apoquindo 3990, 7550112 Las Condes, Región Metropolitana
--33.415610531889016, -70.58937232493852 - Farmacias Salcobrand - Alcántara N° 44, 7550159 Las Condes, Región Metropolitana 
--33.41628391854994, -70.59314969648734 - Cruz Verde - Av. Apoquindo 3539, 7550197 Las Condes, Región Metropolitana
--33.415986053459946, -70.59367828504506 - Espacio Salcobrand - Av. Apoquindo 3472, 7550105 Las Condes, Región Metropolitana
--33.41510972814638, -70.58515029624418 - cruz verde - Asturias 4351, Las Condes
--33.415148859711465, -70.58490854110376 - farmacia Abba - Av. Apoquindo 4351, Loc 10, 7550149 Las Condes, Región Metropolitana
--33.41058860408581, -70.5745076480359 - Farmacias Salcobrand - Av. Apoquindo N°5240, L-2, Las Condes, Región Metropolitana
--33.41088815320341, -70.5764881148239 - Cruz Verde - Av. Apoquindo 5020, 7560957 Las Condes, Región Metropolitana
--33.412469979206406, -70.57879522549982 -Farmacias Ahumada - Av. Apoquindo, N° 4831, 7580067 Santiago, Las Condes, Región Metropolitana
- -33.41364670978357, -70.5819603392684 - Cruz Verde - Evaristo Lillo 29, Loc 1, 7580110 Las Condes, Región Metropolitana
--33.413229452895756, -70.58267245256091 - Salcobrand - Av. Apoquindo N° 4610, Loc 1, Las Condes, Región Metropolitana
--33.41300668251373, -70.58209041321386 - Farmacias Ahumada - Av. Apoquindo 4554, 7560969 Las Condes, Región Metropolitana
--33.41367819389629, -70.58407528237103-Farmacias Knop Subcentro- Av. Apoquindo 4400, 7550000 Las Condes, Región Metropolitana
--33.41382596010615, -70.58424157932734-Cruz Verde Subcentro-Metro Escuela Militar - Av. Apoquindo 4400, 7580613 Las Condes, Región Metropolitana
+| published | [-33.40944035131631, -70.56839174821891] | Farmacias | Farmacias Knop Apoquindo | Farmacias, Comercio | Av. Apoquindo 6029, Local 9 (junto a Preunic), Las Condes | Farmacia especializada en medicamentos naturales, homeopatía y productos de cuidado personal. | |
+| published | [-33.41014895107579, -70.56870271740596] | Farmacias | Farmacias Knop Los Sargazos | Farmacias, Comercio | Mar de Los Sargazos 5881, Local 07, Las Condes | Farmacia especializada en medicina natural, fitoterapia y productos de cuidado personal. | |
+| published | [-33.408360168835856, -70.56894882109567] | Farmacias | Farmacias Manquel | Farmacias, Comercio | O'Connell 64, Las Condes | Farmacia independiente con venta de medicamentos, bioequivalentes y productos de salud. | |
+| draft | [-33.4081, -70.5720] | Farmacias | Farmacias Ahumada Rosario Norte 90 | Farmacias, Comercio | Rosario Norte 90, Las Condes | Farmacia con venta de medicamentos, dermocosmética y productos de cuidado personal. | |
+| published | [-33.4094843702722, -70.57074772954434] | Farmacias | Farmacia Cruz Verde Apoquindo 5680 | Farmacias, Comercio | Av. Apoquindo 5680, Local 101, Las Condes | Farmacia y productos de cuidado personal en sector Metro Manquehue. | |
+| published | [-33.40823300902263, -70.56640336476148] | Farmacias | Farmacia Homeopática Hahnemann | Farmacias, Homeopatía, Comercio | Av. Apoquindo 6210, Las Condes | Farmacia homeopática con preparados magistrales, medicina natural y productos de salud. | |
+| published | [-33.407721986587056, -70.56416989091242] | Farmacias | Farmacias La Rebaja | Farmacias, Comercio | Av. Apoquindo 6422, Las Condes | Farmacia independiente con venta de medicamentos, bioequivalentes y cuidado personal. | |
+| published | [-33.401341439491794, -70.56062002233017] | Farmacias | Farmacias Ahumada Los Militares | Farmacias, Comercio | Av. Los Militares 6872, Local 9, Las Condes | Farmacia con venta de medicamentos, perfumería y productos de cuidado personal. | |
+| published | [-33.40126362719259, -70.560440314329] | Farmacias | Farmacia Cruz Verde Los Militares | Farmacias, Comercio | Av. Los Militares 6900, Las Condes | Farmacia y productos de cuidado personal en sector Av. Los Militares. | |
+| published | [-33.40732914326147, -70.55976754728108] | Farmacias | Farmacia Dr. Simi Apoquindo 6832 | Farmacias, Comercio | Av. Apoquindo 6832, Las Condes | Farmacia con medicamentos genéricos, bioequivalentes y productos de salud. | |
+| published | [-33.406471857648235, -70.5600803747337] | Farmacias | Farmacia Manquehue | Farmacias, Comercio | Av. Las Condes 6819, Las Condes | Farmacia independiente con venta de medicamentos, suplementos y productos de salud. | |
+| published | [-33.4075928402423, -70.55669001802532] | Farmacias | Farmacia Grycal Farma | Farmacias, Comercio | Av. Apoquindo 7016, Las Condes | Farmacia independiente con venta de medicamentos y artículos de cuidado personal. | |
+| published | [-33.40788013734019, -70.55323480807951] | Farmacias | Farmacia Dr. Simi Apoquindo 7240 | Farmacias, Comercio | Av. Apoquindo 7240, Local 9, Las Condes | Farmacia con medicamentos genéricos, bioequivalentes y productos de salud. | |
+| published | [-33.408755202490255, -70.55161753749829] | Farmacias | Farmacia Salcobrand Tomás Moro | Farmacias, Comercio | Av. Tomás Moro 20, Las Condes | Farmacia con venta de medicamentos, dermocosmética y productos de cuidado personal. | |
+| published | [-33.408124360338114, -70.545496353253] | Farmacias | Farmacia Dr. Simi Metro Los Dominicos | Farmacias, Comercio | Estación Metro Los Dominicos, Local 4, Las Condes | Farmacia con medicamentos genéricos, bioequivalentes y productos de salud en Metro Los Dominicos. | |
+| published | [-33.40836102647219, -70.54540437556392] | Farmacias | Farmacia Cruz Verde Patagonia | Farmacias, Comercio | Patagonia 19, Las Condes | Farmacia y productos de cuidado personal junto a estación Metro Los Dominicos. | |
+| published | [-33.409470437909626, -70.54427834746566] | Farmacias | Farmacia Salcobrand Patagonia | Farmacias, Comercio | Patagonia 99, Las Condes | Farmacia con venta de medicamentos y productos de cuidado personal en sector Los Dominicos. | |
+| published | [-33.405659022457776, -70.54395389594612] | Farmacias | Farmacia Farmex | Farmacias, Comercio | Av. Padre Hurtado Central 1531, Local 4, Las Condes | Farmacia independiente con venta de medicamentos, bioequivalentes y productos de salud. | |
+| published | [-33.416092729838915, -70.54065241970288] | Farmacias | Farmacia Cruz Verde Mallplaza Los Dominicos | Farmacias, Comercio | Av. Padre Hurtado Sur 875 (Mallplaza Los Dominicos), Las Condes | Farmacia y productos de cuidado personal al interior de Mallplaza Los Dominicos. | |
+| published | [-33.41568259012399, -70.54108815817443] | Farmacias | Farmacias Ahumada Mallplaza Los Dominicos | Farmacias, Comercio | Av. Padre Hurtado Sur 875 (Mallplaza Los Dominicos), Las Condes | Farmacia con venta de medicamentos y perfumería al interior de Mallplaza Los Dominicos. | |
+| published | [-33.415593597288584, -70.54010079333995] | Farmacias | Farmacia Salcobrand Mallplaza Los Dominicos | Farmacias, Comercio | Av. Padre Hurtado Sur 875 (Mallplaza Los Dominicos), Las Condes | Farmacia con venta de medicamentos y dermocosmética al interior de Mallplaza Los Dominicos. | |
+| published | [-33.41710046041049, -70.55440151888547] | Farmacias | Farmacia Salcobrand Sebastián Piñera | Farmacias, Comercio | Av. Pdte. Sebastián Piñera Echenique 933, Las Condes | Farmacia con venta de medicamentos y productos de cuidado personal. | |
+| published | [-33.41727119857516, -70.5527136930778] | Farmacias | Farmacia Cruz Verde Rotonda Atenas | Farmacias, Comercio | Av. Los Dominicos 7550 esq. Rotonda Atenas, Las Condes | Farmacia y productos de cuidado personal en sector Rotonda Atenas. | |
+| published | [-33.428574803393005, -70.57054087124568] | Farmacias | Farmacia La Concordia | Farmacias, Comercio | Manuel Barrios 5065, Local 3, Las Condes | Farmacia de barrio con venta de medicamentos, bioequivalentes y atención personalizada. | |
+| published | [-33.42611821724241, -70.57052190408432] | Farmacias | Farmacia Cruz Verde Isabel La Católica | Farmacias, Comercio | Isabel La Católica 5075, Las Condes | Farmacia y productos de cuidado personal en eje Isabel La Católica. | |
+| published | [-33.418962541494054, -70.57190935265824] | Farmacias | Farmacia Salcobrand Cristóbal Colón 5081 | Farmacias, Comercio | Av. Cristóbal Colón 5081, Las Condes | Farmacia con venta de medicamentos y productos de cuidado personal en Av. Cristóbal Colón. | |
+| published | [-33.41855611829516, -70.57216399529553] | Farmacias | Farmacias Ahumada Cristóbal Colón | Farmacias, Comercio | Av. Cristóbal Colón 5090, Las Condes | Farmacia con venta de medicamentos, perfumería y productos de salud en Av. Cristóbal Colón. | |
+| published | [-33.41697729695419, -70.56499448181843] | Farmacias | Farmacia Cruz Verde Cristóbal Colón 5973 | Farmacias, Comercio | Av. Cristóbal Colón 5973, Las Condes | Farmacia y productos de cuidado personal en sector Colón / Manquehue. | |
+| published | [-33.41700553319546, -70.56536265568819] | Farmacias | Farmacias Aragón | Farmacias, Comercio | Av. Cristóbal Colón 5973, Las Condes | Farmacia independiente con venta de medicamentos, bioequivalentes y productos de salud. | |
+| published | [-33.41644386057239, -70.56521375557917] | Farmacias | Farmacia Salcobrand Cristóbal Colón 6064 | Farmacias, Comercio | Av. Cristóbal Colón 6064, Las Condes | Farmacia con venta de medicamentos y productos de cuidado personal en sector Colón. | |
+| published | [-33.416623763158164, -70.56000860790128] | Farmacias | Farmacia Farmasalute | Farmacias, Comercio | Hernando de Magallanes 972, Local 1, Las Condes | Farmacia independiente adherida a Ley Cenabast con medicamentos y productos de salud. | |
+| published | [-33.41766319126785, -70.55846279438663] | Farmacias | Farmacias Ahumada Piacenza | Farmacias, Comercio | Piacenza 1020, Las Condes | Farmacia vecinal con venta de medicamentos y productos de cuidado personal. | |
+| published | [-33.42482760948882, -70.56449774737118] | Farmacias | Farmacia Salcobrand Manquehue Sur 1581 | Farmacias, Comercio | Av. Manquehue Sur 1581, Las Condes | Farmacia con venta de medicamentos y cuidado personal en Av. Manquehue Sur. | |
+| published | [-33.42510972364919, -70.56451542380799] | Farmacias | Farmacias Ahumada Manquehue Sur | Farmacias, Comercio | Av. Manquehue Sur / Av. Isabel La Católica, Las Condes | Farmacia con venta de medicamentos y perfumería. Estacionamientos muy accesibles. | |
+| published | [-33.42534534395724, -70.56344666584717] | Farmacias | Farmacia Lorena | Farmacias, Comercio | Isabel La Católica 6113, Las Condes | Farmacia independiente de barrio con venta de medicamentos y atención personalizada. | |
+| published | [-33.41867976506197, -70.59871068335408] | Farmacias | Farmacia FarmaGente | Farmacias, Comercio | Napoleón 2943, Local 1, Las Condes | Farmacia adherida a Ley Cenabast con medicamentos a precios accesibles en sector El Golf. | |
+| published | [-33.41671002487438, -70.60068740052945] | Farmacias | Farmacia Salcobrand Roger de Flor | Farmacias, Comercio | Roger de Flor 2800, Locales D y E, Las Condes | Farmacia con venta de medicamentos y dermocosmética en sector El Golf. | |
+| published | [-33.4158159445895, -70.60443006859336] | Farmacias | Farmacia Cruz Verde Vitacura 2700 | Farmacias, Comercio | Av. Vitacura 2700, Local 101, Las Condes | Farmacia y productos de cuidado personal en sector Tobalaba / Vitacura. | |
+| published | [-33.41569582216967, -70.60437630854956] | Farmacias | Farmacia Salcobrand Vitacura 2710 | Farmacias, Comercio | Av. Vitacura 2710, Local 102, Las Condes | Farmacia con venta de medicamentos y cuidado personal en Av. Vitacura. | |
+| published | [-33.41697776570609, -70.60452330696137] | Farmacias | Farmacias Elemental | Farmacias, Comercio | Tajamar 291, Local 3, Las Condes | Farmacia independiente con venta de medicamentos y productos de salud en sector Tobalaba. | |
+| published | [-33.41529510586471, -70.6015367866228] | Farmacias | Farmacia Cruz Verde El Bosque Norte | Farmacias, Comercio | Av. El Bosque Norte 190, Las Condes | Farmacia y productos de cuidado personal en barrio El Golf. | |
+| published | [-33.41628342466184, -70.60079912204513] | Farmacias | Farmacias Ahumada El Bosque Norte | Farmacias, Comercio | Av. El Bosque Norte 124, Las Condes | Farmacia con venta de medicamentos, perfumería y productos de salud en El Golf. | |
+| published | [-33.41367524911037, -70.6021723130366] | Farmacias | Farmacias Ahumada Isidora Goyenechea | Farmacias, Comercio | Av. Isidora Goyenechea 2888, Las Condes | Farmacia con venta de medicamentos y dermocosmética en Av. Isidora Goyenechea. | |
+| published | [-33.41394879377361, -70.59335632754832] | Farmacias | Farmacia Cruz Verde Isidora Goyenechea | Farmacias, Comercio | Av. Isidora Goyenechea 3600, Las Condes | Farmacia y productos de cuidado personal junto a Plaza Perú. | |
+| published | [-33.41672091058975, -70.59524216406872] | Farmacias | Farmacia Cruz Verde Apoquindo 3337 | Farmacias, Comercio | Av. Apoquindo 3337, Las Condes | Farmacia y productos de cuidado personal en sector Metro El Golf. | |
+| published | [-33.416725756235245, -70.59507674992771] | Farmacias | Farmacias Knop Apoquindo 3357 | Farmacias, Comercio | Av. Apoquindo 3357, Las Condes | Farmacia especializada en medicina natural, homeopatía y productos de cuidado personal. | |
+| published | [-33.41669516299876, -70.59490768735726] | Farmacias | Farmacia Salcobrand Apoquindo 3363 | Farmacias, Comercio | Av. Apoquindo 3363, Local 2, Las Condes | Farmacia con venta de medicamentos y cuidado personal en sector El Golf. | |
+| published | [-33.416635198289114, -70.59421442274994] | Farmacias | Farmacias Ahumada Enrique Foster | Farmacias, Comercio | Enrique Foster Norte 39, Las Condes | Farmacia con venta de medicamentos y perfumería junto a Av. Apoquindo. | |
+| published | [-33.41496592391805, -70.5886637350759] | Farmacias | Farmacias Centro Médico Apoquindo 4124 | Farmacias, Comercio | Av. Apoquindo 4124, Las Condes | Farmacia independiente con venta de medicamentos y productos médicos en Av. Apoquindo. | |
+| published | [-33.4148641483744, -70.58799132685571] | Farmacias | Farmacias Centro Médico Apoquindo 3990 | Farmacias, Comercio | Av. Apoquindo 3990, Las Condes | Farmacia con venta de medicamentos e insumos clínicos frente a centro médico. | |
+| published | [-33.415610531889016, -70.58937232493852] | Farmacias | Farmacia Salcobrand Alcántara | Farmacias, Comercio | Alcántara 44, Las Condes | Farmacia con venta de medicamentos y cuidado personal en sector Metro Alcántara. | |
+| published | [-33.41628391854994, -70.59314969648734] | Farmacias | Farmacia Cruz Verde Apoquindo 3539 | Farmacias, Comercio | Av. Apoquindo 3539, Las Condes | Farmacia y productos de cuidado personal en eje Av. Apoquindo. | |
+| published | [-33.415986053459946, -70.59367828504506] | Farmacias | Espacio Salcobrand Apoquindo | Farmacias, Comercio | Av. Apoquindo 3472, Las Condes | Farmacia y espacio de salud, belleza y dermocosmética en Av. Apoquindo. | |
+| published | [-33.41510972814638, -70.58515029624418] | Farmacias | Farmacia Cruz Verde Asturias | Farmacias, Comercio | Av. Apoquindo 4351 / Asturias, Las Condes | Farmacia y productos de cuidado personal en esquina Av. Apoquindo con Asturias. | |
+| published | [-33.415148859711465, -70.58490854110376] | Farmacias | Farmacia Abba | Farmacias, Comercio | Av. Apoquindo 4351, Local 10, Las Condes | Farmacia independiente con venta de medicamentos, bioequivalentes y cuidado personal. | |
+| published | [-33.41058860408581, -70.5745076480359] | Farmacias | Farmacia Salcobrand Apoquindo 5240 | Farmacias, Comercio | Av. Apoquindo 5240, Local 2, Las Condes | Farmacia con venta de medicamentos y cuidado personal en Av. Apoquindo. | |
+| published | [-33.41088815320341, -70.5764881148239] | Farmacias | Farmacia Cruz Verde Apoquindo 5020 | Farmacias, Comercio | Av. Apoquindo 5020, Las Condes | Farmacia y productos de cuidado personal en eje Av. Apoquindo. | |
+| published | [-33.412469979206406, -70.57879522549982] | Farmacias | Farmacias Ahumada Apoquindo 4831 | Farmacias, Comercio | Av. Apoquindo 4831, Las Condes | Farmacia con venta de medicamentos y perfumería en Av. Apoquindo. | |
+| published | [-33.41364670978357, -70.5819603392684] | Farmacias | Farmacia Cruz Verde Evaristo Lillo | Farmacias, Comercio | Evaristo Lillo 29, Local 1, Las Condes | Farmacia y productos de cuidado personal en sector Escuela Militar. | |
+| published | [-33.413229452895756, -70.58267245256091] | Farmacias | Farmacia Salcobrand Apoquindo 4610 | Farmacias, Comercio | Av. Apoquindo 4610, Local 1, Las Condes | Farmacia con venta de medicamentos y cuidado personal en Av. Apoquindo. | |
+| published | [-33.41300668251373, -70.58209041321386] | Farmacias | Farmacias Ahumada Apoquindo 4554 | Farmacias, Comercio | Av. Apoquindo 4554, Las Condes | Farmacia con venta de medicamentos y dermocosmética en sector Escuela Militar. | |
+| published | [-33.41367819389629, -70.58407528237103] | Farmacias | Farmacias Knop Subcentro | Farmacias, Comercio | Av. Apoquindo 4400 (Subcentro Escuela Militar), Las Condes | Farmacia especializada en medicina natural y homeopatía en Subcentro Escuela Militar. | |
+| published | [-33.41382596010615, -70.58424157932734] | Farmacias | Farmacia Cruz Verde Subcentro Escuela Militar | Farmacias, Comercio | Av. Apoquindo 4400 (Subcentro Escuela Militar), Las Condes | Farmacia y productos de cuidado personal en estación Metro Escuela Militar. | |
 
 
 ## Seguridad
