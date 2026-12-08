@@ -120,7 +120,7 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | published | [-33.40367229319894, -70.57351788859111] | Áreas verdes | Parque Araucano | Áreas verdes, Baños, Estacionamientos | Av. Presidente Riesco, Las Condes | Gran área verde con rosedal, canchas y juegos. | |
 | published | [-33.40093324102497, -70.56727727209548] | Áreas verdes | Parque Juan Pablo II | Áreas verdes, Baños, Estacionamientos | Pdte. Riesco 6350, Las Condes | Parque con grandes áreas verdes que cuenta con baños | |
 | published | [-33.40847068313015, -70.54367595267487] | Áreas verdes | Parque Los Dominicos | Áreas verdes | Patagonia, Las Condes | Parque patrimonial junto al Pueblito Los Dominicos. | |
-| published | [-33.40847068313015, -70.54367595267487] | Áreas verdes | Parque Antonia Soledad | Áreas verdes | Cam. El Alba, Las Condes | Parque patrimonial junto al Parque Los Dominicos. | |
+| published | [-33.40718608157445, -70.54413740689861] | Áreas verdes | Parque Antonia Soledad | Áreas verdes | Cam. El Alba, Las Condes | Parque patrimonial junto al Parque Los Dominicos. | |
 | published | [-33.42893754948577, -70.55370166437653] | Áreas verdes | Plaza Manuel Claro Vial | Áreas verdes | Av. Tomás Moro con Manuel Claro Vial, Las Condes | Plaza vecinal con áreas verdes y juegos para niños. | |
 | published | [-33.43015469776732, -70.54753961462261] | Áreas verdes | Parque Padre Hurtado | Áreas verdes, Estacionamientos | Av. Francisco Bilbao 8065, Las Condes | Extenso parque intercomunal con quinchos y zonas familiares. | |
 | published | [-33.39734985036307, -70.53484764438448] | Áreas verdes | Acceso al Cerro Calan | Áreas verdes | Camino del Observatorio 1515, Las Condes | 07:30 a 20:00 - Sendero peatonal en Cerro Calán. | |
@@ -130,7 +130,7 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | published | [-33.42793692754386, -70.56995440416928] | Áreas verdes | Plaza La Concordia | Áreas verdes | Sebastián Elcano / Latadía, Las Condes | Plaza residencial con juegos infantiles y zona canina. | |
 | published | [-33.42428273216163, -70.54709649101667] | Áreas verdes | Plaza María Luisa Bombal | Áreas verdes | Pdte. Piñera esq. A. Fleming, Las Condes | Plaza de barrio con máquinas de calistenia. | |
 | published | [-33.42354928173788, -70.54676664842637] | Áreas verdes | Plaza La Comarca | Áreas verdes | Pdte. Piñera esq. Fuente Ovejuna, Las Condes | Espacio vecinal con multicancha, ciclovía y juegos. | |
-| published | [-33.42354928173788, -70.54676664842637] | Áreas verdes | Plaza Pisson | Áreas verdes | A. Fleming esq. Chiu Chiu, Las Condes | Espacio vecinal con bancas, árboles y cesped. | |
+| published | [-33.42438429579393, -70.54592206453091] | Áreas verdes | Plaza Pisson | Áreas verdes | A. Fleming esq. Chiu Chiu, Las Condes | Espacio vecinal con bancas, árboles y cesped. | |
 | published | [-33.42674887760673, -70.57885119299392] | Áreas verdes | Plaza Papa Juan Pablo II | Áreas verdes | Isabel La Católica / Sta. Adriana, Las Condes | Plaza tranquila con canil cerrado y bebederos. | |
 | published | [-33.397293013024395, -70.5670291237059] | Áreas verdes | Plaza Brasilia | Áreas verdes | Mario González esq. Brasilia, Las Condes | Área verde vecinal al sur de Av. Presidente Kennedy. | |
 | published | [-33.3952587637401, -70.56795007323663] | Áreas verdes | Plaza Brasilia | Áreas verdes | Fernando de Arguello esq. Brasilia, Vitacura | Plaza residencial con áreas verdes al norte de Av. Presidente Kennedy. | |
@@ -154,8 +154,7 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 | published | [-33.40779973300173, -70.56852008877993] | Café | Castaño | Servicentro, Agua, Café, Baños clientes | Rosario Nte 24, Las Condes | Agua, Café y otros | |
 | published | [-33.41052025216546, -70.56626106370491] | Café | Café Gattuso | Cafetería, Café, Baños clientes | Av. Manquehue Sur 370, Las Condes | Café de especialidad, jugos, repostería y baños | featured |
 | published | [-33.411199496690195, -70.56564833991564] | Café | El Rincón de María Teresa | Cafetería, Café | María Teresa 6229, Las Condes | Café de especialidad, dulces, jardín y papelería Indigo de Papel | featured |
--33.407578846236575, -70.55675975545861 - Peregrino • coffee roasters | Av. Apoquindo 7014 Esq. Leonardo Davinci, 7571727 Las Condes, Región Metropolitana
-
+| published | [-33.407578846236575, -70.55675975545861] | Café | Peregrino Coffee Roasters | Cafetería, Café | Av. Apoquindo 7014 esq. Leonardo Da Vinci, Las Condes | Café de especialidad con tostaduría propia, métodos filtrados y venta de granos. | |
 
 ### Cines - OK
 | status | xy | type | n | tags | d | desc | featured |
