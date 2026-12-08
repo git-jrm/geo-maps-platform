@@ -60,9 +60,9 @@ Obs:pasar de negro a verde oscuro sobretodo porque el punto blanco permanecerá,
 sol: usar verde más claro.
 | Tipo de lugar | Color pin | Color borde pin | Color centro pin |
 | :--- | :--- | :--- | :--- |
-| **Destacado** (ninguna cat sel.) | ecfdf5 | Blanco | Blanco |
+| **Destacado** (ninguna cat sel.) | a6f9c9 | Blanco | Blanco |
 | **Estándar** (cat. sel.) | 0f5229 (intención activa) | Blanco | `<sin>` |
-| **Destacado** (cat. sel.) | Pasa de ecfdf5 a 0f5229 (intención activa) | Blanco | Blanco |
+| **Destacado** (cat. sel.) | Pasa de a6f9c9 a 0f5229 (intención activa) | Blanco | Blanco |
 
 ### Tipos de Destacados (`featured`)
 
