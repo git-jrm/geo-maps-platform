@@ -68,16 +68,15 @@ Guia urbana, guia de barrio.
 **IV. Propósito → Disfrute → Territorio**: Abre declarando qué hace la plataforma, pasa al estilo de vida y cierra con escala geográfica.
 - **Fase 1**: `c`, `conecta`, `café`, `cultura`, `cine`, `comercio`, `centro`, `comuna`, `ciudad`
 
-
 ### Sistema de Núcleo Invariante
-Cambio de color de negro a verde en destacados de categorias seleccionadas como agrupación perceptiva de destacados.
-Obs:pasar de negro a verde oscuro sobretodo porque el punto blanco permanecerá, quizas el punto siga agrupando a los destacados mas que la categoria seleccionada.
-sol: usar verde más claro.
-| Tipo de lugar | Color pin | Color borde pin | Color centro pin |
+Los destacados se agrupan por el `centro de estrella`.
+Los selccionados se agrupan por el `color de accion activa` `verde oscuro`.
+
+| Tipo pin | Fondo | Borde | Centro |
 | :--- | :--- | :--- | :--- |
-| **Destacado** (ninguna cat sel.) | a6f9c9 | Blanco | Blanco |
-| **Estándar** (cat. sel.) | 0f5229 (intención activa) | Blanco | `<sin>` |
-| **Destacado** (cat. sel.) | Pasa de a6f9c9 a 0f5229 (intención activa) | Blanco | Blanco |
+| Destacado | ecfdf5 | a7f3d0 | 0f5229 |
+| Seleccionado Destacado | 0f5229 | a7f3d0 | ecfdf5 |
+| Seleccionado | 0f5229 | a7f3d0 | `Sin` |
 
 ### Tipos de Destacados (`featured`)
 
