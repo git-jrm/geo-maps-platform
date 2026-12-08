@@ -300,6 +300,9 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 ---
 
 ## LUGARES FASE 2 y N
+**ELEMENTOS OMITIDOS:**
+**NO GENERAR NADA EN EL .JSON DESDE AQUÍ EN ADELANTE**
+**LOS ELEMENTOS QUE SE DESEEN SE DEBEN IR PASANDO AL TITULO DE ARRIBA (LUGARES FASE 1) COMO BORRADORES**
 
 ### Bienestar
 | status | xy | type | n | tags | d | desc | featured |
