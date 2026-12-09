@@ -398,3 +398,4 @@ Todas las tablas de lugares siguen estrictamente este orden de columnas:
 - Operación rastrillo: recorrer en terreno y validar con opinión real antes de pasar un registro de `draft` a `published`.
 - Crear un mapa del bienestar, asociar el mapa de clasificados seleccionados con el mapa del bienestar.
 - Directorio de clasificados selectos aplicados en un mapa del bienestar.
+- alternativa de implementar las 7 esferas tipo juego de encontrarlas visitandolas virtualmente.
