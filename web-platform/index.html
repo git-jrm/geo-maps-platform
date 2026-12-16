@@ -1,0 +1,2163 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Casa Manquehue • Conecta Manquehue, conoce Manquehue, camina Manquehue, comparte Manquehue, compra Manquehue,
+    consulta Manquehue, cuida Manquehue</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      color: #111827;
+      background: #f3f4f6;
+    }
+
+    /* Mapa a pantalla completa */
+    #map {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100vh;
+      z-index: 1;
+    }
+
+    /* Barra de filtros flotante superior */
+    .filters-dock {
+      position: fixed;
+      top: 1rem;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 1000;
+      width: min(1800px, calc(100% - 2rem));
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(229, 231, 235, 0.9);
+      border-radius: 22px;
+      padding: 0.48rem 0.75rem;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .filters-dock::-webkit-scrollbar {
+      display: none;
+    }
+
+    .filters-dock.is-satellite {
+      background: rgba(255, 255, 255, 0.98);
+
+    }
+
+    /* Marca con espacio reservado para la palabra más larga */
+    .brand {
+      display: inline-grid;
+      align-items: center;
+      font-size: 0.92rem;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: #111827;
+      padding: 0.35rem 0.75rem 0.35rem 0.4rem;
+      border-right: 1px solid #e5e7eb;
+      margin-right: 0.25rem;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .brand-sizer {
+      grid-area: 1 / 1;
+      visibility: hidden;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .brand-word {
+      grid-area: 1 / 1;
+      justify-self: start;
+      display: inline-flex;
+      align-items: baseline;
+    }
+
+    .rotator-slot {
+      position: relative;
+      display: inline-block;
+      overflow: hidden;
+      vertical-align: bottom;
+      transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .rotator-item {
+      display: inline-block;
+      white-space: pre;
+      will-change: transform, opacity;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+        opacity 0.35s ease;
+    }
+
+    .rotator-item.is-exit {
+      position: absolute;
+      left: 0;
+      top: 0;
+      transform: translateY(-110%);
+      opacity: 0;
+    }
+
+    .rotator-item.is-enter {
+      transform: translateY(110%);
+      opacity: 0;
+    }
+
+    .brand-base {
+      color: #0f5229;
+      transition: color 0.18s ease;
+    }
+
+    .brand.is-rolling .brand-base {
+      color: #0f5229;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .rotator-slot,
+      .rotator-item,
+      .brand-base {
+        transition: none;
+      }
+    }
+
+    .filter-chip {
+      flex-shrink: 0;
+    }
+
+    .filter-chip input[type="checkbox"] {
+      display: none;
+    }
+
+    .filter-chip label {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.4rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.83rem;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      color: #4b5563;
+      background: transparent;
+      border: 1px solid transparent;
+      cursor: pointer;
+      user-select: none;
+      white-space: nowrap;
+      transition: all 0.2s ease;
+    }
+
+    .filter-chip label:hover {
+      background: rgba(17, 24, 39, 0.05);
+      color: #111827;
+    }
+
+    .filter-chip input[type="checkbox"]:checked+label {
+      background: #0f5229;
+      color: #ffffff;
+      border-color: #0f5229;
+      box-shadow: 0 2px 8px rgba(15, 82, 41, 0.22);
+    }
+
+    /* Botón Limpiar sticky al borde derecho */
+    .clear-filters-wrap {
+      display: none;
+      align-items: center;
+      position: sticky;
+      right: -0.75rem;
+      margin-left: auto;
+      padding-left: 1.35rem;
+      padding-right: 0.75rem;
+      background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.96) 32%);
+      flex-shrink: 0;
+      z-index: 2;
+    }
+
+    .clear-filters-wrap.is-visible {
+      display: inline-flex;
+    }
+
+    .clear-filters-btn {
+      appearance: none;
+      border: 1px solid #e5e7eb;
+      background: #ffffff;
+      color: #4b5563;
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      padding: 0.36rem 0.72rem;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+      transition: all 0.18s ease;
+    }
+
+    .clear-filters-btn:hover {
+      color: #111827;
+      border-color: #d1d5db;
+      background: #f9fafb;
+    }
+
+    /* Contenedor de destacados (soporta slot fijo + carrusel adyacente) */
+    .featured-dock {
+      position: fixed;
+      top: 4.40rem;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 1000;
+      width: min(1800px, calc(100% - 2rem));
+      display: flex;
+      align-items: stretch;
+      gap: 0.65rem;
+      padding: 4px 2px 8px;
+    }
+
+    .fixed-slot {
+      flex: 0 0 calc((100% - 1.95rem) / 3.3);
+      display: flex;
+    }
+
+    .fixed-slot:empty {
+      display: none;
+    }
+
+    .fixed-slot .card {
+      flex: 1 1 auto;
+      width: 100%;
+    }
+
+    .carousel-viewport {
+      flex: 1 1 auto;
+      min-width: 0;
+      overflow: hidden;
+      cursor: grab;
+      user-select: none;
+      touch-action: pan-y;
+      padding: 3px 2px 0 12px;
+      margin: -3px -2px 0 -12px;
+
+      -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 18px, #000 calc(100% - 36px), transparent 100%);
+      mask-image: linear-gradient(90deg, transparent 0%, #000 18px, #000 calc(100% - 36px), transparent 100%);
+    }
+
+    .carousel-viewport:active {
+      cursor: grabbing;
+    }
+
+    .sections {
+      display: flex;
+      gap: 0.65rem;
+      will-change: transform;
+      height: 100%;
+    }
+
+    /* Tarjetas estándar (featured / featured-fix) */
+    .card {
+      flex: 0 0 calc((100% - 1.95rem) / 3.3);
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(229, 231, 235, 0.95);
+      border-radius: 22px;
+      padding: 0.9rem 1.1rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background-color 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      cursor: pointer;
+    }
+
+    .featured-dock.has-fixed .carousel-viewport .card {
+      flex: 0 0 calc((100% - 1.3rem) / 2.3);
+    }
+
+    .card:hover,
+    .card.is-active {
+      transform: translateY(-2px);
+      border-color: #0f5229;
+      box-shadow: 0 12px 28px rgba(15, 82, 41, 0.14), 0 0 0 0.1px #0f5229;
+    }
+
+    .card.is-gold:hover,
+    .card.is-gold.is-active {
+      border-color: #d97706;
+      box-shadow: 0 12px 28px rgba(234, 179, 8, 0.22), 0 0 0 0.1px #eab308;
+    }
+
+    .card-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .featured-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: #0f5229;
+      background: #ecfdf5;
+      border: 0px solid #a7f3d0;
+      padding: 0.16rem 0.48rem;
+      border-radius: 6px;
+    }
+
+    .pill {
+      font-size: 0.7rem;
+      font-weight: 500;
+      padding: 0.16rem 0.5rem;
+      border-radius: 6px;
+      color: #4b5563;
+      background: #f3f4f6;
+      border: 0px solid #e5e7eb;
+    }
+
+    .card h3 {
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: #111827;
+      letter-spacing: -0.02em;
+    }
+
+    .card p {
+      font-size: 0.81rem;
+      color: #6b7280;
+      line-height: 1.42;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    /* Jerarquía en badge: featured-gold y featured-gold-fix */
+    .card.is-gold .featured-tag {
+      color: #09361b;
+      background: #eab308;
+      border-color: #eab308;
+    }
+
+    /* Píldora flotante inferior interactiva para compartir */
+    .results-pill {
+      position: fixed;
+      bottom: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      white-space: nowrap;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(229, 231, 235, 0.95);
+      border-radius: 22px;
+      padding: 0.48rem 0.95rem;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+      font-size: 0.88rem;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      color: #374151;
+      font-variant-numeric: tabular-nums;
+      display: inline-flex;
+      align-items: center;
+      cursor: pointer;
+      user-select: none;
+      pointer-events: auto;
+      transition: background-color 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        transform 0.16s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .results-pill:hover {
+      background: rgba(255, 255, 255, 0.97);
+      border-color: #d1d5db;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.09);
+      transform: translateX(-50%) translateY(-1px);
+    }
+
+    .results-pill:active {
+      transform: translateX(-50%) translateY(0) scale(0.985);
+    }
+
+    .results-pill:focus-visible {
+      outline: none;
+      border-color: #9ca3af;
+      box-shadow: 0 0 0 3px rgba(156, 163, 175, 0.28), 0 8px 24px rgba(0, 0, 0, 0.06);
+    }
+
+    .results-pill.is-copied {
+      background: rgba(249, 250, 251, 0.98);
+      border-color: #9ca3af;
+    }
+
+    .results-pill-content {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .results-pill .sep {
+      color: #d1d5db;
+      font-weight: 400;
+    }
+
+    .results-pill strong {
+      font-weight: 600;
+      color: #111827;
+    }
+
+    .results-pill .accent-count {
+      color: #0f5229;
+    }
+
+    .results-pill .draft-count {
+      color: #c000c0;
+    }
+
+    .link-con-icono {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Tooltip minimalista en escala de grises */
+    .results-tooltip {
+      position: absolute;
+      bottom: calc(100% + 9px);
+      left: 50%;
+      transform: translate(-50%, 5px) scale(0.97);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.34rem;
+      padding: 0.34rem 0.68rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid #d1d5db;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      color: #374151;
+      white-space: nowrap;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .results-tooltip.is-visible {
+      opacity: 1;
+      transform: translate(-50%, 0) scale(1);
+      transition: opacity 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .results-tooltip-icon {
+      color: #6b7280;
+      flex-shrink: 0;
+    }
+
+    /* Botón flotante para alternar vista de mapa y vista satelital */
+    .basemap-toggle-btn {
+      position: fixed;
+      bottom: 16px;
+      left: 16px;
+      z-index: 1000;
+      width: 133px;
+      height: 133px;
+      border-radius: 18px;
+      border: 1px solid rgba(229, 231, 235, 0.95);
+      background-color: #1f2937;
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08), inset 0 0 0 2px rgba(255, 255, 255, 0.92);
+      overflow: hidden;
+      cursor: pointer;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 2px;
+      padding: 4px 2px 5px;
+      color: #ffffff;
+      font-family: inherit;
+      user-select: none;
+      transition: transform 0.16s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+    }
+
+    .basemap-toggle-btn::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg,
+          rgba(17, 24, 39, 0.1) 0%,
+          rgba(17, 24, 39, 0.38) 48%,
+          rgba(17, 24, 39, 0.84) 100%);
+      pointer-events: none;
+    }
+
+    .basemap-toggle-btn:hover {
+      transform: translateY(-1px);
+      border-color: #d1d5db;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.14), inset 0 0 0 2px #ffffff;
+    }
+
+    .basemap-toggle-btn:active {
+      transform: translateY(0) scale(0.96);
+    }
+
+    .basemap-toggle-btn:focus-visible {
+      outline: none;
+      border-color: #1A73E8;
+      box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.3), 0 8px 24px rgba(0, 0, 0, 0.08), inset 0 0 0 2px #ffffff;
+    }
+
+    .basemap-toggle-icon,
+    .basemap-toggle-label {
+      position: relative;
+      z-index: 1;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.7);
+    }
+
+    .basemap-toggle-icon {
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    .basemap-toggle-label {
+      font-size: 11.5px;
+      font-weight: 600;
+      line-height: 1;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+
+    /* Pines minimalistas: estándar, destacados, destacados estrella, destacados dorado, borradores y usuario */
+    .custom-pin {
+      background: transparent;
+      border: none;
+    }
+
+    .pin-dot {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: #18181b;
+      border: 1px solid #ffffff;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .pin-dot::after {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #ffffff;
+    }
+
+    .pin-dot.is-featured {
+      background: #a6f9c9;
+    }
+
+    .pin-dot.is-featured.is-muted {
+      background: #a6f9c9;
+    }
+
+    .pin-dot.is-star::after {
+      content: none;
+    }
+
+    .pin-dot.is-star svg {
+      width: 13px;
+      height: 13px;
+      fill: #ffffff;
+      display: block;
+    }
+
+    .pin-dot.is-star2,
+    .pin-dot.is-star2.is-muted {
+      background: #ecfdf5;
+      border-color: #ffffff;
+    }
+
+    .pin-dot.is-star2 svg {
+      fill: #0f5229;
+    }
+
+    .pin-dot.is-star2.is-selected {
+      background: #0f5229;
+    }
+
+    .pin-dot.is-star2.is-selected svg {
+      fill: #ecfdf5;
+    }
+
+    .pin-dot.is-selected {
+      background: #0f5229;
+    }
+
+    .pin-dot.is-selected:not(.is-featured):not(.is-gold):not(.is-draft)::after {
+      content: none;
+    }
+
+    .pin-dot.is-gold {
+      background: #0f5229;
+      border: 2.5px solid #eab308;
+      box-shadow: 0 3px 12px rgba(9, 54, 27, 0.35);
+    }
+
+    .pin-dot.is-gold::after {
+      background: #eab308;
+    }
+
+    .pin-dot.is-draft {
+      background: rgba(255, 255, 255, 0.72);
+      border: 2.5px solid #ff00ff;
+      box-shadow: 0 3px 12px rgba(255, 0, 255, 0.28);
+    }
+
+    .pin-dot.is-draft::after {
+      background: #ff00ff;
+    }
+
+    .pin-dot.is-user {
+      background: #1A73E8;
+    }
+
+    .pin-dot.is-user::after {
+      content: none;
+    }
+
+    .custom-pin:hover .pin-dot,
+    .pin-dot.is-active {
+      transform: scale(1.22);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.36);
+    }
+
+    /* Rediseño editorial compacto del Popup de Leaflet */
+    .leaflet-popup-pane {
+      z-index: 1001;
+    }
+
+    .leaflet-popup {
+      margin-bottom: 0;
+    }
+
+    .leaflet-popup-content-wrapper {
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(229, 231, 235, 0.95);
+      border-radius: 12px;
+      box-shadow: 0 12px 24px -6px rgba(0, 0, 0, 0.14);
+      padding: 0;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+
+    .leaflet-popup-content {
+      margin: 0;
+      padding: 0.65rem 0.8rem;
+      min-width: 190px;
+      max-width: 235px;
+      line-height: 1.32;
+    }
+
+    .leaflet-popup-tip-container {
+      display: none;
+    }
+
+    .leaflet-container a.leaflet-popup-close-button {
+      top: 6px;
+      right: 6px;
+      width: 20px;
+      height: 20px;
+      border-radius: 999px;
+      color: #6b7280;
+      font-size: 14px;
+      line-height: 20px;
+      text-align: center;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .leaflet-container a.leaflet-popup-close-button:hover {
+      background: #f3f4f6;
+      color: #111827;
+    }
+
+    .popup-card {
+      display: flex;
+      flex-direction: column;
+      gap: 0.22rem;
+    }
+
+    .popup-draft-badge {
+      display: inline-flex;
+      align-items: center;
+      width: fit-content;
+      font-size: 0.6rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #c000c0;
+      background: rgba(255, 0, 255, 0.08);
+      border: 1px solid rgba(255, 0, 255, 0.45);
+      padding: 0.08rem 0.38rem;
+      border-radius: 5px;
+      margin-bottom: 0.08rem;
+    }
+
+    .popup-cats {
+      font-size: 0.62rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #0f5229;
+      padding-right: 1rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .popup-title {
+      font-size: 0.86rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #111827;
+      padding-right: 1rem;
+    }
+
+    .popup-address {
+      font-size: 0.71rem;
+      font-weight: 500;
+      color: #6b7280;
+    }
+
+    .popup-desc {
+      font-size: 0.74rem;
+      color: #374151;
+      line-height: 1.35;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    /* Mini carrusel dentro del popup (2 imágenes visibles + parte de la 3ª) */
+    .popup-carousel-viewport {
+      margin-top: 0.25rem;
+      overflow: hidden;
+      border-radius: 8px;
+      cursor: grab;
+      user-select: none;
+    }
+
+    .popup-carousel-viewport:active {
+      cursor: grabbing;
+    }
+
+    .popup-carousel-track {
+      display: flex;
+      gap: 6px;
+      will-change: transform;
+    }
+
+    .popup-thumb {
+      flex: 0 0 calc((100% - 12px) / 2.3);
+      height: 62px;
+      border-radius: 7px;
+      overflow: hidden;
+      background: #f3f4f6;
+      border: 1px solid rgba(229, 231, 235, 0.95);
+    }
+
+    .popup-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      pointer-events: none;
+      -webkit-user-drag: none;
+    }
+
+    .popup-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 0.2rem;
+      padding-top: 0.35rem;
+      border-top: 1px solid #f3f4f6;
+      font-size: 0.73rem;
+      font-weight: 600;
+      color: #0f5229 !important;
+      text-decoration: none;
+      transition: opacity 0.15s ease;
+    }
+
+    .popup-link:hover {
+      opacity: 0.78;
+    }
+
+    /* Controles nativos de Leaflet limpios y coherentes con la UI */
+    .leaflet-bottom.leaflet-right {
+      bottom: 16px;
+      right: 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 8px;
+    }
+
+    .leaflet-bottom.leaflet-right .leaflet-control {
+      margin: 0;
+    }
+
+    .leaflet-bottom.leaflet-left {
+      bottom: 72px;
+      left: 16px;
+    }
+
+    .leaflet-container .leaflet-control-attribution {
+      font-size: 10px;
+    }
+
+    .leaflet-touch .leaflet-bar,
+    .leaflet-bar {
+      border: 1px solid rgba(229, 231, 235, 0.95);
+      border-radius: 22px;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
+    }
+
+    .leaflet-touch .leaflet-bar a,
+    .leaflet-bar a {
+      width: 40px;
+      height: 40px;
+      line-height: 40px;
+      background: transparent;
+      color: #18181b;
+      font-size: 19px;
+      font-weight: 500;
+      border-bottom: 1px solid #e5e7eb;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .leaflet-touch .leaflet-bar a:last-child,
+    .leaflet-bar a:last-child {
+      border-bottom: none;
+    }
+
+    .leaflet-touch .leaflet-bar a:hover,
+    .leaflet-bar a:hover {
+      background: #f9fafb;
+      color: #111827;
+    }
+
+    /* Botón flotante Mi ubicación */
+    .locate-control {
+      border: 1px solid rgba(229, 231, 235, 0.95);
+      border-radius: 22px;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
+    }
+
+    .locate-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #18181b;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.18s ease, transform 0.14s ease;
+    }
+
+    .locate-btn:hover {
+      background: #f9fafb;
+    }
+
+    .locate-btn:active {
+      transform: scale(0.95);
+    }
+
+    .locate-btn:focus-visible {
+      outline: none;
+      box-shadow: inset 0 0 0 2px #1A73E8;
+    }
+
+    .locate-btn.is-active {
+      color: #1A73E8;
+    }
+
+    /* Aviso discreto de estado/error de geolocalización */
+    .geo-status-toast {
+      position: fixed;
+      bottom: 60px;
+      left: 50%;
+      transform: translate(-50%, 6px);
+      z-index: 1001;
+      padding: 0.42rem 0.85rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(229, 231, 235, 0.95);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: #374151;
+      white-space: nowrap;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+
+    .geo-status-toast.is-visible {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    @media (max-width: 768px) {
+      .filters-dock {
+        top: 0.75rem;
+        width: calc(100% - 1.5rem);
+        border-radius: 12px;
+      }
+
+      .featured-dock {
+        top: 4.35rem;
+        width: calc(100% - 1.5rem);
+      }
+
+      .fixed-slot {
+        flex: 0 0 46%;
+      }
+
+      .card {
+        flex: 0 0 calc((100% - 0.65rem) / 1.25);
+        padding: 0.8rem 0.95rem;
+      }
+
+      .featured-dock.has-fixed .carousel-viewport .card {
+        flex: 0 0 88%;
+      }
+
+      .results-pill {
+        bottom: 12px;
+        padding: 0.42rem 0.8rem;
+        font-size: 0.74rem;
+      }
+
+      .geo-status-toast {
+        bottom: 52px;
+        font-size: 0.72rem;
+      }
+
+      .basemap-toggle-btn {
+        bottom: 12px;
+        left: 12px;
+      }
+
+      .leaflet-bottom.leaflet-right {
+        bottom: calc(76px + env(safe-area-inset-bottom, 0px));
+        right: 12px;
+      }
+
+      .leaflet-bottom.leaflet-left {
+        bottom: 68px;
+        left: 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="filters-dock" id="filters-dock">
+    <div class="brand" id="brand" aria-label="casamanquehue">
+      <span class="brand-sizer" aria-hidden="true">comparte manquehue</span>
+      <span class="brand-word" aria-hidden="true">
+        <span class="rotator-slot" id="rotator-slot"><span class="rotator-item">casa</span></span><span
+          class="brand-base">manquehue</span>
+      </span>
+    </div>
+    <div class="clear-filters-wrap" id="clear-filters-wrap">
+      <button type="button" class="clear-filters-btn" id="clear-filters-btn">Limpiar filtros</button>
+    </div>
+  </header>
+
+  <div class="featured-dock" id="featured-dock">
+    <div class="fixed-slot" id="fixed-slot"></div>
+    <div class="carousel-viewport" id="carousel-viewport">
+      <section class="sections" id="featured-section"></section>
+    </div>
+  </div>
+
+  <div class="geo-status-toast" id="geo-status-toast" role="status" aria-live="polite"></div>
+
+  <button type="button" class="basemap-toggle-btn" id="basemap-toggle-btn" title="Cambiar a vista satelital"
+    aria-label="Cambiar a vista satelital" aria-pressed="false">
+    <svg class="basemap-toggle-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"
+      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+      <polyline points="2 12 12 17 22 12"></polyline>
+      <polyline points="2 17 12 22 22 17"></polyline>
+    </svg>
+    <span class="basemap-toggle-label" id="basemap-toggle-label">Capas</span>
+  </button>
+
+  <div class="results-pill" id="results-pill" role="button" tabindex="0" aria-label="Copiar enlace para compartir">
+    <span class="results-pill-content" id="results-pill-content" aria-live="polite"></span>
+    <span class="results-tooltip" id="results-tooltip" role="status" aria-live="polite">
+      <svg class="results-tooltip-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="20 6 9 17 4 12" />
+      </svg>
+      <span>Enlace copiado</span>
+    </span>
+  </div>
+
+  <main id="map"></main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    const isDraftMode = new URLSearchParams(window.location.search).get('drafts') === 'true';
+
+    const HTML_ESCAPE_MAP = {
+      '&': '&amp;',
+      '<': '&lt;',
+      '>': '&gt;',
+      '"': '&quot;',
+      "'": '&#39;'
+    };
+
+    function escapeHTML(value) {
+      if (value === null || value === undefined) return '';
+      return String(value).replace(/[&<>"']/g, ch => HTML_ESCAPE_MAP[ch]);
+    }
+
+    function normalizeLugar(raw, isDraft) {
+      if (!raw || typeof raw !== 'object') return null;
+      const lat = Array.isArray(raw.xy) ? Number(raw.xy[0]) : NaN;
+      const lng = Array.isArray(raw.xy) ? Number(raw.xy[1]) : NaN;
+      if (!Number.isFinite(lat) || !Number.isFinite(lng)) return null;
+
+      const imgs = typeof raw.imgs === 'string'
+        ? raw.imgs.split(',').map(s => s.trim()).filter(Boolean)
+        : Array.isArray(raw.imgs)
+          ? raw.imgs.map(s => String(s ?? '').trim()).filter(Boolean)
+          : [];
+
+      return {
+        xy: [lat, lng],
+        type: typeof raw.type === 'string' ? raw.type : '',
+        n: typeof raw.n === 'string' ? raw.n : '',
+        tags: Array.isArray(raw.tags) ? raw.tags.map(t => (t == null ? '' : String(t))) : [],
+        d: typeof raw.d === 'string' ? raw.d : '',
+        desc: typeof raw.desc === 'string' ? raw.desc : '',
+        featured: typeof raw.featured === 'string' ? raw.featured : '',
+        gmaps: raw.gmaps !== false && String(raw.gmaps ?? '').toLowerCase() !== 'false',
+        imgs,
+        _isDraft: Boolean(isDraft)
+      };
+    }
+
+    function createCarousel({ viewport, track, itemSelector, itemCount, interval = 9000 }) {
+      if (!viewport || !track || itemCount <= 1) return null;
+
+      let currentIndex = 0;
+      let isDragging = false;
+      let hasDragged = false;
+      let startX = 0;
+      let currentTranslate = 0;
+      let prevTranslate = 0;
+      let autoplayTimer = null;
+
+      function getStepWidth() {
+        const item = track.querySelector(itemSelector);
+        if (!item) return 0;
+        const gap = parseFloat(getComputedStyle(track).gap) || 0;
+        //return item.offsetWidth + gap;
+        return item.getBoundingClientRect().width + gap;
+      }
+
+      function setTrackPosition(x, animate = true) {
+        track.style.transition = animate ? 'transform 800ms ease-out' : 'none';
+        track.style.transform = `translate3d(${x}px, 0, 0)`;
+      }
+
+      function goToSlide(index, animate = true) {
+        const step = getStepWidth();
+        currentIndex = index;
+        prevTranslate = -currentIndex * step;
+        currentTranslate = prevTranslate;
+        setTrackPosition(prevTranslate, animate);
+      }
+
+      function nextSlide() {
+        goToSlide(currentIndex + 1, true);
+      }
+
+      function stopAutoplay() {
+        if (autoplayTimer) clearInterval(autoplayTimer);
+        autoplayTimer = null;
+      }
+
+      function startAutoplay() {
+        stopAutoplay();
+        autoplayTimer = setInterval(nextSlide, interval);
+      }
+
+      const onTransitionEnd = () => {
+        if (currentIndex >= itemCount) {
+          currentIndex = currentIndex % itemCount;
+          goToSlide(currentIndex, false);
+        } else if (currentIndex < 0) {
+          currentIndex = itemCount - 1;
+          goToSlide(currentIndex, false);
+        }
+      };
+
+      const onPointerDown = e => {
+        e.stopPropagation();
+        isDragging = true;
+        hasDragged = false;
+        startX = e.clientX;
+        stopAutoplay();
+        track.style.transition = 'none';
+      };
+
+      const onPointerMove = e => {
+        if (!isDragging) return;
+        const diff = e.clientX - startX;
+        if (Math.abs(diff) > 6) hasDragged = true;
+        currentTranslate = prevTranslate + diff;
+
+        const step = getStepWidth();
+        const totalWidth = itemCount * step;
+        if (currentTranslate > 0 && totalWidth > 0) {
+          prevTranslate -= totalWidth;
+          currentIndex += itemCount;
+          currentTranslate = prevTranslate + diff;
+        }
+        setTrackPosition(currentTranslate, false);
+      };
+
+      const onPointerUp = e => {
+        if (!isDragging) return;
+        isDragging = false;
+        const diff = (e.clientX ?? startX) - startX;
+        const step = getStepWidth();
+        const threshold = step * 0.2;
+
+        if (diff < -threshold) {
+          goToSlide(currentIndex + 1, true);
+        } else if (diff > threshold) {
+          if (currentIndex === 0) {
+            goToSlide(itemCount, false);
+            requestAnimationFrame(() => goToSlide(itemCount - 1, true));
+          } else {
+            goToSlide(currentIndex - 1, true);
+          }
+        } else {
+          goToSlide(currentIndex, true);
+        }
+
+        if (e.pointerType !== 'mouse' || !viewport.matches(':hover')) {
+          startAutoplay();
+        }
+      };
+
+      const onPointerEnter = e => {
+        if (e.pointerType === 'mouse') stopAutoplay();
+      };
+
+      const onPointerLeave = e => {
+        if (e.pointerType === 'mouse' && !isDragging) startAutoplay();
+      };
+
+      track.addEventListener('transitionend', onTransitionEnd);
+      viewport.addEventListener('pointerdown', onPointerDown);
+      window.addEventListener('pointermove', onPointerMove);
+      window.addEventListener('pointerup', onPointerUp);
+      window.addEventListener('pointercancel', onPointerUp);
+      viewport.addEventListener('pointerenter', onPointerEnter);
+      viewport.addEventListener('pointerleave', onPointerLeave);
+
+
+      startAutoplay();
+
+      return {
+        get isDragging() { return isDragging; },
+        consumeDrag() {
+          const dragged = hasDragged;
+          hasDragged = false;
+          return dragged;
+        },
+        reset() { goToSlide(currentIndex, false); },
+        destroy() {
+          stopAutoplay();
+          window.removeEventListener('pointermove', onPointerMove);
+          window.removeEventListener('pointerup', onPointerUp);
+          window.removeEventListener('pointercancel', onPointerUp);
+        }
+      };
+    }
+
+    function getCategoriesFromURL() {
+      const catParam = new URLSearchParams(window.location.search).get('cat');
+      if (!catParam) return new Set();
+      return new Set(
+        catParam
+          .split(',')
+          .map(c => c.trim().toLowerCase())
+          .filter(Boolean)
+      );
+    }
+
+    function syncCategoriesToURL(activos) {
+      const url = new URL(window.location.href);
+      if (isDraftMode) {
+        url.searchParams.set('drafts', 'true');
+      }
+      if (activos.length > 0) {
+        url.searchParams.set('cat', activos.join(','));
+      } else {
+        url.searchParams.delete('cat');
+      }
+      const nextRelative = `${url.pathname}${url.search}${url.hash}`;
+      const currentRelative = `${window.location.pathname}${window.location.search}${window.location.hash}`;
+      if (nextRelative !== currentRelative) {
+        window.history.replaceState(null, '', nextRelative);
+      }
+    }
+
+    function getMapModeFromURL() {
+      const mapParam = new URLSearchParams(window.location.search).get('map');
+      return mapParam === 'satelite' ? 'satelite' : 'mapa';
+    }
+
+    function syncMapModeToURL(mode) {
+      const url = new URL(window.location.href);
+      url.searchParams.set('map', mode === 'satelite' ? 'satelite' : 'mapa');
+      const nextRelative = `${url.pathname}${url.search}${url.hash}`;
+      const currentRelative = `${window.location.pathname}${window.location.search}${window.location.hash}`;
+      if (nextRelative !== currentRelative) {
+        window.history.replaceState(null, '', nextRelative);
+      }
+    }
+
+    async function copyTextToClipboard(text) {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(text);
+        return;
+      }
+      const helper = document.createElement('textarea');
+      helper.value = text;
+      helper.setAttribute('readonly', '');
+      helper.style.cssText = 'position:fixed;opacity:0;pointer-events:none;';
+      document.body.appendChild(helper);
+      helper.select();
+      document.execCommand('copy');
+      helper.remove();
+    }
+
+    function initBrandRotator() {
+      const brand = document.getElementById('brand');
+      const slot = document.getElementById('rotator-slot');
+      if (!brand || !slot) return;
+
+      const WORDS = [
+        { prefix: 'casa', hold: 3900 },
+        { prefix: 'conecta ', hold: 1200 },
+        { prefix: 'conoce ', hold: 1200 },
+        { prefix: 'camina ', hold: 1200 },
+        { prefix: 'comparte ', hold: 1200 },
+        { prefix: 'compra ', hold: 1200 },
+        { prefix: 'consulta ', hold: 1200 },
+        { prefix: 'cuida ', hold: 1200 }
+      ];
+
+      let index = 0;
+      let timerId = null;
+      let isAnimating = false;
+
+      function measureWidth(text) {
+        const probe = document.createElement('span');
+        probe.className = 'rotator-item';
+        probe.style.cssText = 'position:absolute;visibility:hidden;pointer-events:none;';
+        probe.textContent = text;
+        slot.appendChild(probe);
+        const w = probe.getBoundingClientRect().width;
+        probe.remove();
+        return w;
+      }
+
+      function scheduleNext() {
+        clearTimeout(timerId);
+        if (document.hidden) return;
+        timerId = setTimeout(rollNext, WORDS[index].hold);
+      }
+
+      function rollNext() {
+        if (isAnimating) return;
+        isAnimating = true;
+
+        const nextIndex = (index + 1) % WORDS.length;
+        const nextPrefix = WORDS[nextIndex].prefix;
+        const currentEl = slot.querySelector('.rotator-item');
+        const fromWidth = slot.getBoundingClientRect().width;
+        const toWidth = measureWidth(nextPrefix);
+
+        const nextEl = document.createElement('span');
+        nextEl.className = 'rotator-item is-enter';
+        nextEl.textContent = nextPrefix;
+
+        slot.style.width = `${fromWidth}px`;
+        slot.appendChild(nextEl);
+        void slot.offsetWidth;
+
+        // Verde durante toda la rotación; vuelve a negro recién al volver a 'c' (nextIndex === 0)
+        brand.classList.toggle('is-rolling', nextIndex !== 0);
+        slot.style.width = `${toWidth}px`;
+        if (currentEl) currentEl.classList.add('is-exit');
+        nextEl.classList.remove('is-enter');
+
+        setTimeout(() => {
+          if (currentEl) currentEl.remove();
+          slot.style.width = '';
+          brand.setAttribute('aria-label', `${nextPrefix}manquehue`);
+          index = nextIndex;
+          isAnimating = false;
+          scheduleNext();
+        }, 460);
+      }
+
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden) clearTimeout(timerId);
+        else if (!isAnimating) scheduleNext();
+      });
+
+      scheduleNext();
+    }
+
+    initBrandRotator();
+
+    const GOLD_TYPES = new Set(["featured-gold", "featured-gold-fix"]);
+    //const FEATURED_TYPES = new Set(["featured", "featured-fix", "featured-star", ...GOLD_TYPES]);
+    const FEATURED_TYPES = new Set(["featured", "featured-fix", "featured-star", "featured-star2", ...GOLD_TYPES]);
+    const STAR_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>';
+
+    const isFeatured = l => !l._isDraft && FEATURED_TYPES.has(l.featured);
+    const isGoldFeatured = l => !l._isDraft && GOLD_TYPES.has(l.featured);
+    //const isStarFeatured = l => !l._isDraft && l.featured === "featured-star";
+    const isStarFeatured = l => !l._isDraft && (l.featured === "featured-star" || l.featured === "featured-star2");
+    const isFixedFeatured = l => isFeatured(l) && l.featured.endsWith("-fix");
+
+    const pinIcon = (l, { isSelected = false, hasActiveFilters = false } = {}) => {
+      const classes = ["pin-dot"];
+      if (l._isDraft) {
+        classes.push("is-draft");
+      } else if (isGoldFeatured(l)) {
+        classes.push("is-gold");
+      } else if (isFeatured(l)) {
+        classes.push("is-featured");
+        if (isStarFeatured(l)) {
+          classes.push("is-star");
+          if (l.featured === "featured-star2") classes.push("is-star2");
+        }
+        if (hasActiveFilters && !isSelected) {
+          classes.push("is-muted");
+        }
+      }
+      if (!l._isDraft && isSelected) {
+        classes.push("is-selected");
+      }
+
+      return L.divIcon({
+        html: `<div class="${classes.join(" ")}">${isStarFeatured(l) ? STAR_SVG : ""}</div>`,
+        className: "custom-pin",
+        iconSize: [28, 28],
+        iconAnchor: [14, 14],
+        popupAnchor: [0, -18]
+      });
+    };
+
+    const map = L.map('map', { zoomControl: false, closePopupOnClick: false }).setView([-33.40898797480419, -70.56546780412636], 16);
+    map.attributionControl.setPrefix(false);
+
+    function initBasemapSwitcher() {
+      const btn = document.getElementById('basemap-toggle-btn');
+      const labelEl = document.getElementById('basemap-toggle-label');
+      let currentBaseLayer = null;
+      let currentMapMode = getMapModeFromURL();
+      let isHovered = false;
+      let isFocusVisible = false;
+
+      function createBaseTileLayer(mode) {
+        if (mode === 'satelite') {
+          return L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+            maxZoom: 18,
+            attribution: '&copy; Esri'
+          });
+        }
+        return L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}', {
+          maxZoom: 18,
+          attribution: '&copy; Esri'
+        });
+      }
+
+      function updateBasemapButtonUI() {
+        if (!btn || !labelEl) return;
+        const isSatellite = currentMapMode === 'satelite';
+        const previewImg = isSatellite
+          ? 'https://casamanquehue.s3.sa-east-1.amazonaws.com/imgs/imgs/map.jpeg'
+          : 'https://casamanquehue.s3.sa-east-1.amazonaws.com/imgs/imgs/satellite.jpeg';
+        const hoverLabel = isSatellite ? 'Mapa' : 'Satélite';
+        const actionLabel = isSatellite ? 'Cambiar a vista de mapa' : 'Cambiar a vista satelital';
+
+        btn.style.backgroundImage = `url("${previewImg}")`;
+        btn.setAttribute('aria-pressed', String(isSatellite));
+        btn.setAttribute('title', actionLabel);
+        btn.setAttribute('aria-label', actionLabel);
+        labelEl.textContent = (isHovered || isFocusVisible) ? hoverLabel : 'Capas';
+      }
+
+      function applyMapMode(mode, { syncURL = false } = {}) {
+        const normalizedMode = mode === 'satelite' ? 'satelite' : 'mapa';
+        if (currentBaseLayer) {
+          map.removeLayer(currentBaseLayer);
+          currentBaseLayer = null;
+        }
+        currentMapMode = normalizedMode;
+
+        document.getElementById('filters-dock')
+          ?.classList.toggle('is-satellite', normalizedMode === 'satelite');
+
+
+        currentBaseLayer = createBaseTileLayer(normalizedMode).addTo(map);
+        if (syncURL) {
+          syncMapModeToURL(normalizedMode);
+        }
+        updateBasemapButtonUI();
+      }
+
+      if (btn) {
+        L.DomEvent.disableClickPropagation(btn);
+        L.DomEvent.disableScrollPropagation(btn);
+
+        btn.addEventListener('mouseover', () => {
+          isHovered = true;
+          updateBasemapButtonUI();
+        });
+
+        btn.addEventListener('mouseleave', () => {
+          isHovered = false;
+          updateBasemapButtonUI();
+        });
+
+        btn.addEventListener('focus', () => {
+          isFocusVisible = btn.matches(':focus-visible');
+          updateBasemapButtonUI();
+        });
+
+        btn.addEventListener('blur', () => {
+          isFocusVisible = false;
+          updateBasemapButtonUI();
+        });
+
+        btn.addEventListener('click', () => {
+          const nextMode = currentMapMode === 'satelite' ? 'mapa' : 'satelite';
+          applyMapMode(nextMode, { syncURL: true });
+        });
+      }
+
+      window.addEventListener('popstate', () => {
+        const modeFromHistory = getMapModeFromURL();
+        if (modeFromHistory !== currentMapMode) {
+          applyMapMode(modeFromHistory, { syncURL: false });
+        } else {
+          updateBasemapButtonUI();
+        }
+      });
+
+      applyMapMode(currentMapMode, { syncURL: false });
+    }
+
+    initBasemapSwitcher();
+
+    let pinnedMarker = null;
+    let pendingFocusMarker = null;
+    let focusRequestId = 0;
+    let pendingMoveEndHandler = null;
+
+    function setCardActive(idx, active) {
+      if (idx === undefined || idx === null) return;
+      document
+        .querySelectorAll(`#featured-dock .card[data-idx="${idx}"]`)
+        .forEach(card => card.classList.toggle('is-active', active));
+    }
+
+    function setPinActive(marker, active) {
+      if (!marker) return;
+      marker._active = Boolean(active);
+      marker.getElement()?.querySelector('.pin-dot')?.classList.toggle('is-active', active);
+      if (marker.data) {
+        setCardActive(marker.data._idx, active);
+      }
+    }
+
+    function syncMarkerPinState(marker, { isSelected, hasActiveFilters }) {
+      if (!marker?.data) return;
+      const wasActive = Boolean(
+        marker._active || marker.getElement()?.querySelector('.pin-dot')?.classList.contains('is-active')
+      );
+      marker.setIcon(pinIcon(marker.data, { isSelected, hasActiveFilters }));
+      if (wasActive) {
+        marker.getElement()?.querySelector('.pin-dot')?.classList.add('is-active');
+      }
+    }
+
+    function cancelPendingFocus() {
+      focusRequestId++;
+      if (pendingMoveEndHandler) {
+        map.off('moveend', pendingMoveEndHandler);
+        pendingMoveEndHandler = null;
+      }
+      if (pendingFocusMarker && pinnedMarker !== pendingFocusMarker) {
+        setPinActive(pendingFocusMarker, false);
+      }
+      pendingFocusMarker = null;
+    }
+
+    function closeHoverPopup(marker) {
+      if (!marker || marker === pinnedMarker) return;
+      map.removeLayer(marker._customPopup);
+      setPinActive(marker, false);
+    }
+
+    function unpinAndClose() {
+      cancelPendingFocus();
+      if (!pinnedMarker) return;
+      const toClose = pinnedMarker;
+      pinnedMarker = null;
+      map.removeLayer(toClose._customPopup);
+      setPinActive(toClose, false);
+    }
+
+    map.on('click', e => {
+      const target = e.originalEvent?.target;
+      if (target instanceof Element && target.closest('.leaflet-marker-icon, .leaflet-popup')) {
+        return;
+      }
+      unpinAndClose();
+    });
+    map.on('dragstart', cancelPendingFocus);
+
+    /* Geolocalización en tiempo real */
+    function initUserGeolocation() {
+      const toastEl = document.getElementById('geo-status-toast');
+      let toastTimer = null;
+      let watchId = null;
+      let userMarker = null;
+      let hasCentered = false;
+      let locateBtn = null;
+
+      const userPinIcon = L.divIcon({
+        html: '<div class="pin-dot is-user"></div>',
+        className: 'custom-pin',
+        iconSize: [28, 28],
+        iconAnchor: [14, 14]
+      });
+
+      function showGeoToast(message) {
+        if (!toastEl) return;
+        clearTimeout(toastTimer);
+        toastEl.textContent = message;
+        toastEl.classList.add('is-visible');
+        toastTimer = setTimeout(() => toastEl.classList.remove('is-visible'), 3200);
+      }
+
+      function setTrackingUI(active) {
+        if (!locateBtn) return;
+        locateBtn.classList.toggle('is-active', active);
+        locateBtn.setAttribute('aria-pressed', String(active));
+      }
+
+      function stopTracking() {
+        if (watchId !== null && 'geolocation' in navigator) {
+          navigator.geolocation.clearWatch(watchId);
+        }
+        watchId = null;
+        hasCentered = false;
+        if (userMarker) {
+          map.removeLayer(userMarker);
+          userMarker = null;
+        }
+        setTrackingUI(false);
+      }
+
+      function onPositionSuccess(pos) {
+        const coords = [pos.coords.latitude, pos.coords.longitude];
+
+        if (!userMarker) {
+          userMarker = L.marker(coords, {
+            icon: userPinIcon,
+            interactive: false,
+            zIndexOffset: 500
+          }).addTo(map);
+        } else {
+          userMarker.setLatLng(coords);
+        }
+
+        if (!hasCentered) {
+          hasCentered = true;
+          cancelPendingFocus();
+          map.flyTo(coords, Math.max(map.getZoom(), 16), { duration: 1.2 });
+        }
+      }
+
+      function onPositionError(err) {
+        stopTracking();
+        const messages = {
+          1: 'Permiso de ubicación denegado',
+          2: 'No se pudo determinar tu ubicación',
+          3: 'Tiempo de espera agotado al ubicar'
+        };
+        showGeoToast(messages[err?.code] || 'Error al obtener la ubicación');
+      }
+
+      function toggleTracking() {
+        if (watchId !== null) {
+          stopTracking();
+          return;
+        }
+        if (!('geolocation' in navigator)) {
+          showGeoToast('Tu navegador no soporta geolocalización');
+          return;
+        }
+
+        hasCentered = false;
+        setTrackingUI(true);
+        watchId = navigator.geolocation.watchPosition(onPositionSuccess, onPositionError, {
+          enableHighAccuracy: true,
+          maximumAge: 5000,
+          timeout: 15000
+        });
+      }
+
+      const LocateControl = L.Control.extend({
+        options: { position: 'bottomright' },
+        onAdd() {
+          const container = L.DomUtil.create('div', 'leaflet-control locate-control');
+          locateBtn = L.DomUtil.create('button', 'locate-btn', container);
+          locateBtn.type = 'button';
+          locateBtn.title = 'Mi ubicación';
+          locateBtn.setAttribute('aria-label', 'Mi ubicación');
+          locateBtn.setAttribute('aria-pressed', 'false');
+          locateBtn.innerHTML = `
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="7" stroke="currentColor" stroke-width="2.2"/>
+              <circle cx="12" cy="12" r="3.2" fill="currentColor"/>
+              <line x1="12" y1="2" x2="12" y2="5" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/>
+              <line x1="12" y1="19" x2="12" y2="22" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/>
+              <line x1="2" y1="12" x2="5" y2="12" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/>
+              <line x1="19" y1="12" x2="22" y2="12" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/>
+            </svg>
+          `;
+
+          L.DomEvent.disableClickPropagation(container);
+          L.DomEvent.disableScrollPropagation(container);
+          L.DomEvent.on(locateBtn, 'click', toggleTracking);
+          return container;
+        }
+      });
+
+      new LocateControl().addTo(map);
+      window.addEventListener('pagehide', stopTracking);
+    }
+
+    L.control.zoom({ position: 'bottomright' }).addTo(map);
+    initUserGeolocation();
+
+    async function fetchDraftsSafe() {
+      if (!isDraftMode) return [];
+      try {
+        const res = await fetch('./drafts.json');
+        if (!res.ok) return [];
+        const data = await res.json();
+        return Array.isArray(data) ? data : [];
+      } catch (err) {
+        console.warn('No se pudo cargar drafts.json o está vacío:', err);
+        return [];
+      }
+    }
+
+    async function initApp() {
+      let lugaresProd = [];
+      let lugaresDraft = [];
+
+      const resultsPill = document.getElementById('results-pill');
+      const resultsPillContent = document.getElementById('results-pill-content');
+      const resultsTooltip = document.getElementById('results-tooltip');
+
+      try {
+        const [rawLugares, rawDrafts] = await Promise.all([
+          fetch('./places.json').then(res => {
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+            return res.json();
+          }),
+          fetchDraftsSafe()
+        ]);
+
+        lugaresProd = Array.isArray(rawLugares)
+          ? rawLugares.map(l => normalizeLugar(l, false)).filter(Boolean)
+          : [];
+        lugaresDraft = Array.isArray(rawDrafts)
+          ? rawDrafts.map(d => normalizeLugar(d, true)).filter(Boolean)
+          : [];
+      } catch (err) {
+        console.error('Error cargando places.json:', err);
+        resultsPillContent.textContent = 'Error al cargar places.json';
+        return;
+      }
+
+      const lugares = [...lugaresProd, ...lugaresDraft];
+
+      // Carga dinámica de checkboxes ordenada A-Z según los "type" de producción
+      const filtersDock = document.getElementById('filters-dock');
+      const clearWrap = document.getElementById('clear-filters-wrap');
+      const tiposUnicos = [...new Set(lugaresProd.map(l => l.type).filter(Boolean))]
+        .sort((a, b) => a.localeCompare(b, 'es'));
+
+      const initialCats = getCategoriesFromURL();
+
+      tiposUnicos.forEach((tipo, idx) => {
+        const chip = document.createElement('div');
+        chip.className = 'filter-chip';
+
+        const input = document.createElement('input');
+        input.type = 'checkbox';
+        input.id = `cb-type-${idx}`;
+        input.dataset.type = tipo;
+        input.checked = initialCats.has(tipo.toLowerCase());
+
+        const label = document.createElement('label');
+        label.htmlFor = input.id;
+        label.textContent = tipo;
+
+        chip.append(input, label);
+        filtersDock.insertBefore(chip, clearWrap);
+      });
+
+      const markers = lugares.map((l, idx) => {
+        const draftBadgeHTML = l._isDraft ? '<span class="popup-draft-badge">DRAFT</span>' : '';
+        const safeTagsText = escapeHTML(l.tags.join(' · '));
+        const safeName = escapeHTML(l.n);
+        const safeAddress = escapeHTML(l.d);
+        const safeDesc = escapeHTML(l.desc);
+
+        const carouselItems = l.imgs.length > 2
+          ? [...l.imgs, ...l.imgs.slice(0, Math.min(3, l.imgs.length))]
+          : l.imgs;
+
+        const carouselHTML = carouselItems.length > 0
+          ? `<div class="popup-carousel-viewport">
+               <div class="popup-carousel-track">
+                 ${carouselItems.map(src => `<div class="popup-thumb"><img src="${escapeHTML(src)}" alt="${safeName}" loading="lazy" draggable="false" /></div>`).join('')}
+               </div>
+             </div>`
+          : '';
+
+        const gmapsLinkHTML = l.gmaps
+          ? `<a class="popup-link" href="${escapeHTML(`https://www.google.com/maps?q=${l.xy[0]},${l.xy[1]}`)}" target="_blank" rel="noopener noreferrer">
+               <span>Abrir en Google Maps</span>
+               <span aria-hidden="true">↗</span>
+             </a>`
+          : '';
+
+        const popupHTML = `
+          <div class="popup-card">
+            ${draftBadgeHTML}
+            <div class="popup-cats">${safeTagsText}</div>
+            <h4 class="popup-title">${safeName}</h4>
+            <div class="popup-address">${safeAddress}</div>
+            <p class="popup-desc">${safeDesc}</p>
+            ${carouselHTML}
+            ${gmapsLinkHTML}
+          </div>
+        `;
+
+        const popup = L.popup({
+          autoPan: false,
+          closeOnClick: false,
+          offset: [0, -17]
+        })
+          .setLatLng(l.xy)
+          .setContent(popupHTML);
+
+        /*inicio mod*/
+
+        const m = L.marker(l.xy, {
+          icon: pinIcon(l),
+          bubblingMouseEvents: false,
+          zIndexOffset: l._isDraft ? 300 : (isGoldFeatured(l) ? 200 : (isFeatured(l) ? 100 : 0))
+        });
+        m._customPopup = popup;
+        let closeTimer = null;
+        let popupCarousel = null;
+        let lastTouchTime = 0;
+        let touchStartPos = null;
+
+        function openHoverPopup() {
+          if (Date.now() - lastTouchTime < 700) return;
+          clearTimeout(closeTimer);
+          if (!map.hasLayer(popup)) popup.addTo(map);
+          setPinActive(m, true);
+        }
+
+        function pinMarker(e) {
+          if (e?.originalEvent) L.DomEvent.stopPropagation(e.originalEvent);
+          else if (e?.stopPropagation) e.stopPropagation();
+          clearTimeout(closeTimer);
+          cancelPendingFocus();
+
+          if (pinnedMarker && pinnedMarker !== m) unpinAndClose();
+
+          pinnedMarker = m;
+          if (!map.hasLayer(popup)) popup.addTo(map);
+          setPinActive(m, true);
+        }
+
+        m.on('add', () => {
+          const el = m.getElement();
+          if (!el) return;
+          el.addEventListener('pointerdown', ev => {
+            if (ev.pointerType !== 'mouse') {
+              lastTouchTime = Date.now();
+              touchStartPos = { x: ev.clientX, y: ev.clientY };
+            }
+          });
+          el.addEventListener('pointerup', ev => {
+            if (ev.pointerType !== 'mouse' && touchStartPos) {
+              const moved = Math.hypot(ev.clientX - touchStartPos.x, ev.clientY - touchStartPos.y);
+              touchStartPos = null;
+              if (moved < 8) pinMarker(ev);
+            }
+          });
+        });
+
+        m.on('mouseover', openHoverPopup);
+
+        m.on('mouseout', () => {
+          if (pinnedMarker === m) return;
+          closeTimer = setTimeout(() => closeHoverPopup(m), 150);
+        });
+
+        m.on('click', pinMarker);
+
+        /*fin mod*/
+
+        popup.on('add', () => {
+          const popupEl = popup.getElement();
+          if (!popupEl) return;
+
+          L.DomEvent.disableClickPropagation(popupEl);
+          L.DomEvent.disableScrollPropagation(popupEl);
+
+          if (l.imgs.length > 2) {
+            popupCarousel?.destroy();
+            popupCarousel = createCarousel({
+              viewport: popupEl.querySelector('.popup-carousel-viewport'),
+              track: popupEl.querySelector('.popup-carousel-track'),
+              itemSelector: '.popup-thumb',
+              itemCount: l.imgs.length,
+              interval: 4500
+            });
+          }
+
+          popupEl.onmouseover = () => clearTimeout(closeTimer);
+          popupEl.onmouseout = () => {
+            if (pinnedMarker !== m) {
+              closeTimer = setTimeout(() => closeHoverPopup(m), 150);
+            }
+          };
+        });
+
+        popup.on('remove', () => {
+          popupCarousel?.destroy();
+          popupCarousel = null;
+          if (pinnedMarker === m) pinnedMarker = null;
+          setPinActive(m, false);
+        });
+
+        m.data = l;
+        l._marker = m;
+        l._idx = idx;
+        return m;
+      });
+
+      const fixedLugar = lugaresProd.find(isFixedFeatured);
+      const carouselLugares = lugaresProd.filter(l => isFeatured(l) && l !== fixedLugar);
+
+      const featuredDock = document.getElementById('featured-dock');
+      const fixedSlot = document.getElementById('fixed-slot');
+      const viewport = document.getElementById('carousel-viewport');
+      const track = document.getElementById('featured-section');
+
+      const createCardHTML = l => {
+        const isGold = isGoldFeatured(l);
+        const tagLabel = '★ Destacado';
+        const safeTagsHTML = l.tags
+          .map(tag => `<span class="pill">${escapeHTML(tag)}</span>`)
+          .join('');
+
+        return `
+          <article class="card ${isGold ? 'is-gold' : ''}" data-idx="${Number(l._idx)}">
+            <div class="card-header">
+              <span class="featured-tag">${tagLabel}</span>
+              ${safeTagsHTML}
+            </div>
+            <h3>${escapeHTML(l.n)}</h3>
+            <p>${escapeHTML(l.desc)}</p>
+          </article>
+        `;
+      };
+
+      featuredDock.classList.toggle('has-fixed', Boolean(fixedLugar));
+      fixedSlot.innerHTML = fixedLugar ? createCardHTML(fixedLugar) : '';
+
+      const clonesCount = Math.min(4, carouselLugares.length);
+      track.innerHTML = [
+        ...carouselLugares,
+        ...carouselLugares.slice(0, clonesCount)
+      ].map(createCardHTML).join('');
+
+      const featuredCarousel = createCarousel({
+        viewport,
+        track,
+        itemSelector: '.card',
+        itemCount: carouselLugares.length,
+        interval: 9000
+      });
+
+      window.addEventListener('resize', () => featuredCarousel?.reset());
+
+      function openAndPinMarker(m) {
+        if (!m) return;
+        if (!map.hasLayer(m)) m.addTo(map);
+        if (pinnedMarker && pinnedMarker !== m) unpinAndClose();
+        pinnedMarker = m;
+        if (!map.hasLayer(m._customPopup)) m._customPopup.addTo(map);
+        setPinActive(m, true);
+      }
+
+      function focusLugarCard(card) {
+        if (!card) return;
+        const lugar = lugares[Number(card.dataset.idx)];
+        if (!lugar || !lugar._marker) return;
+
+        cancelPendingFocus();
+        const m = lugar._marker;
+        openAndPinMarker(m);
+
+        const targetZoom = 16;
+        const targetPoint = map.project(lugar.xy, targetZoom).subtract([0, 130]);
+        const targetLatLng = map.unproject(targetPoint, targetZoom);
+
+        if (map.getZoom() !== targetZoom || map.getCenter().distanceTo(targetLatLng) >= 1) {
+          map.flyTo(targetLatLng, targetZoom, { duration: 1.2 });
+        }
+      }
+
+
+      fixedSlot.addEventListener('click', e => {
+        focusLugarCard(e.target.closest('.card'));
+      });
+
+      track.addEventListener('click', e => {
+        if (featuredCarousel?.consumeDrag()) return;
+        focusLugarCard(e.target.closest('.card'));
+      });
+
+      function bindCardHover(container) {
+        container.addEventListener('mouseover', e => {
+          if (featuredCarousel?.isDragging) return;
+          const card = e.target.closest('.card');
+          if (!card || card.contains(e.relatedTarget)) return;
+          const m = lugares[Number(card.dataset.idx)]?._marker;
+          if (!m) return;
+          if (!map.hasLayer(m)) m.addTo(map);
+          m.fire('mouseover');
+        });
+
+        container.addEventListener('mouseout', e => {
+          const card = e.target.closest('.card');
+          if (!card || card.contains(e.relatedTarget)) return;
+          lugares[Number(card.dataset.idx)]?._marker?.fire('mouseout');
+        });
+      }
+
+      bindCardHover(fixedSlot);
+      bindCardHover(track);
+
+      const clearBtn = document.getElementById('clear-filters-btn');
+      let pillTooltipTimer = null;
+
+      async function handlePillShare() {
+        try {
+          await copyTextToClipboard(window.location.href);
+        } catch (err) {
+          console.warn('No se pudo copiar al portapapeles:', err);
+          return;
+        }
+
+        clearTimeout(pillTooltipTimer);
+        resultsPill.classList.add('is-copied');
+        resultsTooltip.classList.add('is-visible');
+
+        pillTooltipTimer = setTimeout(() => {
+          resultsPill.classList.remove('is-copied');
+          resultsTooltip.classList.remove('is-visible');
+        }, 2400);
+      }
+
+      resultsPill.addEventListener('click', handlePillShare);
+      resultsPill.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          handlePillShare();
+        }
+      });
+
+      function render(syncURL = true) {
+        const checkboxes = [...document.querySelectorAll('.filters-dock input[type="checkbox"]')];
+        const activos = checkboxes.filter(i => i.checked).map(i => i.dataset.type);
+        const hasActiveFilters = activos.length > 0;
+
+        if (syncURL) {
+          syncCategoriesToURL(activos);
+        }
+
+        clearWrap.classList.toggle('is-visible', hasActiveFilters);
+
+        let totalResultados = 0;
+        let totalDestacados = 0;
+        let totalDrafts = 0;
+
+        markers.forEach(m => {
+          const l = m.data;
+          const esDraft = Boolean(l._isDraft);
+          const esDest = isFeatured(l);
+          const matchTipo = !esDraft && activos.includes(l.type);
+          const mostrar = esDraft || esDest || matchTipo;
+
+          syncMarkerPinState(m, { isSelected: matchTipo, hasActiveFilters });
+
+          if (mostrar) {
+            if (esDraft) {
+              totalDrafts++;
+            } else {
+              if (esDest) totalDestacados++;
+              if (matchTipo) totalResultados++;
+            }
+            if (!map.hasLayer(m)) m.addTo(map);
+          } else {
+            if (pinnedMarker === m) unpinAndClose();
+            else closeHoverPopup(m);
+            if (map.hasLayer(m)) map.removeLayer(m);
+          }
+        });
+
+        const labelResultados = totalResultados === 1 ? 'resultado' : 'resultados';
+        const labelDest = totalDestacados === 1 ? 'destacado' : 'destacados';
+        const labelDrafts = totalDrafts === 1 ? 'draft' : 'drafts';
+
+        const linkIconSVG = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>`;
+
+        const baseHTML = !hasActiveFilters
+          ? `<span class="link-con-icono">${linkIconSVG}<span><strong>${totalDestacados}</strong> ${labelDest}</span></span>`
+          : `<span class="link-con-icono">${linkIconSVG}<span><strong class="accent-count">${totalResultados}</strong> ${labelResultados}</span></span>`;
+
+        resultsPillContent.innerHTML = isDraftMode
+          ? `${baseHTML}<span class="sep">•</span><span><strong class="draft-count">${totalDrafts}</strong> ${labelDrafts}</span>`
+          : baseHTML;
+      }
+
+      document.querySelectorAll('.filters-dock input[type="checkbox"]').forEach(cb => cb.addEventListener('change', () => render(true)));
+
+      clearBtn.addEventListener('click', () => {
+        document.querySelectorAll('.filters-dock input[type="checkbox"]').forEach(cb => {
+          cb.checked = false;
+        });
+        render(true);
+      });
+
+      window.addEventListener('popstate', () => {
+        const catsFromHistory = getCategoriesFromURL();
+        document.querySelectorAll('.filters-dock input[type="checkbox"]').forEach(cb => {
+          cb.checked = catsFromHistory.has(cb.dataset.type.toLowerCase());
+        });
+        render(false);
+      });
+
+      render(true);
+    }
+
+    initApp();
+  </script>
+</body>
+
+</html>

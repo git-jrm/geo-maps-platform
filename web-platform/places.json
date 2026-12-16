@@ -1,0 +1,2259 @@
+[
+  {
+    "xy": [
+      -33.412914089805064,
+      -70.57019867606523
+    ],
+    "type": "Áreas verdes",
+    "n": "Plaza del Inca",
+    "tags": [
+      "Áreas verdes",
+      "Esparcimiento"
+    ],
+    "d": "La Capitanía con Del Inca",
+    "desc": "Plaza ovalada con canil, juegos infantiles y sombra.",
+    "featured": "featured-star2"
+  },
+  {
+    "xy": [
+      -33.41394907127003,
+      -70.55840319782948
+    ],
+    "type": "Áreas verdes",
+    "n": "Plaza IV Centenario",
+    "tags": [
+      "Áreas verdes",
+      "Esparcimiento"
+    ],
+    "d": "Pdte. Sebastian Piñera con H. de Magallanes",
+    "desc": "Plaza triangular  con juegos infantiles y sombra."
+  },
+  {
+    "xy": [
+      -33.4144460892731,
+      -70.55721496666324
+    ],
+    "type": "Áreas verdes",
+    "n": "Plaza Cordova Capital",
+    "tags": [
+      "Áreas verdes",
+      "Esparcimiento"
+    ],
+    "d": "VI Centenario, Las Condes",
+    "desc": "Plaza triangular con sombra."
+  },
+  {
+    "xy": [
+      -33.40663754848358,
+      -70.5700403031414
+    ],
+    "type": "Áreas verdes",
+    "n": "Plaza Plazoleta",
+    "tags": [
+      "Áreas verdes",
+      "Esparcimiento"
+    ],
+    "d": "Saturno, Las Condes",
+    "desc": "Área verde peatonal con bancas y sombra."
+  },
+  {
+    "xy": [
+      -33.4067003566781,
+      -70.57265812815965
+    ],
+    "type": "Áreas verdes",
+    "n": "Plaza Pakistán",
+    "tags": [
+      "Áreas verdes",
+      "Esparcimiento"
+    ],
+    "d": "Saturno, Las Condes",
+    "desc": "Plaza con monumento, césped y sombra."
+  },
+  {
+    "xy": [
+      -33.4087231969554,
+      -70.57251857744525
+    ],
+    "type": "Áreas verdes",
+    "n": "Plaza Bajadoz",
+    "tags": [
+      "Áreas verdes",
+      "Esparcimiento"
+    ],
+    "d": "Bajadoz, Las Condes",
+    "desc": "Área verde urbana con bancas y sombra."
+  },
+  {
+    "xy": [
+      -33.41001065836165,
+      -70.5699415581997
+    ],
+    "type": "Áreas verdes",
+    "n": "Plaza Plazuela Apoquindo",
+    "tags": [
+      "Áreas verdes",
+      "Esparcimiento"
+    ],
+    "d": "Saturno, Las Condes",
+    "desc": "Plazoleta de paso con bancas y árboles."
+  },
+  {
+    "xy": [
+      -33.41121435300277,
+      -70.57500696720585
+    ],
+    "type": "Áreas verdes",
+    "n": "Plaza Antonio Pigafetta",
+    "tags": [
+      "Áreas verdes",
+      "Esparcimiento"
+    ],
+    "d": "Av. Apoquindo, Las Condes",
+    "desc": "Plaza vecinal con césped, bancas y sombra."
+  },
+  {
+    "xy": [
+      -33.40861789120131,
+      -70.56582893237024
+    ],
+    "type": "Áreas verdes",
+    "n": "Plaza Plazoleta IV Centenario",
+    "tags": [
+      "Áreas verdes",
+      "Esparcimiento"
+    ],
+    "d": "Apoquindo-Piñera, Las Condes",
+    "desc": "Plazoleta esquinera con árboles y bancas."
+  },
+  {
+    "xy": [
+      -33.41388112678805,
+      -70.59216796204
+    ],
+    "type": "Áreas verdes",
+    "n": "Plaza Loreto",
+    "tags": [
+      "Áreas verdes",
+      "Esparcimiento"
+    ],
+    "d": "Av. El Golf 40, Las Condes",
+    "desc": "Plaza vecinal tranquila con áreas verdes."
+  },
+  {
+    "xy": [
+      -33.38902252738233,
+      -70.55339763429406
+    ],
+    "type": "Áreas verdes",
+    "n": "Plaza Nicaragua",
+    "tags": [
+      "Áreas verdes",
+      "Esparcimiento"
+    ],
+    "d": "Las Tranquera, Vitacura",
+    "desc": "Espacio abierto ideal para descanso."
+  },
+  {
+    "xy": [
+      -33.389257749774224,
+      -70.55240399858322
+    ],
+    "type": "Áreas verdes",
+    "n": "Plaza Panamá",
+    "tags": [
+      "Áreas verdes",
+      "Esparcimiento"
+    ],
+    "d": "Las Tranquera, Vitacura",
+    "desc": "Espacio abierto ideal para descanso."
+  },
+  {
+    "xy": [
+      -33.40367229319894,
+      -70.57351788859111
+    ],
+    "type": "Áreas verdes",
+    "n": "Parque Araucano",
+    "tags": [
+      "Áreas verdes",
+      "Baños",
+      "Estacionamientos"
+    ],
+    "d": "Av. Presidente Riesco, Las Condes",
+    "desc": "Gran área verde con rosedal, canchas y juegos."
+  },
+  {
+    "xy": [
+      -33.40093324102497,
+      -70.56727727209548
+    ],
+    "type": "Áreas verdes",
+    "n": "Parque Juan Pablo II",
+    "tags": [
+      "Áreas verdes",
+      "Baños",
+      "Estacionamientos"
+    ],
+    "d": "Pdte. Riesco 6350, Las Condes",
+    "desc": "Parque con grandes áreas verdes que cuenta con baños"
+  },
+  {
+    "xy": [
+      -33.40847068313015,
+      -70.54367595267487
+    ],
+    "type": "Áreas verdes",
+    "n": "Parque Los Dominicos",
+    "tags": [
+      "Áreas verdes"
+    ],
+    "d": "Patagonia, Las Condes",
+    "desc": "Parque patrimonial junto al Pueblito Los Dominicos."
+  },
+  {
+    "xy": [
+      -33.40718608157445,
+      -70.54413740689861
+    ],
+    "type": "Áreas verdes",
+    "n": "Parque Antonia Soledad",
+    "tags": [
+      "Áreas verdes"
+    ],
+    "d": "Cam. El Alba, Las Condes",
+    "desc": "Parque patrimonial junto al Parque Los Dominicos."
+  },
+  {
+    "xy": [
+      -33.42893754948577,
+      -70.55370166437653
+    ],
+    "type": "Áreas verdes",
+    "n": "Plaza Manuel Claro Vial",
+    "tags": [
+      "Áreas verdes"
+    ],
+    "d": "Av. Tomás Moro con Manuel Claro Vial, Las Condes",
+    "desc": "Plaza vecinal con áreas verdes y juegos para niños."
+  },
+  {
+    "xy": [
+      -33.43015469776732,
+      -70.54753961462261
+    ],
+    "type": "Áreas verdes",
+    "n": "Parque Padre Hurtado",
+    "tags": [
+      "Áreas verdes",
+      "Estacionamientos"
+    ],
+    "d": "Av. Francisco Bilbao 8065, Las Condes",
+    "desc": "Extenso parque intercomunal con quinchos y zonas familiares."
+  },
+  {
+    "xy": [
+      -33.39734985036307,
+      -70.53484764438448
+    ],
+    "type": "Áreas verdes",
+    "n": "Acceso al Cerro Calan",
+    "tags": [
+      "Áreas verdes"
+    ],
+    "d": "Camino del Observatorio 1515, Las Condes",
+    "desc": "07:30 a 20:00 - Sendero peatonal en Cerro Calán."
+  },
+  {
+    "xy": [
+      -33.41674508939776,
+      -70.53973721977438
+    ],
+    "type": "Áreas verdes",
+    "n": "Parque Santa Rosa de Apoquindo",
+    "tags": [
+      "Áreas verdes",
+      "Baños"
+    ],
+    "d": "Av. Cristóbal Colón con Padre Hurtado, Las Condes",
+    "desc": "Parque barrial con áreas verdes, juegos y baños."
+  },
+  {
+    "xy": [
+      -33.396099739985026,
+      -70.56757932336271
+    ],
+    "type": "Áreas verdes",
+    "n": "Parque Cuauhtémoc",
+    "tags": [
+      "Áreas verdes"
+    ],
+    "d": "Fernando de Arguello con Brasilia, Vitacura",
+    "desc": "Parque con zona ejercicio, pista de patinaje, gran rampa y pileta."
+  },
+  {
+    "xy": [
+      -33.4147186895757,
+      -70.58741195651798
+    ],
+    "type": "Áreas verdes",
+    "n": "Plaza Mustafa Kemal Atatürk",
+    "tags": [
+      "Áreas verdes"
+    ],
+    "d": "Av Apoquindo, Golda Meir y Las Torcasas, Las Condes",
+    "desc": "Plaza con monumentos y gran fuente de agua."
+  },
+  {
+    "xy": [
+      -33.42793692754386,
+      -70.56995440416928
+    ],
+    "type": "Áreas verdes",
+    "n": "Plaza La Concordia",
+    "tags": [
+      "Áreas verdes"
+    ],
+    "d": "Sebastián Elcano / Latadía, Las Condes",
+    "desc": "Plaza residencial con juegos infantiles y zona canina."
+  },
+  {
+    "xy": [
+      -33.42428273216163,
+      -70.54709649101667
+    ],
+    "type": "Áreas verdes",
+    "n": "Plaza María Luisa Bombal",
+    "tags": [
+      "Áreas verdes"
+    ],
+    "d": "Pdte. Piñera esq. A. Fleming, Las Condes",
+    "desc": "Plaza de barrio con máquinas de calistenia."
+  },
+  {
+    "xy": [
+      -33.42354928173788,
+      -70.54676664842637
+    ],
+    "type": "Áreas verdes",
+    "n": "Plaza La Comarca",
+    "tags": [
+      "Áreas verdes"
+    ],
+    "d": "Pdte. Piñera esq. Fuente Ovejuna, Las Condes",
+    "desc": "Espacio vecinal con multicancha, ciclovía y juegos."
+  },
+  {
+    "xy": [
+      -33.42438429579393,
+      -70.54592206453091
+    ],
+    "type": "Áreas verdes",
+    "n": "Plaza Pisson",
+    "tags": [
+      "Áreas verdes"
+    ],
+    "d": "A. Fleming esq. Chiu Chiu, Las Condes",
+    "desc": "Espacio vecinal con bancas, árboles y cesped."
+  },
+  {
+    "xy": [
+      -33.42674887760673,
+      -70.57885119299392
+    ],
+    "type": "Áreas verdes",
+    "n": "Plaza Papa Juan Pablo II",
+    "tags": [
+      "Áreas verdes"
+    ],
+    "d": "Isabel La Católica / Sta. Adriana, Las Condes",
+    "desc": "Plaza tranquila con canil cerrado y bebederos."
+  },
+  {
+    "xy": [
+      -33.397293013024395,
+      -70.5670291237059
+    ],
+    "type": "Áreas verdes",
+    "n": "Plaza Brasilia",
+    "tags": [
+      "Áreas verdes"
+    ],
+    "d": "Mario González esq. Brasilia, Las Condes",
+    "desc": "Área verde vecinal al sur de Av. Presidente Kennedy."
+  },
+  {
+    "xy": [
+      -33.3952587637401,
+      -70.56795007323663
+    ],
+    "type": "Áreas verdes",
+    "n": "Plaza Brasilia",
+    "tags": [
+      "Áreas verdes"
+    ],
+    "d": "Fernando de Arguello esq. Brasilia, Vitacura",
+    "desc": "Plaza residencial con áreas verdes al norte de Av. Presidente Kennedy."
+  },
+  {
+    "xy": [
+      -33.414571525380794,
+      -70.59852046338065
+    ],
+    "type": "Áreas verdes",
+    "n": "Plaza Perú",
+    "tags": [
+      "Áreas verdes"
+    ],
+    "d": "Av. Isidora Goyenechea con Augusto Leguía Norte, Las Condes",
+    "desc": "Plaza urbana con fuente de agua, bancas y sombra."
+  },
+  {
+    "xy": [
+      -33.4097390639714,
+      -70.56708107537264
+    ],
+    "type": "Baños",
+    "n": "Baños Apumanque por Manquehue",
+    "tags": [
+      "Públicos",
+      "Agua"
+    ],
+    "d": "Av. Manquehue Sur 31, Las Condes",
+    "desc": "Servicios higiénicos gratuitos: Nivel -1 acceso por Manquehue."
+  },
+  {
+    "xy": [
+      -33.40987269319149,
+      -70.56774482258236
+    ],
+    "type": "Baños",
+    "n": "Baños Apumanque zona escaleras centrales",
+    "tags": [
+      "Públicos",
+      "Agua"
+    ],
+    "d": "Apumanque, Las Condes",
+    "desc": "Servicios higiénicos gratuitos: Zona central escaleras dentro de centro comercial."
+  },
+  {
+    "xy": [
+      -33.414296337184275,
+      -70.58469167429558
+    ],
+    "type": "Baños",
+    "n": "Baños Subcentro Escuela Militar",
+    "tags": [
+      "Pagados",
+      "Agua"
+    ],
+    "d": "Subcentro, Las Condes",
+    "desc": "Baños públicos pagados dentro en galería comercial subcentro."
+  },
+  {
+    "xy": [
+      -33.40364288190481,
+      -70.57352739141214
+    ],
+    "type": "Baños",
+    "n": "Baños Parque Araucano",
+    "tags": [
+      "Públicos",
+      "Agua"
+    ],
+    "d": "Av. Presidente Riesco con Rosario Nte, Las Condes",
+    "desc": "Servicios higiénicos gratuitos con acceso universal en parque."
+  },
+  {
+    "xy": [
+      -33.40079891002582,
+      -70.56726182604592
+    ],
+    "type": "Baños",
+    "n": "Baños Parque Juan Pablo II",
+    "tags": [
+      "Públicos",
+      "Agua"
+    ],
+    "d": "Av. Presidente Riesco con Estocolmo, Las Condes",
+    "desc": "Sanitarios públicos gratuitos acceso Pdte. Riesco Estocolmo."
+  },
+  {
+    "xy": [
+      -33.408098991861685,
+      -70.5411170414715
+    ],
+    "type": "Baños",
+    "n": "Baños Pueblito Los Domínicos",
+    "tags": [
+      "Públicos",
+      "Agua"
+    ],
+    "d": "Pueblito Los Dominicos, Las Condes",
+    "desc": "Servicios higiénicos gratuitos al interior del centro artesanal."
+  },
+  {
+    "xy": [
+      -33.41044362647054,
+      -70.57034828562276
+    ],
+    "type": "Café",
+    "n": "Pastelería Roggendorf",
+    "tags": [
+      "Servicentro",
+      "Agua",
+      "Café",
+      "Baños clientes"
+    ],
+    "d": "Rosario Sur, Las Condes",
+    "desc": "Agua, Café y otros",
+    "featured": "featured-star2"
+  },
+  {
+    "xy": [
+      -33.41044362647054,
+      -70.57034828562276
+    ],
+    "type": "Café",
+    "n": "Pronto Rosario Norte",
+    "tags": [
+      "Servicentro",
+      "Agua",
+      "Café"
+    ],
+    "d": "Rosario Norte, Las Condes",
+    "desc": "Agua, Café y otros",
+    "featured": "featured-star2"
+  },
+  {
+    "xy": [
+      -33.41080417858497,
+      -70.56677912388918
+    ],
+    "type": "Café",
+    "n": "Castaño",
+    "tags": [
+      "Servicentro",
+      "Agua",
+      "Café",
+      "Baños clientes"
+    ],
+    "d": "Rosario Sur, Las Condes",
+    "desc": "Agua, Café y otros"
+  },
+  {
+    "xy": [
+      -33.40779973300173,
+      -70.56852008877993
+    ],
+    "type": "Café",
+    "n": "Castaño",
+    "tags": [
+      "Servicentro",
+      "Agua",
+      "Café",
+      "Baños clientes"
+    ],
+    "d": "Alonso de Córdova 6010, Loc 101, Las Condes",
+    "desc": "Agua, Café y otros"
+  },
+  {
+    "xy": [
+      -33.41052025216546,
+      -70.56626106370491
+    ],
+    "type": "Café",
+    "n": "Café Gattuso",
+    "tags": [
+      "Cafetería",
+      "Café",
+      "Baños clientes"
+    ],
+    "d": "Av. Manquehue Sur 370, Las Condes",
+    "desc": "Café de especialidad, jugos, repostería y baños",
+    "featured": "featured-star2"
+  },
+  {
+    "xy": [
+      -33.411199496690195,
+      -70.56564833991564
+    ],
+    "type": "Café",
+    "n": "El Rincón de María Teresa",
+    "tags": [
+      "Cafetería",
+      "Café"
+    ],
+    "d": "María Teresa 6229, Las Condes",
+    "desc": "Café de especialidad, dulces, jardín y papelería Indigo de Papel",
+    "featured": "featured-star2"
+  },
+  {
+    "xy": [
+      -33.407578846236575,
+      -70.55675975545861
+    ],
+    "type": "Café",
+    "n": "Peregrino Coffee Roasters",
+    "tags": [
+      "Cafetería",
+      "Café"
+    ],
+    "d": "Av. Apoquindo 7014 esq. Leonardo Da Vinci, Las Condes",
+    "desc": "Café de especialidad con tostaduría propia, métodos filtrados y venta de granos."
+  },
+  {
+    "xy": [
+      -33.40206958772903,
+      -70.57871533533807
+    ],
+    "type": "Cines",
+    "n": "Cinépolis Parque Arauco",
+    "tags": [
+      "Cine",
+      "IMAX",
+      "4DX",
+      "VIP",
+      "Comercio",
+      "Baños clientes"
+    ],
+    "d": "Av. Presidente Kennedy 5413, Las Condes",
+    "desc": "Complejo de cine con salas tradicionales, VIP, 4DX e IMAX en Parque Arauco."
+  },
+  {
+    "xy": [
+      -33.39120273977077,
+      -70.54493738256838
+    ],
+    "type": "Cines",
+    "n": "Cinemark Alto Las Condes",
+    "tags": [
+      "Cine",
+      "XD",
+      "Premier",
+      "Comercio",
+      "Baños clientes"
+    ],
+    "d": "Av. Presidente Kennedy 9001, Las Condes",
+    "desc": "Complejo de cine con salas tradicionales, XD y Premier en Alto Las Condes."
+  },
+  {
+    "xy": [
+      -33.39869318244419,
+      -70.5985183702277
+    ],
+    "type": "Cines",
+    "n": "Cinépolis Casa Costanera",
+    "tags": [
+      "Cine",
+      "VIP",
+      "Comercio",
+      "Baños clientes"
+    ],
+    "d": "Av. Nueva Costanera 3900, Vitacura",
+    "desc": "Salas de cine tradicionales y formato VIP en centro comercial Casa Costanera."
+  },
+  {
+    "xy": [
+      -33.44746484326967,
+      -70.5709052598032
+    ],
+    "type": "Cines",
+    "n": "Cinépolis La Reina",
+    "tags": [
+      "Cine",
+      "Comercio",
+      "Baños clientes",
+      "Estacionamientos"
+    ],
+    "d": "Av. Ossa 655, La Reina",
+    "desc": "Complejo de salas de cine tradicionales con estacionamiento en Av. Ossa."
+  },
+  {
+    "xy": [
+      -33.418009923021714,
+      -70.60665867477222
+    ],
+    "type": "Cines",
+    "n": "Cineplanet Costanera Center",
+    "tags": [
+      "Cine",
+      "4DX",
+      "VIP",
+      "Comercio",
+      "Baños clientes"
+    ],
+    "d": "Av. Andrés Bello 2425, Providencia",
+    "desc": "Complejo de cine con salas tradicionales, 4DX y VIP en Costanera Center."
+  },
+  {
+    "xy": [
+      -33.45214082064357,
+      -70.56982247538409
+    ],
+    "type": "Cines",
+    "n": "Cinépolis Mallplaza Egaña",
+    "tags": [
+      "Cine",
+      "IMAX",
+      "4DX",
+      "VIP",
+      "Comercio",
+      "Baños clientes"
+    ],
+    "d": "Av. Larraín 5862, La Reina",
+    "desc": "Complejo de cine con salas IMAX, 4DX, VIP y tradicionales en Mallplaza Egaña."
+  },
+  {
+    "xy": [
+      -33.40143446326058,
+      -70.51472207626571
+    ],
+    "type": "Cines",
+    "n": "Cinépolis Paseo Los Domínicos",
+    "tags": [
+      "Cine",
+      "Comercio",
+      "Baños clientes",
+      "Estacionamientos"
+    ],
+    "d": "Camino El Alba 11969, Las Condes",
+    "desc": "Salas de cine tradicionales en centro comercial Paseo Los Domínicos."
+  },
+  {
+    "xy": [
+      -33.4153437802433,
+      -70.54128190364081
+    ],
+    "type": "Cines",
+    "n": "Cinépolis Mallplaza Los Domínicos",
+    "tags": [
+      "Cine",
+      "4DX",
+      "VIP",
+      "Comercio",
+      "Baños clientes"
+    ],
+    "d": "Av. Padre Hurtado Sur 875, Las Condes",
+    "desc": "Complejo de cine con salas tradicionales, 4DX y VIP en Mallplaza Los Domínicos."
+  },
+  {
+    "xy": [
+      -33.4083646023998,
+      -70.54177452267406
+    ],
+    "type": "Cultura",
+    "n": "Pueblito Los Dominicos",
+    "tags": [
+      "Cultura",
+      "Artesanía",
+      "Patrimonio",
+      "Comercio",
+      "Baños"
+    ],
+    "d": "acceso Av. Los Domínicos, Las Condes",
+    "desc": "Pueblo artesanal patrimonial con talleres de oficios, tiendas, gastronomía típica, jardines y baños."
+  },
+  {
+    "xy": [
+      -33.406501097424574,
+      -70.56199967661769
+    ],
+    "type": "Cultura",
+    "n": "Corporación Cultural de Las Condes",
+    "tags": [
+      "Cultura",
+      "Exposiciones",
+      "Arte",
+      "Teatro",
+      "Baños"
+    ],
+    "d": "Av. Apoquindo 6570, Las Condes",
+    "desc": "Centro cultural en casona patrimonial con salas de exposición, jardines, biblioteca y talleres."
+  },
+  {
+    "xy": [
+      -33.41899200654395,
+      -70.53920481874788
+    ],
+    "type": "Cultura",
+    "n": "Casona Santa Rosa de Apoquindo",
+    "tags": [
+      "Cultura",
+      "Museo",
+      "Arte",
+      "Patrimonio",
+      "Baños"
+    ],
+    "d": "Av. Padre Hurtado Sur 1195, Las Condes",
+    "desc": "Casona histórica con el Museo de la Chilenidad y exposiciones temporales."
+  },
+  {
+    "xy": [
+      -33.38405453594536,
+      -70.55280283693678
+    ],
+    "type": "Cultura",
+    "n": "Corporación Cultural de Vitacura",
+    "tags": [
+      "Cultura",
+      "Exposiciones",
+      "Arte",
+      "Patrimonio",
+      "Baños"
+    ],
+    "d": "Av. Presidente Kennedy 9350, Vitacura",
+    "desc": "Centro cultural en casona patrimonial con salas de exposición, talleres, jardines y baños."
+  },
+  {
+    "xy": [
+      -33.41432092256213,
+      -70.59542246492167
+    ],
+    "type": "Cultura",
+    "n": "Museo Interactivo Las Condes (MUI)",
+    "tags": [
+      "Cultura",
+      "Museo",
+      "Arte",
+      "Tecnología",
+      "Baños"
+    ],
+    "d": "Av. Isidora Goyenechea 3400, Las Condes",
+    "desc": "Museo inmersivo audiovisual en casona patrimonial con salas de arte, ciencia y tecnología."
+  },
+  {
+    "xy": [
+      -33.40987898388022,
+      -70.56734686902954
+    ],
+    "type": "Comercio",
+    "n": "Centro Comercial Apumanque",
+    "tags": [
+      "Comercio",
+      "Baños clientes",
+      "Agua",
+      "Café"
+    ],
+    "d": "Av. Manquehue Sur 31, Las Condes",
+    "desc": "Galería comercial con tiendas variadas."
+  },
+  {
+    "xy": [
+      -33.410069565224255,
+      -70.5706950055437
+    ],
+    "type": "Comercio",
+    "n": "Caracol Vips",
+    "tags": [
+      "Comercio",
+      "Galería",
+      "Servicios",
+      "Baños clientes"
+    ],
+    "d": "Av. Apoquindo 5681, Las Condes",
+    "desc": "Galería comercial tipo caracol junto a Metro Manquehue con tiendas, servicios y reparaciones."
+  },
+  {
+    "xy": [
+      -33.408432677602136,
+      -70.56479518848509
+    ],
+    "type": "Comercio",
+    "n": "Rampa de las Flores",
+    "tags": [
+      "Comercio",
+      "Florerías",
+      "Galería"
+    ],
+    "d": "Av. Apoquindo 6415, Las Condes",
+    "desc": "Galería comercial tradicional especializada en florerías, arreglos florales y regalos."
+  },
+  {
+    "xy": [
+      -33.40962626341294,
+      -70.5689965355551
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Salcobrand Apoquindo",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Apoquindo con Los Sargazos, Las Condes",
+    "desc": "Farmacia con venta de medicamentos y productos de cuidado personal."
+  },
+  {
+    "xy": [
+      -33.40966409219459,
+      -70.56915916504575
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Dr. Simi",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Apoquindo con Los Sargazos, Las Condes",
+    "desc": "Farmacia con medicamentos genéricos, bioequivalentes y productos de salud."
+  },
+  {
+    "xy": [
+      -33.409570046316375,
+      -70.56873115313496
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Cruz Verde Apoquindo",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Apoquindo con Los Sargazos, Las Condes",
+    "desc": "Farmacia y productos de cuidado personal en eje Av. Apoquindo."
+  },
+  {
+    "xy": [
+      -33.40933726934821,
+      -70.56799563850966
+    ],
+    "type": "Farmacias",
+    "n": "Ecofarmacia",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Apoquindo / Av. Manquehue, Las Condes",
+    "desc": "Farmacia con medicamentos, dermocosmética y productos de cuidado personal."
+  },
+  {
+    "xy": [
+      -33.409589907450446,
+      -70.56723680198962
+    ],
+    "type": "Farmacias",
+    "n": "Farmacias Ahumada Apumanque",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Manquehue Sur 31, Las Condes",
+    "desc": "Farmacia dentro de Centro Comercial Apumanque con medicamentos y perfumería."
+  },
+  {
+    "xy": [
+      -33.410652187807365,
+      -70.56623151942408
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Marketcare",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Manquehue Sur 370, Las Condes",
+    "desc": "Farmacia con venta de medicamentos, suplementos y productos de cuidado personal."
+  },
+  {
+    "xy": [
+      -33.41082199152556,
+      -70.56681341288741
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Cruz Verde Manquehue Sur",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Manquehue Sur / María Teresa, Las Condes",
+    "desc": "Farmacia y productos de cuidado personal en sector Manquehue Sur."
+  },
+  {
+    "xy": [
+      -33.4081669394127,
+      -70.55336738026242
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Cruz Verde Apoquindo 7272",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Apoquindo 7272, Las Condes",
+    "desc": "Farmacia con venta de medicamentos y productos de cuidado personal."
+  },
+  {
+    "xy": [
+      -33.40944035131631,
+      -70.56839174821891
+    ],
+    "type": "Farmacias",
+    "n": "Farmacias Knop Apoquindo",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Apoquindo 6029, Local 9 (junto a Preunic), Las Condes",
+    "desc": "Farmacia especializada en medicamentos naturales, homeopatía y productos de cuidado personal."
+  },
+  {
+    "xy": [
+      -33.41014895107579,
+      -70.56870271740596
+    ],
+    "type": "Farmacias",
+    "n": "Farmacias Knop Los Sargazos",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Mar de Los Sargazos 5881, Local 07, Las Condes",
+    "desc": "Farmacia especializada en medicina natural, fitoterapia y productos de cuidado personal."
+  },
+  {
+    "xy": [
+      -33.408360168835856,
+      -70.56894882109567
+    ],
+    "type": "Farmacias",
+    "n": "Farmacias Manquel",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "O'Connell 64, Las Condes",
+    "desc": "Farmacia independiente con venta de medicamentos, bioequivalentes y productos de salud."
+  },
+  {
+    "xy": [
+      -33.40805127453812,
+      -70.57136767288226
+    ],
+    "type": "Farmacias",
+    "n": "Farmacias Ahumada Rosario Norte 90",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Rosario Norte 90, Las Condes",
+    "desc": "Farmacia con venta de medicamentos, dermocosmética y productos de cuidado personal."
+  },
+  {
+    "xy": [
+      -33.4094843702722,
+      -70.57074772954434
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Cruz Verde Apoquindo 5680",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Apoquindo 5680, Local 101, Las Condes",
+    "desc": "Farmacia y productos de cuidado personal en sector Metro Manquehue."
+  },
+  {
+    "xy": [
+      -33.40823300902263,
+      -70.56640336476148
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Homeopática Hahnemann",
+    "tags": [
+      "Farmacias",
+      "Homeopatía",
+      "Comercio"
+    ],
+    "d": "Av. Apoquindo 6210, Las Condes",
+    "desc": "Farmacia homeopática con preparados magistrales, medicina natural y productos de salud."
+  },
+  {
+    "xy": [
+      -33.407721986587056,
+      -70.56416989091242
+    ],
+    "type": "Farmacias",
+    "n": "Farmacias La Rebaja",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Apoquindo 6422, Las Condes",
+    "desc": "Farmacia independiente con venta de medicamentos, bioequivalentes y cuidado personal."
+  },
+  {
+    "xy": [
+      -33.401341439491794,
+      -70.56062002233017
+    ],
+    "type": "Farmacias",
+    "n": "Farmacias Ahumada Los Militares",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Los Militares 6872, Local 9, Las Condes",
+    "desc": "Farmacia con venta de medicamentos, perfumería y productos de cuidado personal."
+  },
+  {
+    "xy": [
+      -33.40126362719259,
+      -70.560440314329
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Cruz Verde Los Militares",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Los Militares 6900, Las Condes",
+    "desc": "Farmacia y productos de cuidado personal en sector Av. Los Militares."
+  },
+  {
+    "xy": [
+      -33.40732914326147,
+      -70.55976754728108
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Dr. Simi Apoquindo 6832",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Apoquindo 6832, Las Condes",
+    "desc": "Farmacia con medicamentos genéricos, bioequivalentes y productos de salud."
+  },
+  {
+    "xy": [
+      -33.406471857648235,
+      -70.5600803747337
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Manquehue",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Las Condes 6819, Las Condes",
+    "desc": "Farmacia independiente con venta de medicamentos, suplementos y productos de salud."
+  },
+  {
+    "xy": [
+      -33.4075928402423,
+      -70.55669001802532
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Grycal Farma",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Apoquindo 7016, Las Condes",
+    "desc": "Farmacia independiente con venta de medicamentos y artículos de cuidado personal."
+  },
+  {
+    "xy": [
+      -33.40788013734019,
+      -70.55323480807951
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Dr. Simi Apoquindo 7240",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Apoquindo 7240, Local 9, Las Condes",
+    "desc": "Farmacia con medicamentos genéricos, bioequivalentes y productos de salud."
+  },
+  {
+    "xy": [
+      -33.408755202490255,
+      -70.55161753749829
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Salcobrand Tomás Moro",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Tomás Moro 20, Las Condes",
+    "desc": "Farmacia con venta de medicamentos, dermocosmética y productos de cuidado personal."
+  },
+  {
+    "xy": [
+      -33.408124360338114,
+      -70.545496353253
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Dr. Simi Metro Los Dominicos",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Estación Metro Los Dominicos, Local 4, Las Condes",
+    "desc": "Farmacia con medicamentos genéricos, bioequivalentes y productos de salud en Metro Los Dominicos."
+  },
+  {
+    "xy": [
+      -33.40836102647219,
+      -70.54540437556392
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Cruz Verde Patagonia",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Patagonia 19, Las Condes",
+    "desc": "Farmacia y productos de cuidado personal junto a estación Metro Los Dominicos."
+  },
+  {
+    "xy": [
+      -33.409470437909626,
+      -70.54427834746566
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Salcobrand Patagonia",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Patagonia 99, Las Condes",
+    "desc": "Farmacia con venta de medicamentos y productos de cuidado personal en sector Los Dominicos."
+  },
+  {
+    "xy": [
+      -33.405659022457776,
+      -70.54395389594612
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Farmex",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Padre Hurtado Central 1531, Local 4, Las Condes",
+    "desc": "Farmacia independiente con venta de medicamentos, bioequivalentes y productos de salud."
+  },
+  {
+    "xy": [
+      -33.416092729838915,
+      -70.54065241970288
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Cruz Verde Mallplaza Los Dominicos",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Padre Hurtado Sur 875 (Mallplaza Los Dominicos), Las Condes",
+    "desc": "Farmacia y productos de cuidado personal al interior de Mallplaza Los Dominicos."
+  },
+  {
+    "xy": [
+      -33.41568259012399,
+      -70.54108815817443
+    ],
+    "type": "Farmacias",
+    "n": "Farmacias Ahumada Mallplaza Los Dominicos",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Padre Hurtado Sur 875 (Mallplaza Los Dominicos), Las Condes",
+    "desc": "Farmacia con venta de medicamentos y perfumería al interior de Mallplaza Los Dominicos."
+  },
+  {
+    "xy": [
+      -33.415593597288584,
+      -70.54010079333995
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Salcobrand Mallplaza Los Dominicos",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Padre Hurtado Sur 875 (Mallplaza Los Dominicos), Las Condes",
+    "desc": "Farmacia con venta de medicamentos y dermocosmética al interior de Mallplaza Los Dominicos."
+  },
+  {
+    "xy": [
+      -33.41710046041049,
+      -70.55440151888547
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Salcobrand Sebastián Piñera",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Pdte. Sebastián Piñera Echenique 933, Las Condes",
+    "desc": "Farmacia con venta de medicamentos y productos de cuidado personal."
+  },
+  {
+    "xy": [
+      -33.41727119857516,
+      -70.5527136930778
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Cruz Verde Rotonda Atenas",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Los Dominicos 7550 esq. Rotonda Atenas, Las Condes",
+    "desc": "Farmacia y productos de cuidado personal en sector Rotonda Atenas."
+  },
+  {
+    "xy": [
+      -33.428574803393005,
+      -70.57054087124568
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia La Concordia",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Manuel Barrios 5065, Local 3, Las Condes",
+    "desc": "Farmacia de barrio con venta de medicamentos, bioequivalentes y atención personalizada."
+  },
+  {
+    "xy": [
+      -33.42611821724241,
+      -70.57052190408432
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Cruz Verde Isabel La Católica",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Isabel La Católica 5075, Las Condes",
+    "desc": "Farmacia y productos de cuidado personal en eje Isabel La Católica."
+  },
+  {
+    "xy": [
+      -33.418962541494054,
+      -70.57190935265824
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Salcobrand Cristóbal Colón 5081",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Cristóbal Colón 5081, Las Condes",
+    "desc": "Farmacia con venta de medicamentos y productos de cuidado personal en Av. Cristóbal Colón."
+  },
+  {
+    "xy": [
+      -33.41855611829516,
+      -70.57216399529553
+    ],
+    "type": "Farmacias",
+    "n": "Farmacias Ahumada Cristóbal Colón",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Cristóbal Colón 5090, Las Condes",
+    "desc": "Farmacia con venta de medicamentos, perfumería y productos de salud en Av. Cristóbal Colón."
+  },
+  {
+    "xy": [
+      -33.41697729695419,
+      -70.56499448181843
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Cruz Verde Cristóbal Colón 5973",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Cristóbal Colón 5973, Las Condes",
+    "desc": "Farmacia y productos de cuidado personal en sector Colón / Manquehue."
+  },
+  {
+    "xy": [
+      -33.41700553319546,
+      -70.56536265568819
+    ],
+    "type": "Farmacias",
+    "n": "Farmacias Aragón",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Cristóbal Colón 5973, Las Condes",
+    "desc": "Farmacia independiente con venta de medicamentos, bioequivalentes y productos de salud."
+  },
+  {
+    "xy": [
+      -33.41644386057239,
+      -70.56521375557917
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Salcobrand Cristóbal Colón 6064",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Cristóbal Colón 6064, Las Condes",
+    "desc": "Farmacia con venta de medicamentos y productos de cuidado personal en sector Colón."
+  },
+  {
+    "xy": [
+      -33.416623763158164,
+      -70.56000860790128
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Farmasalute",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Hernando de Magallanes 972, Local 1, Las Condes",
+    "desc": "Farmacia independiente adherida a Ley Cenabast con medicamentos y productos de salud."
+  },
+  {
+    "xy": [
+      -33.41766319126785,
+      -70.55846279438663
+    ],
+    "type": "Farmacias",
+    "n": "Farmacias Ahumada Piacenza",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Piacenza 1020, Las Condes",
+    "desc": "Farmacia vecinal con venta de medicamentos y productos de cuidado personal."
+  },
+  {
+    "xy": [
+      -33.42482760948882,
+      -70.56449774737118
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Salcobrand Manquehue Sur 1581",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Manquehue Sur 1581, Las Condes",
+    "desc": "Farmacia con venta de medicamentos y cuidado personal en Av. Manquehue Sur."
+  },
+  {
+    "xy": [
+      -33.42510972364919,
+      -70.56451542380799
+    ],
+    "type": "Farmacias",
+    "n": "Farmacias Ahumada Manquehue Sur",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Manquehue Sur / Av. Isabel La Católica, Las Condes",
+    "desc": "Farmacia con venta de medicamentos y perfumería. Estacionamientos muy accesibles."
+  },
+  {
+    "xy": [
+      -33.42534534395724,
+      -70.56344666584717
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Lorena",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Isabel La Católica 6113, Las Condes",
+    "desc": "Farmacia independiente de barrio con venta de medicamentos y atención personalizada."
+  },
+  {
+    "xy": [
+      -33.41867976506197,
+      -70.59871068335408
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia FarmaGente",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Napoleón 2943, Local 1, Las Condes",
+    "desc": "Farmacia adherida a Ley Cenabast con medicamentos a precios accesibles en sector El Golf."
+  },
+  {
+    "xy": [
+      -33.41671002487438,
+      -70.60068740052945
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Salcobrand Roger de Flor",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Roger de Flor 2800, Locales D y E, Las Condes",
+    "desc": "Farmacia con venta de medicamentos y dermocosmética en sector El Golf."
+  },
+  {
+    "xy": [
+      -33.4158159445895,
+      -70.60443006859336
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Cruz Verde Vitacura 2700",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Vitacura 2700, Local 101, Las Condes",
+    "desc": "Farmacia y productos de cuidado personal en sector Tobalaba / Vitacura."
+  },
+  {
+    "xy": [
+      -33.41569582216967,
+      -70.60437630854956
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Salcobrand Vitacura 2710",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Vitacura 2710, Local 102, Las Condes",
+    "desc": "Farmacia con venta de medicamentos y cuidado personal en Av. Vitacura."
+  },
+  {
+    "xy": [
+      -33.41697776570609,
+      -70.60452330696137
+    ],
+    "type": "Farmacias",
+    "n": "Farmacias Elemental",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Tajamar 291, Local 3, Las Condes",
+    "desc": "Farmacia independiente con venta de medicamentos y productos de salud en sector Tobalaba."
+  },
+  {
+    "xy": [
+      -33.41529510586471,
+      -70.6015367866228
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Cruz Verde El Bosque Norte",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. El Bosque Norte 190, Las Condes",
+    "desc": "Farmacia y productos de cuidado personal en barrio El Golf."
+  },
+  {
+    "xy": [
+      -33.41628342466184,
+      -70.60079912204513
+    ],
+    "type": "Farmacias",
+    "n": "Farmacias Ahumada El Bosque Norte",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. El Bosque Norte 124, Las Condes",
+    "desc": "Farmacia con venta de medicamentos, perfumería y productos de salud en El Golf."
+  },
+  {
+    "xy": [
+      -33.41367524911037,
+      -70.6021723130366
+    ],
+    "type": "Farmacias",
+    "n": "Farmacias Ahumada Isidora Goyenechea",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Isidora Goyenechea 2888, Las Condes",
+    "desc": "Farmacia con venta de medicamentos y dermocosmética en Av. Isidora Goyenechea."
+  },
+  {
+    "xy": [
+      -33.41394879377361,
+      -70.59335632754832
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Cruz Verde Isidora Goyenechea",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Isidora Goyenechea 3600, Las Condes",
+    "desc": "Farmacia y productos de cuidado personal junto a Plaza Perú."
+  },
+  {
+    "xy": [
+      -33.41672091058975,
+      -70.59524216406872
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Cruz Verde Apoquindo 3337",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Apoquindo 3337, Las Condes",
+    "desc": "Farmacia y productos de cuidado personal en sector Metro El Golf."
+  },
+  {
+    "xy": [
+      -33.416725756235245,
+      -70.59507674992771
+    ],
+    "type": "Farmacias",
+    "n": "Farmacias Knop Apoquindo 3357",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Apoquindo 3357, Las Condes",
+    "desc": "Farmacia especializada en medicina natural, homeopatía y productos de cuidado personal."
+  },
+  {
+    "xy": [
+      -33.41669516299876,
+      -70.59490768735726
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Salcobrand Apoquindo 3363",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Apoquindo 3363, Local 2, Las Condes",
+    "desc": "Farmacia con venta de medicamentos y cuidado personal en sector El Golf."
+  },
+  {
+    "xy": [
+      -33.416635198289114,
+      -70.59421442274994
+    ],
+    "type": "Farmacias",
+    "n": "Farmacias Ahumada Enrique Foster",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Enrique Foster Norte 39, Las Condes",
+    "desc": "Farmacia con venta de medicamentos y perfumería junto a Av. Apoquindo."
+  },
+  {
+    "xy": [
+      -33.41496592391805,
+      -70.5886637350759
+    ],
+    "type": "Farmacias",
+    "n": "Farmacias Centro Médico Apoquindo 4124",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Apoquindo 4124, Las Condes",
+    "desc": "Farmacia independiente con venta de medicamentos y productos médicos en Av. Apoquindo."
+  },
+  {
+    "xy": [
+      -33.4148641483744,
+      -70.58799132685571
+    ],
+    "type": "Farmacias",
+    "n": "Farmacias Centro Médico Apoquindo 3990",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Apoquindo 3990, Las Condes",
+    "desc": "Farmacia con venta de medicamentos e insumos clínicos frente a centro médico."
+  },
+  {
+    "xy": [
+      -33.415610531889016,
+      -70.58937232493852
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Salcobrand Alcántara",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Alcántara 44, Las Condes",
+    "desc": "Farmacia con venta de medicamentos y cuidado personal en sector Metro Alcántara."
+  },
+  {
+    "xy": [
+      -33.41628391854994,
+      -70.59314969648734
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Cruz Verde Apoquindo 3539",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Apoquindo 3539, Las Condes",
+    "desc": "Farmacia y productos de cuidado personal en eje Av. Apoquindo."
+  },
+  {
+    "xy": [
+      -33.415986053459946,
+      -70.59367828504506
+    ],
+    "type": "Farmacias",
+    "n": "Espacio Salcobrand Apoquindo",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Apoquindo 3472, Las Condes",
+    "desc": "Farmacia y espacio de salud, belleza y dermocosmética en Av. Apoquindo."
+  },
+  {
+    "xy": [
+      -33.41510972814638,
+      -70.58515029624418
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Cruz Verde Asturias",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Apoquindo 4351 / Asturias, Las Condes",
+    "desc": "Farmacia y productos de cuidado personal en esquina Av. Apoquindo con Asturias."
+  },
+  {
+    "xy": [
+      -33.415148859711465,
+      -70.58490854110376
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Abba",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Apoquindo 4351, Local 10, Las Condes",
+    "desc": "Farmacia independiente con venta de medicamentos, bioequivalentes y cuidado personal."
+  },
+  {
+    "xy": [
+      -33.41058860408581,
+      -70.5745076480359
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Salcobrand Apoquindo 5240",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Apoquindo 5240, Local 2, Las Condes",
+    "desc": "Farmacia con venta de medicamentos y cuidado personal en Av. Apoquindo."
+  },
+  {
+    "xy": [
+      -33.41088815320341,
+      -70.5764881148239
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Cruz Verde Apoquindo 5020",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Apoquindo 5020, Las Condes",
+    "desc": "Farmacia y productos de cuidado personal en eje Av. Apoquindo."
+  },
+  {
+    "xy": [
+      -33.412469979206406,
+      -70.57879522549982
+    ],
+    "type": "Farmacias",
+    "n": "Farmacias Ahumada Apoquindo 4831",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Apoquindo 4831, Las Condes",
+    "desc": "Farmacia con venta de medicamentos y perfumería en Av. Apoquindo."
+  },
+  {
+    "xy": [
+      -33.41364670978357,
+      -70.5819603392684
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Cruz Verde Evaristo Lillo",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Evaristo Lillo 29, Local 1, Las Condes",
+    "desc": "Farmacia y productos de cuidado personal en sector Escuela Militar."
+  },
+  {
+    "xy": [
+      -33.413229452895756,
+      -70.58267245256091
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Salcobrand Apoquindo 4610",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Apoquindo 4610, Local 1, Las Condes",
+    "desc": "Farmacia con venta de medicamentos y cuidado personal en Av. Apoquindo."
+  },
+  {
+    "xy": [
+      -33.41300668251373,
+      -70.58209041321386
+    ],
+    "type": "Farmacias",
+    "n": "Farmacias Ahumada Apoquindo 4554",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Apoquindo 4554, Las Condes",
+    "desc": "Farmacia con venta de medicamentos y dermocosmética en sector Escuela Militar."
+  },
+  {
+    "xy": [
+      -33.41367819389629,
+      -70.58407528237103
+    ],
+    "type": "Farmacias",
+    "n": "Farmacias Knop Subcentro",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Apoquindo 4400 (Subcentro Escuela Militar), Las Condes",
+    "desc": "Farmacia especializada en medicina natural y homeopatía en Subcentro Escuela Militar."
+  },
+  {
+    "xy": [
+      -33.41382596010615,
+      -70.58424157932734
+    ],
+    "type": "Farmacias",
+    "n": "Farmacia Cruz Verde Subcentro Escuela Militar",
+    "tags": [
+      "Farmacias",
+      "Comercio"
+    ],
+    "d": "Av. Apoquindo 4400 (Subcentro Escuela Militar), Las Condes",
+    "desc": "Farmacia y productos de cuidado personal en estación Metro Escuela Militar."
+  },
+  {
+    "xy": [
+      -33.39426837814984,
+      -70.55417899938567
+    ],
+    "type": "Seguridad",
+    "n": "17ª Comisaría Las Condes",
+    "tags": [
+      "133",
+      "Comisaría",
+      "Seguridad"
+    ],
+    "d": "Las Tranqueras 840, Las Condes",
+    "desc": "Comisaría principal del sector poniente y centro."
+  },
+  {
+    "xy": [
+      -33.40434882071227,
+      -70.53810205123906
+    ],
+    "type": "Seguridad",
+    "n": "47ª Comisaría Los Dominicos",
+    "tags": [
+      "133",
+      "Comisaría",
+      "Seguridad"
+    ],
+    "d": "Camino El Alba 9210, Las Condes",
+    "desc": "Comisaría operativa para el sector oriente comunal."
+  },
+  {
+    "xy": [
+      -33.38933976934616,
+      -70.55450089192355
+    ],
+    "type": "Seguridad",
+    "n": "37° Comisaría Vitacura",
+    "tags": [
+      "133",
+      "Comisaría",
+      "Seguridad",
+      "Baños"
+    ],
+    "d": "Puerto Rico 7905, Vitacura",
+    "desc": "Comisaría cuenta con baños"
+  },
+  {
+    "xy": [
+      -33.408689235593805,
+      -70.54519053972913
+    ],
+    "type": "Seguridad",
+    "n": "Seguridad Ciudadana Las Condes",
+    "tags": [
+      "1402",
+      "Seguridad Municipal",
+      "Seguridad"
+    ],
+    "d": "Patagonia 29, Las Condes",
+    "desc": "Central operativa de seguridad y vigilancia municipal (1402)."
+  },
+  {
+    "xy": [
+      -33.40955733017721,
+      -70.56945932030182
+    ],
+    "type": "Seguridad",
+    "n": "Seguridad Ciudadana Las Condes",
+    "tags": [
+      "1402",
+      "Seguridad Municipal",
+      "Seguridad"
+    ],
+    "d": "Av. Apoquindo / Sargazos, Las Condes",
+    "desc": "Punto de seguridad y vigilancia municipal (1402)."
+  },
+  {
+    "xy": [
+      -33.39826595587561,
+      -70.60111598452639
+    ],
+    "type": "Seguridad",
+    "n": "La Dirección de Seguridad Pública (Seguridad Ciudadana) de Vitacura",
+    "tags": [
+      "1403",
+      "Seguridad Municipal",
+      "Seguridad"
+    ],
+    "d": "Av. Bicentenario 3800, Vitacura",
+    "desc": "Dirección de seguridad pública y prevención comunal (1403)."
+  },
+  {
+    "xy": [
+      -33.37944768723464,
+      -70.58109651917921
+    ],
+    "type": "Seguridad",
+    "n": "Unidad Vecinal Santa María de Manquehue",
+    "tags": [
+      "1403",
+      "Seguridad Municipal",
+      "Seguridad"
+    ],
+    "d": "Av. Santa María / Agua del Palo, Vitacura",
+    "desc": "Punto de seguridad vecinal y vigilancia municipal (1403)."
+  },
+  {
+    "xy": [
+      -33.39726146334251,
+      -70.55279744882509
+    ],
+    "type": "Seguridad",
+    "n": "PDI Vicente Huidobro",
+    "tags": [
+      "134",
+      "PDI",
+      "Seguridad"
+    ],
+    "d": "Vicente Huidobro 225, Las Condes",
+    "desc": "Unidad operativa de la Policía de Investigaciones en sector Las Tranqueras."
+  },
+  {
+    "xy": [
+      -33.3772105101835,
+      -70.57185033341719
+    ],
+    "type": "Seguridad",
+    "n": "Comisaría Santa María",
+    "tags": [
+      "133",
+      "Comisaría",
+      "Seguridad"
+    ],
+    "d": "Av. Santa María 6694, Vitacura",
+    "desc": "Unidad policial de Carabineros para el sector Santa María de Manquehue."
+  },
+  {
+    "xy": [
+      -33.41213084478826,
+      -70.56041621411357
+    ],
+    "type": "Vegetales",
+    "n": "Mercado",
+    "tags": [
+      "Vegetales",
+      "Comercio",
+      "Agua"
+    ],
+    "d": "Av Sebastián Piñera, Las Condes",
+    "desc": "Vegetales frescos, hortalizas y productos naturales."
+  },
+  {
+    "xy": [
+      -33.41017862160715,
+      -70.56971862908173
+    ],
+    "type": "Vegetales",
+    "n": "Fruteria y Verdulería LA TIZANA",
+    "tags": [
+      "Vegetales",
+      "Comercio",
+      "Agua"
+    ],
+    "d": "Mar de los Sargazos / Rep. de Egipto, Las Condes, Región Metropolitana",
+    "desc": "Frutas y verduras frescas seleccionadas del día."
+  },
+  {
+    "xy": [
+      -33.417677472595905,
+      -70.5581216622861
+    ],
+    "type": "Vegetales",
+    "n": "Manolo Frutas y Verduras",
+    "tags": [
+      "Vegetales",
+      "Comercio",
+      "Agua"
+    ],
+    "d": "Av. Cristóbal Colón 6827, Las Condes",
+    "desc": "Verdulería tradicional de barrio con frutas, verduras frescas y abarrotes básicos."
+  },
+  {
+    "xy": [
+      -33.41150600013029,
+      -70.57534220233514
+    ],
+    "type": "Vegetales",
+    "n": "Donde Carlitos",
+    "tags": [
+      "Vegetales",
+      "Comercio",
+      "Agua"
+    ],
+    "d": "Av. Apoquindo Interior esq. Coimbra, Las Condes",
+    "desc": "Local vecinal con frutas, verduras de estación y productos de almacén."
+  },
+  {
+    "xy": [
+      -33.4109557609402,
+      -70.54578445562402
+    ],
+    "type": "Vegetales",
+    "n": "Verdulería y Minimarket Los Dominicos",
+    "tags": [
+      "Vegetales",
+      "Comercio",
+      "Agua"
+    ],
+    "d": "Av. Los Dominicos 8156, Las Condes",
+    "desc": "Minimarket y verdulería con frutas, hortalizas frescas y abarrotes."
+  },
+  {
+    "xy": [
+      -33.39915339654146,
+      -70.54462918890748
+    ],
+    "type": "Vegetales",
+    "n": "Verdulería Sofía",
+    "tags": [
+      "Vegetales",
+      "Comercio",
+      "Agua"
+    ],
+    "d": "Av. Padre Hurtado Central 619, Las Condes",
+    "desc": "Verdulería de barrio con variedad de frutas, verduras frescas y frutos secos."
+  },
+  {
+    "xy": [
+      -33.4109233220403,
+      -70.5413402358031
+    ],
+    "type": "Vegetales",
+    "n": "Medina Express",
+    "tags": [
+      "Vegetales",
+      "Comercio",
+      "Agua"
+    ],
+    "d": "Av. Padre Hurtado Sur 404, Las Condes",
+    "desc": "Minimarket expreso con venta de frutas, verduras frescas y productos de despensa."
+  },
+  {
+    "xy": [
+      -33.42165275074268,
+      -70.55800097596403
+    ],
+    "type": "Vegetales",
+    "n": "MiniMarket Don Elías",
+    "tags": [
+      "Vegetales",
+      "Comercio",
+      "Agua"
+    ],
+    "d": "Alonso de Camargo 7015, Las Condes",
+    "desc": "Almacén y verdulería vecinal con frutas, hortalizas y abarrotes esenciales."
+  },
+  {
+    "xy": [
+      -33.425236417766826,
+      -70.5626829902586
+    ],
+    "type": "Vegetales",
+    "n": "Campomarket",
+    "tags": [
+      "Vegetales",
+      "Comercio",
+      "Agua"
+    ],
+    "d": "Isabel La Católica 6231, Las Condes",
+    "desc": "Tienda de productos frescos, frutas, verduras seleccionadas y artículos gourmet."
+  },
+  {
+    "xy": [
+      -33.42079007150576,
+      -70.53697420936832
+    ],
+    "type": "Vegetales",
+    "n": "MT Frutt",
+    "tags": [
+      "Vegetales",
+      "Comercio",
+      "Agua"
+    ],
+    "d": "Patricia 8943, Las Condes",
+    "desc": "Frutería y verdulería con productos frescos de estación y atención de barrio."
+  },
+  {
+    "xy": [
+      -33.423747303204216,
+      -70.58148998443382
+    ],
+    "type": "Vegetales",
+    "n": "Frutas y Verduras The Corner Market",
+    "tags": [
+      "Vegetales",
+      "Comercio",
+      "Agua"
+    ],
+    "d": "Alicante 991 esq. Av. Cristóbal Colón, Las Condes",
+    "desc": "Tienda esquinera con frutas, verduras frescas, frutos secos y productos naturales."
+  },
+  {
+    "xy": [
+      -33.41660986219236,
+      -70.57825519725273
+    ],
+    "type": "Vegetales",
+    "n": "ALAFRUTA Verdulería y Frutería",
+    "tags": [
+      "Vegetales",
+      "Comercio",
+      "Agua"
+    ],
+    "d": "Del Inca 4685, Las Condes",
+    "desc": "Verdulería y frutería con variedad de productos frescos del día y despacho local."
+  },
+  {
+    "xy": [
+      -33.41919940982178,
+      -70.57218855341836
+    ],
+    "type": "Vegetales",
+    "n": "Verdulería Kimun",
+    "tags": [
+      "Vegetales",
+      "Comercio",
+      "Agua"
+    ],
+    "d": "Av. Cristóbal Colón 5081, Las Condes",
+    "desc": "Verdulería con frutas, hortalizas frescas, huevos de campo y productos naturales."
+  },
+  {
+    "xy": [
+      -33.407879193305554,
+      -70.5662133692327
+    ],
+    "type": "Vegetales",
+    "n": "Frutas y verduras ENZOMARKET",
+    "tags": [
+      "Vegetales",
+      "Agua",
+      "otros"
+    ],
+    "d": "Escandinavia 36, Las Condes",
+    "desc": "Vegetales frescos, hortalizas y productos naturales."
+  },
+  {
+    "xy": [
+      -33.40569048335601,
+      -70.56370711615911
+    ],
+    "type": "Vegetales",
+    "n": "Frutas y Verduras Mi Ángel",
+    "tags": [
+      "Vegetales",
+      "Comercio",
+      "Agua"
+    ],
+    "d": "Noruega 6529, Las Condes",
+    "desc": "Frutería y verdulería vecinal con frutas de estación, hortalizas y abarrotes."
+  },
+  {
+    "xy": [
+      -33.40039231536694,
+      -70.56261652374936
+    ],
+    "type": "Vegetales",
+    "n": "Frutas La Parcelita",
+    "tags": [
+      "Vegetales",
+      "Comercio",
+      "Agua"
+    ],
+    "d": "Nuestra Señora del Rosario 455, Las Condes",
+    "desc": "Minimarket con frutas, verduras frescas, hortalizas y productos de consumo diario."
+  },
+  {
+    "xy": [
+      -33.40984509894287,
+      -70.56902656794595
+    ],
+    "type": "Vegetales",
+    "n": "Frutas y Verduras",
+    "tags": [
+      "Vegetales",
+      "Comercio",
+      "Agua"
+    ],
+    "d": "Mar de Los Sargazos 5889 (pasado las escaleras), Las Condes",
+    "desc": "Local de frutas y verduras frescas ubicado en galería comercial sector Manquehue.",
+    "featured": "featured-star2"
+  }
+]
